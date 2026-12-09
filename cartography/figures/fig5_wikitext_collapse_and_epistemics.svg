@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="460" viewBox="0 0 1150 460">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1E293B; }
+  .title { font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+  .subtitle { font-size: 10.6px; fill: #475569; }
+  .panel-t { font-size: 12px; font-weight: 700; fill: #0F172A; }
+  .sub-t { font-size: 10.5px; font-weight: 700; fill: #1E293B; }
+  .axis-l { font-size: 10px; font-weight: 600; fill: #334155; }
+  .tick { font-size: 9.3px; fill: #475569; }
+  .val { font-size: 9px; font-weight: 600; }
+  .val-sm { font-size: 8.3px; font-weight: 600; }
+  .leg { font-size: 9.4px; fill: #334155; }
+  .callout-h { font-size: 9.4px; font-weight: 700; fill: #0F172A; }
+  .callout-b { font-size: 8.9px; fill: #334155; }
+  .kpi-num { font-size: 17px; font-weight: 700; }
+  .kpi-lbl { font-size: 8.5px; font-weight: 600; fill: #475569; }
+</style>
+<rect x="0.5" y="0.5" width="1149" height="459" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" rx="6"/>
+<text x="26" y="26" class="title">Fig 5. Direct GPT-2 WikiText-2 Recursive Model Collapse &amp; Project Cartography Epistemic Rigor (Gates 1–5)</text>
+<text x="26" y="44" class="subtitle">A: Direct gpt2 (124M) recursive collapse on WikiText-2 (N=3 ±SD): 10%/25% anchoring cuts PPL drift 67.9%/85.7%. B: 7/7 pre-registrations, 244 checks, 21 dead ends, 0.000b leaks.</text>
+<text x="310.0" y="72.0" text-anchor="middle" class="panel-t">A. GPT-2 (124M) Recursive Model Collapse on WikiText-2 (N=3 ±SD)</text>
+<line x1="60.0" y1="357.7" x2="560.0" y2="357.7" stroke="#E2E8F0"/>
+<text x="54.0" y="360.9" text-anchor="end" class="tick">30</text>
+<line x1="60.0" y1="300.5" x2="560.0" y2="300.5" stroke="#E2E8F0"/>
+<text x="54.0" y="303.7" text-anchor="end" class="tick">50</text>
+<line x1="60.0" y1="243.3" x2="560.0" y2="243.3" stroke="#E2E8F0"/>
+<text x="54.0" y="246.5" text-anchor="end" class="tick">70</text>
+<line x1="60.0" y1="186.1" x2="560.0" y2="186.1" stroke="#E2E8F0"/>
+<text x="54.0" y="189.3" text-anchor="end" class="tick">90</text>
+<line x1="60.0" y1="128.9" x2="560.0" y2="128.9" stroke="#E2E8F0"/>
+<text x="54.0" y="132.1" text-anchor="end" class="tick">110</text>
+<line x1="60.0" y1="86.0" x2="60.0" y2="372.0" stroke="#F1F5F9"/>
+<line x1="60.0" y1="372.0" x2="60.0" y2="376.5" stroke="#334155"/>
+<text x="60.0" y="388.0" text-anchor="middle" class="tick">G=0</text>
+<line x1="141.3" y1="86.0" x2="141.3" y2="372.0" stroke="#F1F5F9"/>
+<line x1="141.3" y1="372.0" x2="141.3" y2="376.5" stroke="#334155"/>
+<text x="141.3" y="388.0" text-anchor="middle" class="tick">G=1</text>
+<line x1="222.6" y1="86.0" x2="222.6" y2="372.0" stroke="#F1F5F9"/>
+<line x1="222.6" y1="372.0" x2="222.6" y2="376.5" stroke="#334155"/>
+<text x="222.6" y="388.0" text-anchor="middle" class="tick">G=2</text>
+<line x1="303.9" y1="86.0" x2="303.9" y2="372.0" stroke="#F1F5F9"/>
+<line x1="303.9" y1="372.0" x2="303.9" y2="376.5" stroke="#334155"/>
+<text x="303.9" y="388.0" text-anchor="middle" class="tick">G=3</text>
+<line x1="385.2" y1="86.0" x2="385.2" y2="372.0" stroke="#F1F5F9"/>
+<line x1="385.2" y1="372.0" x2="385.2" y2="376.5" stroke="#334155"/>
+<text x="385.2" y="388.0" text-anchor="middle" class="tick">G=4</text>
+<line x1="466.5" y1="86.0" x2="466.5" y2="372.0" stroke="#F1F5F9"/>
+<line x1="466.5" y1="372.0" x2="466.5" y2="376.5" stroke="#334155"/>
+<text x="466.5" y="388.0" text-anchor="middle" class="tick">G=5</text>
+<line x1="60.0" y1="86.0" x2="60.0" y2="372.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="60.0" y1="372.0" x2="560.0" y2="372.0" stroke="#334155" stroke-width="1.2"/>
+<text x="263.3" y="405.0" text-anchor="middle" class="axis-l">Recursive Generation G (Synthetic Retraining)</text>
+<text x="18" y="229.0" text-anchor="middle" transform="rotate(-90 18 229.0)" class="axis-l">Held-Out WikiText-2 Test Perplexity (PPL)</text>
+<polygon points="60.0,339.6 141.3,297.3 222.6,242.5 303.9,204.5 385.2,165.3 466.5,150.1 466.5,161.9 385.2,184.6 303.9,215.5 222.6,251.3 141.3,300.6 60.0,340.3" fill="#FCA5A5" fill-opacity="0.48"/>
+<polygon points="60.0,339.6 141.3,309.9 222.6,287.8 303.9,281.1 385.2,275.1 466.5,279.0 466.5,282.8 385.2,291.3 303.9,287.6 222.6,292.7 141.3,311.2 60.0,340.3" fill="#FDE68A" fill-opacity="0.48"/>
+<polygon points="60.0,339.6 141.3,321.0 222.6,309.7 303.9,308.8 385.2,309.0 466.5,312.9 466.5,314.3 385.2,314.7 303.9,315.2 222.6,314.5 141.3,322.2 60.0,340.3" fill="#A7F3D0" fill-opacity="0.48"/>
+<polyline points="60.0,340.0 141.3,312.4 222.6,277.5 303.9,233.4 385.2,177.5 466.5,106.8" fill="none" stroke="#334155" stroke-width="1.8" stroke-dasharray="5,3"/>
+<text x="472.5" y="109.8" class="val-sm" fill="#334155">Eigen fit</text>
+<text x="472.5" y="119.8" class="val-sm" fill="#334155">(R²_log=0.904)</text>
+<polyline points="60.0,340.0 141.3,299.0 222.6,246.9 303.9,210.0 385.2,175.0 466.5,156.0" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+<circle cx="60.0" cy="340.0" r="3.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="141.3" cy="299.0" r="3.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="222.6" cy="246.9" r="3.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="303.9" cy="210.0" r="3.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="385.2" cy="175.0" r="3.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="466.5" cy="156.0" r="3.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1"/>
+<text x="472.5" y="155.0" class="val" fill="#DC2626">100.5 PPL</text>
+<text x="472.5" y="166.0" style="font-size:8.1px;fill:#7F1D1D;">(0% anchor)</text>
+<polyline points="60.0,340.0 141.3,310.6 222.6,290.3 303.9,284.3 385.2,283.2 466.5,280.9" fill="none" stroke="#D97706" stroke-width="2.5"/>
+<circle cx="60.0" cy="340.0" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="141.3" cy="310.6" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="222.6" cy="290.3" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="303.9" cy="284.3" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="385.2" cy="283.2" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="466.5" cy="280.9" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.1"/>
+<text x="472.5" y="277.9" class="val" fill="#D97706">56.9 PPL</text>
+<text x="472.5" y="288.9" style="font-size:8.1px;fill:#92400E;">−67.9% drift</text>
+<polyline points="60.0,340.0 141.3,321.6 222.6,312.1 303.9,312.0 385.2,311.8 466.5,313.6" fill="none" stroke="#059669" stroke-width="2.5"/>
+<circle cx="60.0" cy="340.0" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="141.3" cy="321.6" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="222.6" cy="312.1" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="303.9" cy="312.0" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="385.2" cy="311.8" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="466.5" cy="313.6" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.1"/>
+<text x="472.5" y="315.6" class="val" fill="#059669">45.4 PPL</text>
+<text x="472.5" y="326.6" style="font-size:8.1px;fill:#065F46;">−85.7% drift</text>
+<text x="66.0" y="357.0" class="val-sm" fill="#334155">G=0: 36.2</text>
+<rect x="70.0" y="92.0" width="212" height="44" fill="#FFFFFF" fill-opacity="0.93" stroke="#CBD5E1" rx="4"/>
+<text x="78.0" y="106.0" class="callout-h">Real-Data Anchor Drift Reduction</text>
+<text x="78.0" y="119.0" class="callout-b">10% anchor: −67.9% (p=0.0002)</text>
+<text x="78.0" y="131.0" class="callout-b">25% anchor: −85.7% (p=0.0003)</text>
+<line x1="60" y1="427.0" x2="80" y2="427.0" stroke="#DC2626" stroke-width="2.4"/>
+<text x="85" y="430.0" class="leg">0% Anchor</text>
+<line x1="166" y1="427.0" x2="186" y2="427.0" stroke="#D97706" stroke-width="2.4"/>
+<text x="191" y="430.0" class="leg">10% Anchor</text>
+<line x1="278" y1="427.0" x2="298" y2="427.0" stroke="#059669" stroke-width="2.4"/>
+<text x="303" y="430.0" class="leg">25% Anchor</text>
+<line x1="392" y1="427.0" x2="414" y2="427.0" stroke="#334155" stroke-width="1.8" stroke-dasharray="4,2"/>
+<text x="419" y="430.0" class="leg">Eigen Fit (shaded ±SD)</text>
+<text x="870.0" y="72.0" text-anchor="middle" class="panel-t">B. Project Cartography Epistemic Rigor Audit (Gates 1–5)</text>
+<rect x="616.0" y="88.0" width="119.5" height="52.0" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.1" rx="5"/>
+<text x="675.8" y="113.0" text-anchor="middle" class="kpi-num" fill="#2563EB">7/7</text>
+<text x="675.8" y="130.0" text-anchor="middle" class="kpi-lbl">Commit-Verified Pre-Regs</text>
+<rect x="745.5" y="88.0" width="119.5" height="52.0" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.1" rx="5"/>
+<text x="805.2" y="113.0" text-anchor="middle" class="kpi-num" fill="#059669">0.000b</text>
+<text x="805.2" y="130.0" text-anchor="middle" class="kpi-lbl">Dead-Rock Leaks (G1–5)</text>
+<rect x="875.0" y="88.0" width="119.5" height="52.0" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.1" rx="5"/>
+<text x="934.8" y="113.0" text-anchor="middle" class="kpi-num" fill="#DC2626">21</text>
+<text x="934.8" y="130.0" text-anchor="middle" class="kpi-lbl">Logged DEAD_ENDS.jsonl</text>
+<rect x="1004.5" y="88.0" width="119.5" height="52.0" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.1" rx="5"/>
+<text x="1064.2" y="113.0" text-anchor="middle" class="kpi-num" fill="#7C3AED">85+</text>
+<text x="1064.2" y="130.0" text-anchor="middle" class="kpi-lbl">SHA-256 Ledger Artifacts</text>
+<text x="616.0" y="162.0" class="sub-t">Blind-Oracle Zero-Goalpost-Shift Checks (175 PASS / 25 PARTIAL / 44 FAIL = 244)</text>
+<text x="690.0" y="183.0" text-anchor="end" style="font-size:9.2px;font-weight:600;fill:#1E293B;">Gate 2</text>
+<rect x="698.0" y="172.0" width="298.7" height="15.0" fill="#059669" rx="2"/>
+<rect x="996.7" y="172.0" width="21.3" height="15.0" fill="#D97706"/>
+<rect x="1018.0" y="172.0" width="32.0" height="15.0" fill="#DC2626" rx="2"/>
+<text x="847.3" y="182.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">84</text>
+<text x="1007.3" y="182.8" text-anchor="middle" style="font-size:8.2px;font-weight:700;fill:#FFFFFF;">6</text>
+<text x="1034.0" y="182.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">9</text>
+<text x="1057.0" y="182.8" class="val-sm" fill="#334155">84/99 (85%)</text>
+<text x="690.0" y="205.0" text-anchor="end" style="font-size:9.2px;font-weight:600;fill:#1E293B;">Gate 3</text>
+<rect x="698.0" y="194.0" width="227.1" height="15.0" fill="#059669" rx="2"/>
+<rect x="925.1" y="194.0" width="34.1" height="15.0" fill="#D97706"/>
+<rect x="959.2" y="194.0" width="90.8" height="15.0" fill="#DC2626" rx="2"/>
+<text x="811.5" y="204.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">40</text>
+<text x="942.1" y="204.8" text-anchor="middle" style="font-size:8.2px;font-weight:700;fill:#FFFFFF;">6</text>
+<text x="1004.6" y="204.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">16</text>
+<text x="1057.0" y="204.8" class="val-sm" fill="#334155">40/62 (65%)</text>
+<text x="690.0" y="227.0" text-anchor="end" style="font-size:9.2px;font-weight:600;fill:#1E293B;">Gate 4</text>
+<rect x="698.0" y="216.0" width="232.6" height="15.0" fill="#059669" rx="2"/>
+<rect x="930.6" y="216.0" width="56.6" height="15.0" fill="#D97706"/>
+<rect x="987.1" y="216.0" width="62.9" height="15.0" fill="#DC2626" rx="2"/>
+<text x="814.3" y="226.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">37</text>
+<text x="958.9" y="226.8" text-anchor="middle" style="font-size:8.2px;font-weight:700;fill:#FFFFFF;">9</text>
+<text x="1018.6" y="226.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">10</text>
+<text x="1057.0" y="226.8" class="val-sm" fill="#334155">37/56 (66%)</text>
+<text x="690.0" y="249.0" text-anchor="end" style="font-size:9.2px;font-weight:600;fill:#1E293B;">Gate 5</text>
+<rect x="698.0" y="238.0" width="182.5" height="15.0" fill="#059669" rx="2"/>
+<rect x="880.5" y="238.0" width="52.1" height="15.0" fill="#D97706"/>
+<rect x="932.7" y="238.0" width="117.3" height="15.0" fill="#DC2626" rx="2"/>
+<text x="789.3" y="248.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">14</text>
+<text x="906.6" y="248.8" text-anchor="middle" style="font-size:8.2px;font-weight:700;fill:#FFFFFF;">4</text>
+<text x="991.3" y="248.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">9</text>
+<text x="1057.0" y="248.8" class="val-sm" fill="#334155">14/27 (52%)</text>
+<line x1="616.0" y1="259.0" x2="1124.0" y2="259.0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="690.0" y="274.0" text-anchor="end" style="font-size:9.2px;font-weight:700;fill:#1E293B;">Total (G2–5)</text>
+<rect x="698.0" y="263.0" width="252.5" height="15.0" fill="#059669" rx="2"/>
+<rect x="950.5" y="263.0" width="36.1" height="15.0" fill="#D97706"/>
+<rect x="986.5" y="263.0" width="63.5" height="15.0" fill="#DC2626" rx="2"/>
+<text x="824.2" y="273.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">175</text>
+<text x="968.5" y="273.8" text-anchor="middle" style="font-size:8.2px;font-weight:700;fill:#FFFFFF;">25</text>
+<text x="1018.3" y="273.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">44</text>
+<text x="1057.0" y="273.8" class="val-sm" fill="#334155">175/244 (72%)</text>
+<text x="616.0" y="304.0" class="sub-t">Permanently Logged DEAD_ENDS.jsonl by Gate (Total = 21, 0% Silent Deletion)</text>
+<rect x="616.0" y="314.0" width="119.0" height="26.0" fill="#991B1B" rx="3"/>
+<text x="675.5" y="330.5" text-anchor="middle" style="font-size:9.5px;font-weight:700;fill:#FFFFFF;">Gate 1: 5</text>
+<rect x="737.0" y="314.0" width="94.8" height="26.0" fill="#B91C1C" rx="3"/>
+<text x="784.3" y="330.5" text-anchor="middle" style="font-size:9.5px;font-weight:700;fill:#FFFFFF;">Gate 2: 4</text>
+<rect x="833.7" y="314.0" width="119.0" height="26.0" fill="#DC2626" rx="3"/>
+<text x="893.2" y="330.5" text-anchor="middle" style="font-size:9.5px;font-weight:700;fill:#FFFFFF;">Gate 3: 5</text>
+<rect x="954.7" y="314.0" width="94.8" height="26.0" fill="#EF4444" rx="3"/>
+<text x="1002.0" y="330.5" text-anchor="middle" style="font-size:9.5px;font-weight:700;fill:#FFFFFF;">Gate 4: 4</text>
+<rect x="1051.4" y="314.0" width="70.6" height="26.0" fill="#F87171" rx="3"/>
+<text x="1086.7" y="330.5" text-anchor="middle" style="font-size:9.5px;font-weight:700;fill:#FFFFFF;">Gate 5: 3</text>
+<text x="616.0" y="355.0" class="callout-b">Killed claims preserved verbatim across Gates 1–5 (5 / 4 / 5 / 4 / 3) · 0 non-finite values across all gates.</text>
+<rect x="616" y="422.0" width="11" height="9" fill="#059669" rx="1.5"/>
+<text x="631" y="430.0" class="leg">PASS (175)</text>
+<rect x="716" y="422.0" width="11" height="9" fill="#D97706" rx="1.5"/>
+<text x="731" y="430.0" class="leg">PARTIAL (25)</text>
+<rect x="832" y="422.0" width="11" height="9" fill="#DC2626" rx="1.5"/>
+<text x="847" y="430.0" class="leg">FAIL (44)</text>
+<rect x="930" y="422.0" width="11" height="9" fill="#B91C1C" rx="1.5"/>
+<text x="945" y="430.0" class="leg">Killed Dead Ends (21)</text>
+</svg>

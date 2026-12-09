@@ -1,0 +1,2342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Geometry of Adaptation — Interactive Slide Deck</title>
+  <style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :root {
+    --background: #f4f7fb;
+    --content: #ffffff;
+    --card: #ffffff;
+    --sidebar: #f1f5f9;
+    --border: #cbd5e1;
+    --card-border: #e2e8f0;
+    --foreground: #0f172a;
+    --muted-foreground: #475569;
+    --primary: #1d4ed8;
+    --primary-foreground: #ffffff;
+    --secondary: #e2e8f0;
+    --secondary-foreground: #0f172a;
+    --accent: #dbeafe;
+    --success: #047857;
+    --warning: #b45309;
+    --error: #b91c1c;
+    --chart-1: #1d4ed8;
+    --chart-2: #6d28d9;
+    --chart-3: #047857;
+    --chart-4: #b45309;
+    --chart-5: #b91c1c;
+  }
+  html.dark {
+    --background: #0b1120;
+    --content: #111827;
+    --card: #131c2e;
+    --sidebar: #0f172a;
+    --border: #2a3952;
+    --card-border: #1e293b;
+    --foreground: #f1f5f9;
+    --muted-foreground: #94a3b8;
+    --primary: #60a5fa;
+    --primary-foreground: #0b1120;
+    --secondary: #1e293b;
+    --secondary-foreground: #f1f5f9;
+    --accent: #1e3a5f;
+    --success: #34d399;
+    --warning: #fbbf24;
+    --error: #f87171;
+    --chart-1: #60a5fa;
+    --chart-2: #a78bfa;
+    --chart-3: #34d399;
+    --chart-4: #fbbf24;
+    --chart-5: #f87171;
+  }
+  body {
+    margin: 0; padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--background); color: var(--foreground);
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh; display: flex; flex-direction: column;
+  }
+  h1, h2, h3, p, ul, blockquote { margin: 0; }
+  ul { padding: 0; list-style: none; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: var(--card-border); padding: 0.08rem 0.3rem; border-radius: 0.25rem; }
+  button { font-family: inherit; }
+
+  .hidden { display: none !important; }
+  .block { display: block; }
+  .flex { display: flex; }
+  .inline-flex { display: inline-flex; }
+  .grid { display: grid; }
+  .flex-col { flex-direction: column; }
+  .flex-wrap { flex-wrap: wrap; }
+  .flex-1 { flex: 1 1 0%; }
+  .shrink-0 { flex-shrink: 0; }
+  .items-center { align-items: center; }
+  .justify-between { justify-content: space-between; }
+  .justify-center { justify-content: center; }
+  .min-w-0 { min-width: 0; }
+  .w-full { width: 100%; }
+  .h-auto { height: auto; }
+  .h-1 { height: 0.25rem; }
+  .h-full { height: 100%; }
+  .w-2\.5 { width: 0.625rem; }
+  .h-2\.5 { height: 0.625rem; }
+  .min-h-screen { min-height: 100vh; }
+  .min-h-\[540px\] { min-height: 540px; }
+  .min-w-\[640px\] { min-width: 640px; }
+  .min-w-\[660px\] { min-width: 660px; }
+  .min-w-\[680px\] { min-width: 680px; }
+  .max-w-4xl { max-width: 56rem; }
+  .max-w-5xl { max-width: 64rem; }
+  .max-w-6xl { max-width: 72rem; }
+  .mx-auto { margin-left: auto; margin-right: auto; }
+  .sticky { position: sticky; }
+  .fixed { position: fixed; }
+  .inset-0 { inset: 0; }
+  .top-0 { top: 0; }
+  .z-30 { z-index: 30; }
+  .z-50 { z-index: 50; }
+  .overflow-hidden { overflow: hidden; }
+  .overflow-x-auto { overflow-x: auto; }
+  .overflow-y-auto { overflow-y: auto; }
+  .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .text-left { text-align: left; }
+  .cursor-pointer { cursor: pointer; }
+  .transition, .transition-all { transition: all 150ms ease; }
+  .duration-200 { transition-duration: 200ms; }
+  .disabled\:opacity-40:disabled { opacity: 0.4; cursor: not-allowed; }
+  .hover\:opacity-85:hover { opacity: 0.85; }
+  .hover\:opacity-90:hover { opacity: 0.9; }
+
+  .gap-1 { gap: 0.25rem; } .gap-1\.5 { gap: 0.375rem; } .gap-2 { gap: 0.5rem; }
+  .gap-2\.5 { gap: 0.625rem; } .gap-3 { gap: 0.75rem; } .gap-3\.5 { gap: 0.875rem; }
+  .gap-4 { gap: 1rem; }
+  .space-y-0\.5 > * + * { margin-top: 0.125rem; }
+  .space-y-1 > * + * { margin-top: 0.25rem; }
+  .space-y-1\.5 > * + * { margin-top: 0.375rem; }
+  .space-y-2 > * + * { margin-top: 0.5rem; }
+  .space-y-3 > * + * { margin-top: 0.75rem; }
+  .space-y-3\.5 > * + * { margin-top: 0.875rem; }
+  .space-y-4 > * + * { margin-top: 1rem; }
+  .space-y-5 > * + * { margin-top: 1.25rem; }
+  .space-y-6 > * + * { margin-top: 1.5rem; }
+
+  .p-0 { padding: 0; } .p-1\.5 { padding: 0.375rem; } .p-2 { padding: 0.5rem; }
+  .p-3 { padding: 0.75rem; } .p-3\.5 { padding: 0.875rem; } .p-4 { padding: 1rem; }
+  .p-5 { padding: 1.25rem; } .p-6 { padding: 1.5rem; }
+  .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+  .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+  .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+  .px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; }
+  .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+  .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+  .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+  .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+  .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+  .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+  .pt-1 { padding-top: 0.25rem; } .pt-2 { padding-top: 0.5rem; }
+  .pt-2\.5 { padding-top: 0.625rem; } .pt-3 { padding-top: 0.75rem; }
+  .pt-4 { padding-top: 1rem; } .pt-6 { padding-top: 1.5rem; }
+  .pb-2 { padding-bottom: 0.5rem; } .pb-3 { padding-bottom: 0.75rem; }
+  .mt-0\.5 { margin-top: 0.125rem; } .mt-1 { margin-top: 0.25rem; }
+  .mt-1\.5 { margin-top: 0.375rem; } .mt-2 { margin-top: 0.5rem; } .mt-6 { margin-top: 1.5rem; }
+  .ml-1 { margin-left: 0.25rem; }
+
+  .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+  .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  .text-xs { font-size: 0.75rem; line-height: 1.15rem; }
+  .text-sm { font-size: 0.875rem; line-height: 1.35rem; }
+  .text-base { font-size: 1rem; line-height: 1.5rem; }
+  .text-lg { font-size: 1.125rem; line-height: 1.65rem; }
+  .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+  .text-2xl { font-size: 1.5rem; line-height: 2rem; }
+  .text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+  .font-normal { font-weight: 400; } .font-medium { font-weight: 500; }
+  .font-semibold { font-weight: 600; } .font-bold { font-weight: 700; }
+  .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  .tabular-nums { font-variant-numeric: tabular-nums; }
+  .uppercase { text-transform: uppercase; }
+  .tracking-tight { letter-spacing: -0.025em; }
+  .tracking-wider { letter-spacing: 0.05em; }
+  .leading-tight { line-height: 1.15; }
+  .leading-snug { line-height: 1.32; }
+  .leading-relaxed { line-height: 1.55; }
+
+  .bg-\[var\(--background\)\] { background-color: var(--background); }
+  .bg-\[var\(--card\)\] { background-color: var(--card); }
+  .bg-\[var\(--primary\)\] { background-color: var(--primary); }
+  .bg-black\/60 { background-color: rgba(15, 23, 42, 0.62); }
+  .text-\[var\(--foreground\)\] { color: var(--foreground); }
+  .text-\[var\(--muted-foreground\)\] { color: var(--muted-foreground); }
+  .text-\[var\(--primary\)\] { color: var(--primary); }
+  .text-\[var\(--primary-foreground\)\] { color: var(--primary-foreground); }
+  .text-\[var\(--success\)\] { color: var(--success); }
+  .text-\[var\(--warning\)\] { color: var(--warning); }
+  .text-\[var\(--error\)\] { color: var(--error); }
+  .text-\[var\(--chart-2\)\] { color: var(--chart-2); }
+
+  .border { border: 1px solid var(--border); }
+  .border-2 { border: 2px solid var(--border); }
+  .border-b { border-bottom: 1px solid var(--border); }
+  .border-t { border-top: 1px solid var(--card-border); }
+  .border-l-4 { border-left: 4px solid var(--primary); }
+  .border-\[var\(--border\)\] { border-color: var(--border); }
+  .border-\[var\(--card-border\)\] { border-color: var(--card-border); }
+  .border-\[var\(--primary\)\] { border-color: var(--primary); }
+  .rounded-md { border-radius: 0.375rem; }
+  .rounded-lg { border-radius: 0.5rem; }
+  .rounded-xl { border-radius: 0.75rem; }
+  .rounded-2xl { border-radius: 1rem; }
+  .rounded-full { border-radius: 9999px; }
+  .shadow-sm { box-shadow: 0 1px 3px rgba(15,23,42,0.06), 0 1px 2px rgba(15,23,42,0.04); }
+  .shadow-xl { box-shadow: 0 20px 45px rgba(15,23,42,0.28); }
+
+  @media (min-width: 640px) {
+    .sm\:inline-flex { display: inline-flex !important; }
+    .sm\:flex-row { flex-direction: row; }
+    .sm\:items-center { align-items: center; }
+    .sm\:items-end { align-items: flex-end; }
+    .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sm\:px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .sm\:px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+    .sm\:py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+    .sm\:p-5 { padding: 1.25rem; } .sm\:p-6 { padding: 1.5rem; }
+    .sm\:p-8 { padding: 2rem; } .sm\:p-9 { padding: 2.25rem; } .sm\:p-10 { padding: 2.5rem; }
+    .sm\:gap-2 { gap: 0.5rem; }
+    .sm\:text-sm { font-size: 0.875rem; line-height: 1.35rem; }
+    .sm\:text-base { font-size: 1rem; line-height: 1.5rem; }
+    .sm\:text-2xl { font-size: 1.5rem; line-height: 1.95rem; }
+    .sm\:text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+    .sm\:text-5xl { font-size: 3rem; line-height: 1.08; }
+  }
+  @media (min-width: 768px) {
+    .md\:flex { display: flex !important; }
+    .md\:flex-row { flex-direction: row; }
+    .md\:items-end { align-items: flex-end; }
+    .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1024px) {
+    .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+</style>
+  <style>
+    .slide-panel {
+      display: none;
+      animation: fadeSlide 180ms ease-out;
+    }
+    .slide-panel.active {
+      display: flex;
+    }
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .pub-fig-frame svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .kbd-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 1.5rem;
+      padding: 0.1rem 0.35rem;
+      border-radius: 0.35rem;
+      border: 1px solid var(--border);
+      background: var(--background);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      line-height: 1.2;
+    }
+    @media print {
+      @page {
+        size: 13.333in 7.5in;
+        margin: 0.22in;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      #deck-stage {
+        display: block !important;
+        padding: 0 !important;
+        max-width: none !important;
+      }
+      .slide-panel {
+        display: flex !important;
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        page-break-after: always;
+        break-after: page;
+        height: 7.0in !important;
+        min-height: 7.0in !important;
+        max-height: 7.0in !important;
+        overflow: hidden !important;
+        box-shadow: none !important;
+        margin: 0 !important;
+        border: 1px solid #cbd5e1 !important;
+      }
+      .slide-panel:last-of-type {
+        page-break-after: auto;
+        break-after: auto;
+      }
+      .speaker-notes-drawer {
+        display: none !important;
+      }
+    }
+  </style>
+<style>
+    @media print {
+      @page { size: 13.333in 7.5in; margin: 0.22in; }
+      :root, html.dark {
+        --background: #f8fafc !important;
+        --card: #ffffff !important;
+        --border: #cbd5e1 !important;
+        --card-border: #e2e8f0 !important;
+        --foreground: #0f172a !important;
+        --muted-foreground: #475569 !important;
+        --primary: #1d4ed8 !important;
+        --primary-foreground: #ffffff !important;
+        --success: #047857 !important;
+        --warning: #b45309 !important;
+        --error: #b91c1c !important;
+      }
+      body { background: #ffffff !important; display: block !important; min-height: auto !important; }
+      #deck-stage { display: block !important; max-width: none !important; width: 100% !important; padding: 0 !important; margin: 0 !important; }
+      .slide-panel {
+        display: block !important;
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        overflow: visible !important;
+        padding: 0.30in 0.42in !important;
+        page-break-after: always !important;
+        break-after: page !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
+      .slide-panel:last-of-type { page-break-after: auto !important; break-after: auto !important; }
+      .pub-fig-frame { overflow: hidden !important; padding: 4px !important; }
+      .pub-fig-frame > div { min-width: 0 !important; width: 100% !important; }
+      .pub-fig-frame svg { max-height: 3.65in !important; width: auto !important; max-width: 100% !important; margin: 0 auto !important; }
+      .min-w-\[640px\] { min-width: 0 !important; }
+    }
+</style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0 min-h-screen flex flex-col">
+
+  <!-- Top Navigation Bar -->
+  <header class="no-print sticky top-0 z-30 bg-[var(--card)] border-b border-[var(--border)] px-3 sm:px-5 py-2.5">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] shrink-0">
+          Project Cartography
+        </span>
+        <span id="header-slide-title" class="text-sm font-semibold truncate text-[var(--foreground)]">
+          1. The Geometry of Adaptation
+        </span>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <span id="slide-counter" class="text-xs font-mono tabular-nums px-2 py-1 rounded-md bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)]">
+          1 / 12
+        </span>
+        <button id="btn-theme" type="button" onclick="toggleTheme()" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:opacity-85 transition cursor-pointer" title="Toggle Light/Dark Theme (T)">Theme</button>
+        <button id="btn-notes" type="button" onclick="toggleNotes()" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:opacity-85 transition cursor-pointer" title="Toggle Speaker Notes (N)">
+          Notes
+        </button>
+        <button id="btn-grid" type="button" onclick="toggleOverview()" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:opacity-85 transition cursor-pointer" title="Slide Overview Grid (G)">
+          Grid
+        </button>
+        <button type="button" onclick="window.print()" class="hidden sm:inline-flex items-center px-2.5 py-1.5 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition cursor-pointer" title="Export all 12 slides to 16:9 PDF">
+          Export PDF
+        </button>
+      </div>
+    </div>
+    <!-- Progress Track -->
+    <div class="max-w-6xl mx-auto mt-2 h-1 w-full rounded-full bg-[var(--background)] overflow-hidden">
+      <div id="progress-fill" class="h-full bg-[var(--primary)] transition-all duration-200" style="width: 8.33%;"></div>
+    </div>
+  </header>
+
+  <!-- Main Slide Stage -->
+  <main id="deck-stage" class="flex-1 w-full max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-6 flex flex-col justify-between gap-4">
+
+    <!-- ==================== SLIDE 1: COVER ==================== -->
+    <section class="slide-panel active flex-col justify-between rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-sm p-6 sm:p-10 min-h-[540px]" data-title="The Geometry of Adaptation">
+      <div class="space-y-6">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-3 py-1 rounded-full text-xs font-semibold border border-[var(--border)] bg-[var(--background)] text-[var(--primary)]">
+            Cross-Substrate Science &amp; AI Research
+          </span>
+          <span class="px-3 py-1 rounded-full text-xs font-medium border border-[var(--border)] bg-[var(--background)] text-[var(--muted-foreground)]">
+            7/7 Cryptographically Pre-Registered · 0.000-Bit Dead-Rock Leaks
+          </span>
+        </div>
+
+        <div class="space-y-4 max-w-4xl pt-2">
+          <h1 class="text-3xl sm:text-5xl font-bold tracking-tight leading-tight text-[var(--foreground)]">
+            The Geometry of Adaptation
+          </h1>
+          <p class="text-lg sm:text-2xl font-normal leading-snug text-[var(--muted-foreground)]">
+            Why memorizing traps both <span class="text-[var(--foreground)] font-semibold">living evolution</span> and <span class="text-[var(--foreground)] font-semibold">billion-parameter AI</span> — and what it really means for &ldquo;Platonic Spaces.&rdquo;
+          </p>
+        </div>
+
+        <div class="p-4 sm:p-5 rounded-xl bg-[var(--background)] border border-[var(--border)] max-w-4xl">
+          <p class="text-sm sm:text-base leading-relaxed text-[var(--foreground)]">
+            <span class="font-semibold text-[var(--primary)]">The Core Finding in One Line:</span>
+            Pattern space isn&rsquo;t mystical magic reaching down into biology, and it isn&rsquo;t a flat dartboard of simple patterns either. It is a <span class="font-semibold">measurable road map</span> with shared cliffs, memory cul-de-sacs, and hidden-channel toll booths that constrain pure math, chemistry, living gene networks, and modern LLMs alike.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-6 border-t border-[var(--card-border)] mt-6">
+        <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+          <div class="text-xl sm:text-2xl font-bold tabular-nums text-[var(--primary)]">15 Substrates</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Across 8 alien worlds (math to LLMs)</div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+          <div class="text-xl sm:text-2xl font-bold tabular-nums text-[var(--success)]">90 Real Bio Nets</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Published gene networks (yeast to human)</div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+          <div class="text-xl sm:text-2xl font-bold tabular-nums text-[var(--chart-2)]">4 LLM Families</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">124M to 1.54B open-weight models</div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+          <div class="text-xl sm:text-2xl font-bold tabular-nums text-[var(--warning)]">21 Killed Ideas</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">93/93 SHA-256 artifacts · $5.82 GPU</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 2: THE MYSTERY ==================== -->
+    <section class="slide-panel flex-col justify-between rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-sm p-6 sm:p-9 min-h-[540px]" data-title="The Mystery: Same Tricks Everywhere">
+      <div class="space-y-5">
+        <div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">The Big Puzzle</div>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-1 text-[var(--foreground)]">Why do completely unrelated systems keep inventing the exact same tricks?</h2>
+          <p class="text-sm sm:text-base text-[var(--muted-foreground)] mt-1.5">
+            Flatworms regrowing heads, bacteria chasing sugar, cyclically sheared plastic beads, and AI neural networks are made of totally different stuff — yet all converge on <span class="text-[var(--foreground)] font-medium">static memory, rhythmic clocks, homeostasis, and self-repair.</span>
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="p-4 sm:p-5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-[var(--warning)]">Camp A · Strong Platonism</span>
+              <span class="text-xs px-2 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">e.g. Michael Levin</span>
+            </div>
+            <h3 class="text-base font-bold text-[var(--foreground)]">&ldquo;A non-physical realm hands out free lunches&rdquo;</h3>
+            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+              Argues that patterns or proto-minds exist in a mathematical &ldquo;Platonic space&rdquo; that reaches into biology and guides tissues beyond ordinary local physics or information limits.
+            </p>
+            <div class="text-xs font-semibold text-[var(--error)] pt-1">
+              Our Test Result: 0 / 5 real systems broke local physics.
+            </div>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Camp B · Flat Simplicity Bias</span>
+              <span class="text-xs px-2 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">P(b) ~ 2<sup>&minus;K(b)</sup></span>
+            </div>
+            <h3 class="text-base font-bold text-[var(--foreground)]">&ldquo;It&rsquo;s just a dartboard of easy patterns&rdquo;</h3>
+            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+              Dismisses convergence as mere coincidence: simple behaviors have shorter descriptions, so random evolution or training simply lands on big easy islands more often.
+            </p>
+            <div class="text-xs font-semibold text-[var(--error)] pt-1">
+              Our Test Result: Misses the shared walls, bridges &amp; cliffs.
+            </div>
+          </div>
+        </div>
+
+        <div class="p-4 sm:p-5 rounded-xl bg-[var(--background)] border-2 border-[var(--primary)] space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-[var(--primary)]">Our Third Answer · Navigable Pattern-Space Geometry</div>
+          <p class="text-sm sm:text-base text-[var(--foreground)] leading-relaxed">
+            No supernatural magic is needed — <span class="font-semibold">and</span> pattern space is far richer than flat island sizes. Regardless of whether you build a system out of <span class="font-semibold">chemistry, logic, DNA, or Transformer weights</span>, the <span class="font-semibold">1-edit road map</span> between behaviors obeys the same mathematical geometry.
+          </p>
+        </div>
+      </div>
+
+      <div class="text-xs text-[var(--muted-foreground)] pt-4 border-t border-[var(--card-border)] flex flex-wrap justify-between gap-2">
+        <span>Question tested: Do alien rule spaces share the same cliffs, bridges, and traps?</span>
+        <span>Answer: Yes — rigorously proved &amp; empirically verified.</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 3: HOW WE KEPT HONEST ==================== -->
+    <section class="slide-panel flex-col justify-between rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-sm p-6 sm:p-9 min-h-[540px]" data-title="How We Kept Ourselves Honest">
+      <div class="space-y-5">
+        <div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Epistemic Architecture</div>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-1 text-[var(--foreground)]">How we prevented cherry-picking and self-deception</h2>
+          <p class="text-sm sm:text-base text-[var(--muted-foreground)] mt-1">
+            Extraordinary cross-domain claims fail when researchers tune experiments after peeking at results. We ran a <span class="text-[var(--foreground)] font-semibold">6-division adversarial lab</span> across <span class="text-[var(--foreground)] font-semibold">5 strict falsification gates</span>.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold text-[var(--foreground)]">1. Sealed Predictions First</span>
+              <span class="text-xs font-mono font-bold text-[var(--primary)]">7 / 7 SHA-256</span>
+            </div>
+            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+              Every prediction bundle was cryptographically hashed strictly <em>before</em> code ran. A blind scorer graded <span class="text-[var(--foreground)] font-semibold">244 itemized checks</span> with zero moved goalposts (<span class="font-semibold text-[var(--success)]">175 PASS</span> · 25 PARTIAL · 44 FAIL).
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold text-[var(--foreground)]">2. Dead-Rock Lie Detectors</span>
+              <span class="text-xs font-mono font-bold text-[var(--success)]">0.0000 bits leak</span>
+            </div>
+            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+              Every metric was tested against blank &ldquo;dead rocks&rdquo; and passive spoofs. In Gate 1, our Red Team actually caught a metric leak — we fixed it permanently and verified exact <span class="text-[var(--foreground)] font-semibold">0.0000-bit</span> blanks across all 5 gates.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold text-[var(--foreground)]">3. Ruthless Red Team Ledger</span>
+              <span class="text-xs font-mono font-bold text-[var(--error)]">21 Killed Claims</span>
+            </div>
+            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+              An isolated adversarial agent ran counter-controls (including extra GPU controls) to try to break every claim. All <span class="text-[var(--foreground)] font-semibold">21 falsified hypotheses</span> stay permanently logged in <code class="text-xs">DEAD_ENDS.jsonl</code>.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold text-[var(--foreground)]">4. Real Open-Source Data &amp; Scale</span>
+              <span class="text-xs font-mono font-bold text-[var(--chart-2)]">93 / 93 Verified</span>
+            </div>
+            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+              Tested across <span class="text-[var(--foreground)] font-semibold">15 substrates</span> — from Z3 math proofs and continuous chemistry to <span class="text-[var(--foreground)] font-semibold">90 real gene networks</span>, 2D Growing NCAs, and <span class="text-[var(--foreground)] font-semibold">4 open-weight LLMs up to 1.54B</span> for just <span class="text-[var(--foreground)] font-semibold">$5.82</span> in cloud GPUs.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-xs text-[var(--muted-foreground)] pt-4 border-t border-[var(--card-border)] flex flex-wrap justify-between gap-2">
+        <span>Div I (Cartography) · Div II (Z3 Proofs) · Div III (Real Data) · Div IV (Neural/GPU) · Div V (Blind Oracle) · Div VI (Red Team)</span>
+        <span>Zero post-hoc pruning</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 4: THE MAP OF BEHAVIORS ==================== -->
+    <section class="slide-panel flex-col justify-between rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-sm p-6 sm:p-9 min-h-[540px]" data-title="The Map of Behaviors (30-Second Guide)">
+      <div class="space-y-4">
+        <div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">The Mental Picture</div>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-1 text-[var(--foreground)]">Learning isn&rsquo;t a smooth ladder — it&rsquo;s a map with a walled alley</h2>
+          <p class="text-sm sm:text-base text-[var(--muted-foreground)] mt-1">
+            Intuition says adaptation climbs straight up: <code class="text-xs">Blank &rarr; Static Memory &rarr; Active Control</code>. The real topology looks completely different:
+          </p>
+        </div>
+
+        <!-- Clean Editorial Map SVG (Light Paper Frame for crisp readability on both themes) -->
+        <div class="w-full overflow-x-auto rounded-xl border border-[var(--border)] p-2" style="background:#ffffff;">
+          <svg viewBox="0 0 1000 300" class="w-full min-w-[640px] h-auto block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Universal Behavioral Road Map">
+            <rect x="0" y="0" width="1000" height="300" rx="8" fill="#ffffff"/>
+
+            <!-- Escape Hatch arc cleanly routed through open corridor x=248 (between P0=232 and pill=264) over to P2 top -->
+            <path d="M 242 232 C 254 180, 248 52, 378 52 C 470 52, 511 56, 511 84" stroke="#2563EB" stroke-width="2.6" stroke-dasharray="6,4" fill="none"/>
+            <polygon points="511,92 503,78 519,78" fill="#2563EB"/>
+            <rect x="246" y="14" width="296" height="26" rx="13" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3"/>
+            <text x="394" y="31" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">Bypass: Master Switch or Shrink-Unlock</text>
+
+            <!-- Easy Road: P0 -> P2 -->
+            <path d="M 232 142 L 384 142" stroke="#059669" stroke-width="5" stroke-linecap="round"/>
+            <polygon points="396,142 380,133 380,151" fill="#059669"/>
+            <rect x="262" y="106" width="120" height="24" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.2"/>
+            <text x="322" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">1-edit easy hop</text>
+
+            <!-- Side Road: P0 -> P1 (vertical down into cul-de-sac) -->
+            <path d="M 122 186 L 122 210" stroke="#64748B" stroke-width="3" stroke-dasharray="5,4" fill="none"/>
+            <polygon points="122,216 115,204 129,204" fill="#64748B"/>
+
+            <!-- Walled Cliff Barrier cleanly between P1 and P2 -->
+            <line x1="330" y1="202" x2="330" y2="288" stroke="#DC2626" stroke-width="4" stroke-dasharray="7,5"/>
+            <path d="M 244 252 L 320 252" stroke="#DC2626" stroke-width="2" stroke-dasharray="4,3"/>
+            <rect x="344" y="236" width="166" height="30" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.4"/>
+            <text x="427" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#991B1B">LOCAL-LATCH CLIFF</text>
+            <text x="427" y="282" text-anchor="middle" font-size="12" fill="#991B1B">Blocks 1-edit escape to P2</text>
+
+            <!-- Bridge: P2 -> P3 <-> P4 -->
+            <path d="M 624 142 L 686 142" stroke="#475569" stroke-width="3" stroke-dasharray="5,4"/>
+            <polygon points="694,142 682,135 682,149" fill="#475569"/>
+            <path d="M 822 142 L 852 142" stroke="#7C3AED" stroke-width="4"/>
+            <polygon points="860,142 848,135 848,149" fill="#7C3AED"/>
+            <polygon points="814,142 826,135 826,149" fill="#7C3AED"/>
+
+            <!-- Node P0 -->
+            <rect x="28" y="96" width="204" height="90" rx="12" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+            <text x="130" y="121" text-anchor="middle" font-size="13" font-weight="800" fill="#0F172A">P0 · Blank / Dead Desert</text>
+            <text x="130" y="142" text-anchor="middle" font-size="12" fill="#334155">Uniform, flexible baseline</text>
+            <text x="130" y="164" text-anchor="middle" font-size="12" fill="#059669" font-weight="700">Only d = 1 edit to leave</text>
+
+            <!-- Node P1 (Trap Cul-de-sac cleanly below P0) -->
+            <rect x="28" y="216" width="214" height="74" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.2"/>
+            <text x="135" y="239" text-anchor="middle" font-size="13" font-weight="800" fill="#991B1B">P1 · Static Memory</text>
+            <text x="135" y="258" text-anchor="middle" font-size="12" fill="#7F1D1D">Isolated walled cul-de-sac</text>
+            <text x="135" y="277" text-anchor="middle" font-size="12" font-weight="700" fill="#B91C1C">d &ge; &lceil;m / c&rceil; edit barrier</text>
+
+            <!-- Node P2 (Habitable Valley) -->
+            <rect x="398" y="94" width="226" height="96" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="2.5"/>
+            <text x="511" y="119" text-anchor="middle" font-size="13" font-weight="800" fill="#065F46">P2 · Habitable Valley</text>
+            <text x="511" y="140" text-anchor="middle" font-size="12" fill="#064E3B">Calm clocks &amp; active control</text>
+            <text x="511" y="161" text-anchor="middle" font-size="12" font-weight="700" fill="#047857">96.7% of living gene nets</text>
+            <text x="511" y="178" text-anchor="middle" font-size="12" fill="#047857">(P0&ndash;P2) live here!</text>
+
+            <!-- Node P3 -->
+            <rect x="696" y="96" width="118" height="90" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+            <text x="755" y="126" text-anchor="middle" font-size="13" font-weight="800" fill="#5B21B6">P3 · Complex</text>
+            <text x="755" y="148" text-anchor="middle" font-size="12" fill="#4C1D95">Long transients</text>
+            <text x="755" y="167" text-anchor="middle" font-size="12" fill="#6D28D9">Tightly bridged</text>
+
+            <!-- Node P4 -->
+            <rect x="862" y="96" width="118" height="90" rx="12" fill="#FDF2F8" stroke="#BE185D" stroke-width="2"/>
+            <text x="921" y="126" text-anchor="middle" font-size="13" font-weight="800" fill="#9D174D">P4 · Chaos</text>
+            <text x="921" y="148" text-anchor="middle" font-size="12" fill="#831843">Unstable storm</text>
+            <text x="921" y="167" text-anchor="middle" font-size="12" font-weight="700" fill="#BE123C">0 / 90 bio nets!</text>
+
+            <!-- Right-side legend note cleanly placed below P3/P4 -->
+            <rect x="696" y="216" width="284" height="70" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+            <text x="838" y="238" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">Two Universal Map Features</text>
+            <text x="838" y="257" text-anchor="middle" font-size="12" fill="#475569">1. Static Memory (P1) = isolated side-branch</text>
+            <text x="838" y="275" text-anchor="middle" font-size="12" fill="#475569">2. P3 &harr; P4 = chaos bridge (NOT agency)</text>
+          </svg>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-xs font-bold text-[var(--error)]">Trap #1 · Isolated Side-Alley</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1 leading-relaxed">Memorizing locks local parts into place — creating a cliff between <span class="font-semibold text-[var(--foreground)]">P1</span> and active control <span class="font-semibold text-[var(--foreground)]">P2</span>.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-xs font-bold text-[var(--success)]">Myth Busted · No &ldquo;Edge of Chaos&rdquo;</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1 leading-relaxed">Working agency lives in calm, repeatable order (<span class="font-semibold text-[var(--foreground)]">96.7%</span> of living gene networks), <span class="font-semibold text-[var(--foreground)]">0%</span> in chaos.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-xs font-bold text-[var(--primary)]">Key Escape Hatch</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1 leading-relaxed">You break out of the cul-de-sac either with a <span class="font-semibold text-[var(--foreground)]">global master switch</span> or by <span class="font-semibold text-[var(--foreground)]">unlocking the latch first</span>.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-xs text-[var(--muted-foreground)] pt-3 border-t border-[var(--card-border)] flex justify-between">
+        <span>Next 5 slides: Direct verified data &amp; publication charts for each law.</span>
+        <span>Slide 4 of 12</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 5: DISCOVERY 1 (FIG 1) ==================== -->
+    <section class="slide-panel flex-col justify-between rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-sm p-5 sm:p-8 min-h-[540px]" data-title="Discovery 1: 8 Worlds Share One Map">
+      <div class="space-y-3.5">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-2">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Discovery 1 · Universal 1-Edit Topology (LAW-3)</div>
+            <h2 class="text-xl sm:text-2xl font-bold mt-0.5 text-[var(--foreground)]">Chemistry, symbolic logic, 90 living gene networks &amp; AI obey one map</h2>
+          </div>
+          <div class="flex flex-wrap gap-1.5 shrink-0">
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--primary)]">CRN &harr; AI: +0.88</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--success)]">90 Bio &harr; CRN: +0.82</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--error)]">Random Null: &minus;0.08</span>
+          </div>
+        </div>
+
+        <div class="pub-fig-frame w-full overflow-x-auto rounded-xl border border-[var(--border)] p-1.5 shadow-sm" style="background:#ffffff;">
+          <div class="min-w-[660px]">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 480" class="pub-fig-1" role="img">
+<style>
+
+  .pub-fig-1 text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1E293B; }
+  .pub-fig-1 .title { font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-1 .subtitle { font-size: 10.6px; fill: #475569; }
+  .pub-fig-1 .panel-t { font-size: 12px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-1 .sub-t { font-size: 10.5px; font-weight: 700; fill: #1E293B; }
+  .pub-fig-1 .axis-l { font-size: 10px; font-weight: 600; fill: #334155; }
+  .pub-fig-1 .tick { font-size: 9.3px; fill: #475569; }
+  .pub-fig-1 .val { font-size: 9px; font-weight: 600; }
+  .pub-fig-1 .val-sm { font-size: 8.3px; font-weight: 600; }
+  .pub-fig-1 .leg { font-size: 9.4px; fill: #334155; }
+  .pub-fig-1 .callout-h { font-size: 9.4px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-1 .callout-b { font-size: 8.9px; fill: #334155; }
+  .pub-fig-1 .kpi-num { font-size: 17px; font-weight: 700; }
+  .pub-fig-1 .kpi-lbl { font-size: 8.5px; font-weight: 600; fill: #475569; }
+</style>
+<rect x="0.5" y="0.5" width="1099" height="479" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" rx="6"/>
+<text x="26" y="26" class="title">Fig 1. Universal 1-Edit Behavioral Adjacency Across 7 Alien Substrates &amp; Real Biological Gene Networks</text>
+<text x="26" y="44" class="subtitle">A: Raw off-diagonal 1-edit lift r vs. beyond-1D-walk partial r (8 cross-substrate pairs vs. failed bio null: partial -0.081). B: 90 real Cell Collective GRNs (96.7% P0–P2, 0.0% P4 chaotic) vs. matched random nulls.</text>
+<text x="356.0" y="70.0" text-anchor="middle" class="panel-t">A. Cross-Formalism 1-Edit Lift: Raw r vs. Beyond-1D-Walk Partial r</text>
+<line x1="178.0" y1="84.0" x2="178.0" y2="396.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="178.0" y="410.0" text-anchor="middle" class="tick">-0.2</text>
+<line x1="243.0" y1="84.0" x2="243.0" y2="396.0" stroke="#64748B" stroke-width="1.3"/>
+<text x="243.0" y="410.0" text-anchor="middle" class="tick">+0.0</text>
+<line x1="308.0" y1="84.0" x2="308.0" y2="396.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="308.0" y="410.0" text-anchor="middle" class="tick">+0.2</text>
+<line x1="373.0" y1="84.0" x2="373.0" y2="396.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="373.0" y="410.0" text-anchor="middle" class="tick">+0.4</text>
+<line x1="438.0" y1="84.0" x2="438.0" y2="396.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="438.0" y="410.0" text-anchor="middle" class="tick">+0.6</text>
+<line x1="503.0" y1="84.0" x2="503.0" y2="396.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="503.0" y="410.0" text-anchor="middle" class="tick">+0.8</text>
+<line x1="568.0" y1="84.0" x2="568.0" y2="396.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="568.0" y="410.0" text-anchor="middle" class="tick">+1.0</text>
+<line x1="178.0" y1="396.0" x2="594.0" y2="396.0" stroke="#334155" stroke-width="1.2"/>
+<text x="170.0" y="103.2" text-anchor="end" class="val" fill="#0F172A">CRN vs NEURAL</text>
+<text x="170.0" y="113.7" text-anchor="end" style="font-size:8.1px;fill:#64748B;">Mass-Action ODE · 4-bit Net</text>
+<rect x="243.0" y="93.2" width="285.6" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="532.6" y="101.8" class="val-sm" fill="#2563EB">+0.879†</text>
+<rect x="243.0" y="105.7" width="266.9" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="513.9" y="114.3" class="val-sm" fill="#0D9488">+0.821 (***)</text>
+<text x="170.0" y="136.5" text-anchor="end" class="val" fill="#0F172A">BIO vs CRN (c12 0.81/0.70)</text>
+<text x="170.0" y="147.0" text-anchor="end" style="font-size:8.1px;fill:#64748B;">90 Real GRNs · Mass-Action ODE</text>
+<rect x="243.0" y="126.5" width="264.8" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="511.8" y="135.1" class="val-sm" fill="#2563EB">+0.815†</text>
+<rect x="243.0" y="139.0" width="245.1" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="492.1" y="147.6" class="val-sm" fill="#0D9488">+0.754 (***)</text>
+<text x="170.0" y="169.8" text-anchor="end" class="val" fill="#0F172A">KBN vs TM</text>
+<text x="170.0" y="180.3" text-anchor="end" style="font-size:8.1px;fill:#64748B;">Kauffman Net · Turing Machine</text>
+<rect x="243.0" y="159.8" width="261.4" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="508.4" y="168.4" class="val-sm" fill="#2563EB">+0.804†</text>
+<rect x="243.0" y="172.3" width="231.0" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="478.0" y="180.9" class="val-sm" fill="#0D9488">+0.711 (***)</text>
+<text x="170.0" y="203.2" text-anchor="end" class="val" fill="#0F172A">ECA vs TM</text>
+<text x="170.0" y="213.7" text-anchor="end" style="font-size:8.1px;fill:#64748B;">1D Automaton · Turing Machine</text>
+<rect x="243.0" y="193.2" width="262.5" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="509.5" y="201.8" class="val-sm" fill="#2563EB">+0.808†</text>
+<rect x="243.0" y="205.7" width="230.9" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="477.9" y="214.3" class="val-sm" fill="#0D9488">+0.710 (***)</text>
+<text x="170.0" y="236.5" text-anchor="end" class="val" fill="#0F172A">NEURAL vs KBN</text>
+<text x="170.0" y="247.0" text-anchor="end" style="font-size:8.1px;fill:#64748B;">4-bit Neural · Kauffman Net</text>
+<rect x="243.0" y="226.5" width="257.3" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="504.3" y="235.1" class="val-sm" fill="#2563EB">+0.792†</text>
+<rect x="243.0" y="239.0" width="228.1" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="475.1" y="247.6" class="val-sm" fill="#0D9488">+0.702 (***)</text>
+<text x="170.0" y="269.8" text-anchor="end" class="val" fill="#0F172A">SK vs NEURAL</text>
+<text x="170.0" y="280.3" text-anchor="end" style="font-size:8.1px;fill:#64748B;">Lambda Combinator · 4-bit Net</text>
+<rect x="243.0" y="259.8" width="251.0" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="498.0" y="268.4" class="val-sm" fill="#2563EB">+0.772†</text>
+<rect x="243.0" y="272.3" width="216.0" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="463.0" y="280.9" class="val-sm" fill="#0D9488">+0.664 (**)</text>
+<text x="170.0" y="303.2" text-anchor="end" class="val" fill="#0F172A">BIO vs NEURAL</text>
+<text x="170.0" y="313.7" text-anchor="end" style="font-size:8.1px;fill:#64748B;">90 Real GRNs · 4-bit Neural</text>
+<rect x="243.0" y="293.2" width="225.9" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="472.9" y="301.8" class="val-sm" fill="#2563EB">+0.695†</text>
+<rect x="243.0" y="305.7" width="191.7" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="438.7" y="314.3" class="val-sm" fill="#0D9488">+0.590 (**)</text>
+<text x="170.0" y="336.5" text-anchor="end" class="val" fill="#0F172A">BIO vs KBN</text>
+<text x="170.0" y="347.0" text-anchor="end" style="font-size:8.1px;fill:#64748B;">90 Real GRNs · Kauffman Net</text>
+<rect x="243.0" y="326.5" width="208.6" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="455.6" y="335.1" class="val-sm" fill="#2563EB">+0.642†</text>
+<rect x="243.0" y="339.0" width="168.3" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="415.3" y="347.6" class="val-sm" fill="#0D9488">+0.518 (**)</text>
+<line x1="26" y1="358.7" x2="594.0" y2="358.7" stroke="#CBD5E1" stroke-dasharray="4,3" stroke-width="1.1"/>
+<rect x="24" y="361.2" width="570.0" height="35.3" fill="#FEF2F2" rx="3"/>
+<text x="170.0" y="377.8" text-anchor="end" class="val" fill="#991B1B">NULL vs NEURAL</text>
+<text x="170.0" y="388.3" text-anchor="end" style="font-size:8.1px;fill:#64748B;">Deg+Bias-Matched Bio Null</text>
+<rect x="243.0" y="367.8" width="92.1" height="10.5" fill="#94A3B8" rx="1.8"/>
+<text x="339.1" y="376.4" class="val-sm" fill="#94A3B8">+0.283 ns</text>
+<rect x="216.5" y="380.3" width="26.5" height="10.5" fill="#DC2626" rx="1.8"/>
+<text x="247.0" y="388.9" class="val-sm" fill="#DC2626">-0.081 (FAIL, p=0.64)</text>
+<text x="386.0" y="427.0" text-anchor="middle" class="axis-l">Pearson Correlation r on Off-Diagonal 1-Edit Log-Lift Matrix</text>
+<rect x="34" y="440.0" width="11" height="9" fill="#2563EB" rx="1.5"/>
+<text x="49" y="448.0" class="leg">Raw off-diag 20 lift r († Mantel p&lt;0.05)</text>
+<rect x="275" y="440.0" width="11" height="9" fill="#0D9488" rx="1.5"/>
+<text x="290" y="448.0" class="leg">Beyond-1D-walk partial r (** p&lt;0.01, *** p&lt;0.001)</text>
+<rect x="34" y="456.0" width="11" height="9" fill="#DC2626" rx="1.5"/>
+<text x="49" y="464.0" class="leg">Failed degree/bias-matched bio null (partial r = -0.081, p = 0.636)</text>
+<text x="873.0" y="70.0" text-anchor="middle" class="panel-t">B. Real Bio GRNs (N=90) vs. Matched Random Nulls</text>
+<line x1="674.0" y1="396.0" x2="1072.0" y2="396.0" stroke="#E2E8F0"/>
+<text x="667.0" y="399.2" text-anchor="end" class="tick">0%</text>
+<line x1="674.0" y1="322.6" x2="1072.0" y2="322.6" stroke="#E2E8F0"/>
+<text x="667.0" y="325.8" text-anchor="end" class="tick">20%</text>
+<line x1="674.0" y1="249.2" x2="1072.0" y2="249.2" stroke="#E2E8F0"/>
+<text x="667.0" y="252.4" text-anchor="end" class="tick">40%</text>
+<line x1="674.0" y1="175.8" x2="1072.0" y2="175.8" stroke="#E2E8F0"/>
+<text x="667.0" y="179.0" text-anchor="end" class="tick">60%</text>
+<line x1="674.0" y1="102.4" x2="1072.0" y2="102.4" stroke="#E2E8F0"/>
+<text x="667.0" y="105.6" text-anchor="end" class="tick">80%</text>
+<line x1="674.0" y1="84.0" x2="674.0" y2="396.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="674.0" y1="396.0" x2="1072.0" y2="396.0" stroke="#334155" stroke-width="1.2"/>
+<text x="636.0" y="240.0" text-anchor="middle" transform="rotate(-90 636.0 240.0)" class="axis-l">Share of Networks (%)</text>
+<rect x="690.2" y="285.9" width="18.0" height="110.1" fill="#059669" rx="2"/>
+<text x="699.2" y="281.9" text-anchor="middle" class="val-sm" fill="#059669">30.0</text>
+<rect x="711.2" y="353.2" width="18.0" height="42.8" fill="#64748B" rx="2"/>
+<text x="720.2" y="349.2" text-anchor="middle" class="val-sm" fill="#475569">11.7</text>
+<rect x="732.2" y="322.6" width="18.0" height="73.4" fill="#D97706" rx="2"/>
+<text x="741.2" y="318.6" text-anchor="middle" class="val-sm" fill="#475569">20.0</text>
+<text x="720.2" y="410.0" text-anchor="middle" class="val" fill="#0F172A">P0</text>
+<text x="720.2" y="421.0" text-anchor="middle" class="tick">Trivial</text>
+<rect x="766.6" y="306.3" width="18.0" height="89.7" fill="#059669" rx="2"/>
+<text x="775.6" y="302.3" text-anchor="middle" class="val-sm" fill="#059669">24.4</text>
+<rect x="787.6" y="371.5" width="18.0" height="24.5" fill="#64748B" rx="2"/>
+<text x="796.6" y="367.5" text-anchor="middle" class="val-sm" fill="#475569">6.7</text>
+<rect x="808.6" y="371.5" width="18.0" height="24.5" fill="#D97706" rx="2"/>
+<text x="817.6" y="367.5" text-anchor="middle" class="val-sm" fill="#475569">6.7</text>
+<text x="796.6" y="410.0" text-anchor="middle" class="val" fill="#0F172A">P1</text>
+<text x="796.6" y="421.0" text-anchor="middle" class="tick">Fixed Mem</text>
+<rect x="843.0" y="241.0" width="18.0" height="155.0" fill="#059669" rx="2"/>
+<text x="852.0" y="237.0" text-anchor="middle" class="val-sm" fill="#059669">42.2</text>
+<rect x="864.0" y="135.0" width="18.0" height="261.0" fill="#64748B" rx="2"/>
+<text x="873.0" y="131.0" text-anchor="middle" class="val-sm" fill="#475569">71.1</text>
+<rect x="885.0" y="163.5" width="18.0" height="232.5" fill="#D97706" rx="2"/>
+<text x="894.0" y="159.5" text-anchor="middle" class="val-sm" fill="#475569">63.3</text>
+<text x="873.0" y="410.0" text-anchor="middle" class="val" fill="#0F172A">P2</text>
+<text x="873.0" y="421.0" text-anchor="middle" class="tick">Periodic</text>
+<rect x="919.4" y="383.8" width="18.0" height="12.2" fill="#059669" rx="2"/>
+<text x="928.4" y="379.8" text-anchor="middle" class="val-sm" fill="#059669">3.3</text>
+<rect x="940.4" y="363.4" width="18.0" height="32.6" fill="#64748B" rx="2"/>
+<text x="949.4" y="359.4" text-anchor="middle" class="val-sm" fill="#475569">8.9</text>
+<rect x="961.4" y="371.5" width="18.0" height="24.5" fill="#D97706" rx="2"/>
+<text x="970.4" y="367.5" text-anchor="middle" class="val-sm" fill="#475569">6.7</text>
+<text x="949.4" y="410.0" text-anchor="middle" class="val" fill="#0F172A">P3</text>
+<text x="949.4" y="421.0" text-anchor="middle" class="tick">Complex</text>
+<rect x="995.8" y="393.8" width="18.0" height="2.2" fill="#059669" rx="1"/>
+<text x="1004.8" y="380.0" text-anchor="middle" class="val" fill="#059669">0.0%</text>
+<line x1="1004.8" y1="383.0" x2="1004.8" y2="393.0" stroke="#059669" stroke-width="1.1"/>
+<rect x="1016.8" y="389.9" width="18.0" height="6.1" fill="#64748B" rx="2"/>
+<text x="1025.8" y="385.9" text-anchor="middle" class="val-sm" fill="#475569">1.7</text>
+<rect x="1037.8" y="383.8" width="18.0" height="12.2" fill="#D97706" rx="2"/>
+<text x="1046.8" y="379.8" text-anchor="middle" class="val-sm" fill="#475569">3.3</text>
+<text x="1025.8" y="410.0" text-anchor="middle" class="val" fill="#0F172A">P4</text>
+<text x="1025.8" y="421.0" text-anchor="middle" class="tick">Chaotic</text>
+<rect x="910.0" y="94.0" width="162.0" height="82.0" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1" rx="5"/>
+<text x="918.0" y="109.0" class="callout-h" fill="#065F46">Canalized Order</text>
+<text x="918.0" y="124.0" class="callout-b">P0+P1+P2: 96.7% (87/90)</text>
+<text x="918.0" y="138.0" class="callout-b">vs Null A 89.4% (p=0.030)</text>
+<text x="918.0" y="154.0" class="val" fill="#065F46">Bio P4_CHAOTIC: 0.0% (0/90)</text>
+<text x="918.0" y="167.0" style="font-size:8.3px;fill:#065F46;">vs Null A 1.7% · Null B 3.3%</text>
+<rect x="674" y="440.0" width="11" height="9" fill="#059669" rx="1.5"/>
+<text x="689" y="448.0" class="leg">Real Bio GRNs (N=90)</text>
+<rect x="820" y="440.0" width="11" height="9" fill="#64748B" rx="1.5"/>
+<text x="835" y="448.0" class="leg">Null A: Deg+Bias Rand (N=180)</text>
+<rect x="674" y="456.0" width="11" height="9" fill="#D97706" rx="1.5"/>
+<text x="689" y="464.0" class="leg">Null B: Exact Topo + Rand TT (N=90)</text>
+</svg>
+
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)] text-xs sm:text-sm text-[var(--foreground)] leading-relaxed">
+          <span class="font-bold text-[var(--primary)]">Why this beats &ldquo;just simplicity bias&rdquo;:</span>
+          Even after mathematically stripping out both island sizes <em>and</em> step-by-step 1D smoothness, <span class="font-semibold">continuous chemical ODEs</span> (<code class="text-xs">partial +0.82, p=0.0002</code>), <span class="font-semibold">pure symbolic combinators</span> (<code class="text-xs">+0.67</code>), and <span class="font-semibold">90 real biological gene networks</span> (<code class="text-xs">+0.59, p=0.0038</code>) align tightly with neural nets — while <span class="font-semibold text-[var(--error)]">degree-matched random gene nets fail completely (&minus;0.081)</span>.
+        </div>
+      </div>
+
+      <div class="text-xs text-[var(--muted-foreground)] pt-3 border-t border-[var(--card-border)] flex flex-wrap justify-between gap-2">
+        <span>Data: sybila/biodivine-boolean-models (commit 314b2fed, 90 SHA-256 hashed .bnet models)</span>
+        <span>96.7% calm P0&ndash;P2 · 0.0% chaotic</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 6: DISCOVERY 2 CONCEPT ==================== -->
+    <section class="slide-panel flex-col justify-between rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-sm p-6 sm:p-9 min-h-[540px]" data-title="Discovery 2: The Local-Latch Memory Trap">
+      <div class="space-y-5">
+        <div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Discovery 2 (Mechanism) · Theorem G4.1</div>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-1 text-[var(--foreground)]">The Combination Lock vs. The Master Breaker Switch</h2>
+          <p class="text-sm sm:text-base text-[var(--muted-foreground)] mt-1">
+            Why does memorizing static facts make it dramatically harder to learn new dynamic rules? Because <span class="text-[var(--foreground)] font-semibold">how</span> memory is wired changes the minimum number of edits needed to escape.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="p-5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-sm font-bold text-[var(--error)]">Distributed Local Latches = Trap</span>
+              <span class="text-xs font-mono px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)]">d<sub>edit</sub> &ge; &lceil;m / c&rceil;</span>
+            </div>
+            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+              When static memory is stored across many independent local parts (like self-locking switches), changing one part at a time leaves the others holding onto the old pattern. In 1D cellular automata, we proved in Z3 the exact barrier equals <span class="text-[var(--foreground)] font-semibold">Euler&rsquo;s necklace polynomial Z<sub>q</sub>(2r+1)</span> vs. <span class="text-[var(--foreground)] font-semibold">d = 1</span> from blank!
+            </p>
+            <ul class="space-y-1.5 text-xs sm:text-sm text-[var(--foreground)] pt-1">
+              <li><span class="font-semibold text-[var(--error)]">&bull; Cellular Automata (L=31):</span> Blank 93.3% vs. Memorized 80.8% (<code class="text-xs">p = 0.0032</code>)</li>
+              <li><span class="font-semibold text-[var(--error)]">&bull; Unseen Ising Magnets:</span> 28.1% vs. 12.5% (<code class="text-xs">p = 0.0233</code>, zero norm confound)</li>
+              <li><span class="font-semibold text-[var(--error)]">&bull; Latched Boolean Nets:</span> 4&times; collapse (48.4% &rarr; 12.5%, <code class="text-xs">p = 0.0015</code>)</li>
+              <li><span class="font-semibold text-[var(--error)]">&bull; Small Neural RNNs:</span> 166.7 vs. 31.7 epochs — <span class="font-semibold">96.3%&ndash;99.4% pure topology</span> above exact norm-matched (32.5) &amp; shuffled (36.7) controls (<code class="text-xs">12/12, p = 0.00024</code>)</li>
+            </ul>
+          </div>
+
+          <div class="p-5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-sm font-bold text-[var(--success)]">Global Master Switch = Instant Escape</span>
+              <span class="text-xs font-mono px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)]">d<sub>edit</sub> = 1</span>
+            </div>
+            <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+              Give the system a <span class="text-[var(--foreground)] font-semibold">single global master controller</span> (a Turing machine head or a master gene regulator that overrides all latches at once), and the theorem predicts the cliff collapses to <span class="text-[var(--foreground)] font-semibold">1 single edit</span>.
+            </p>
+            <ul class="space-y-1.5 text-xs sm:text-sm text-[var(--foreground)] pt-1">
+              <li><span class="font-semibold text-[var(--success)]">&bull; Turing Machine Bypass:</span> Zero trap — 50.0% vs. 48.4% (predicted before running!)</li>
+              <li><span class="font-semibold text-[var(--success)]">&bull; Cellular Automata Reset:</span> One forced reset rescues survival 80.8% &rarr; 90.8% (<code class="text-xs">p = 0.0145</code>)</li>
+              <li><span class="font-semibold text-[var(--success)]">&bull; 90 Living Gene Networks:</span> Biology avoids deep static lock-in (max 1.125b), and <span class="font-semibold">93.3%</span> of escaping biological switches erase memory first (vs. 50.1% neutral drift, <code class="text-xs">p = 0.00051</code>)</li>
+            </ul>
+            <div class="p-3 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs text-[var(--foreground)]">
+              <span class="font-bold text-[var(--primary)]">Big Question Next:</span> Does this exact mathematical trap still happen inside <span class="font-semibold">real billion-parameter LLMs</span>?
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-xs text-[var(--muted-foreground)] pt-4 border-t border-[var(--card-border)] flex flex-wrap justify-between gap-2">
+        <span>Formally machine-checked in Z3 4.15.4 across 36/36 (m, c) pairs &amp; 6 (q, r) CA families</span>
+        <span>Zero weight-norm confound</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 7: DISCOVERY 2 LLM SCALE-UP (FIG 2) ==================== -->
+    <section class="slide-panel flex-col justify-between rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-sm p-5 sm:p-8 min-h-[540px]" data-title="Discovery 2 at Scale: 4 Open-Weight LLMs (124M–1.54B)">
+      <div class="space-y-3.5">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-2">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Discovery 2 (Billion-Parameter Scale) · 4 Open-Weight LLM Families</div>
+            <h2 class="text-xl sm:text-2xl font-bold mt-0.5 text-[var(--foreground)]">At 1.54B parameters, the memory trap doesn&rsquo;t fade — it gets 3.8&times; deeper</h2>
+          </div>
+          <div class="flex flex-wrap gap-1.5 shrink-0">
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--error)]">18/18 vs Base (p=7.6e-6)</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--primary)]">17/18 vs Norm-Rand</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--success)]">4/4 LOMO p&lt;0.01</span>
+          </div>
+        </div>
+
+        <div class="pub-fig-frame w-full overflow-x-auto rounded-xl border border-[var(--border)] p-1.5 shadow-sm" style="background:#ffffff;">
+          <div class="min-w-[680px]">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" class="pub-fig-2" role="img">
+<style>
+
+  .pub-fig-2 text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1E293B; }
+  .pub-fig-2 .title { font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-2 .subtitle { font-size: 10.6px; fill: #475569; }
+  .pub-fig-2 .panel-t { font-size: 12px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-2 .sub-t { font-size: 10.5px; font-weight: 700; fill: #1E293B; }
+  .pub-fig-2 .axis-l { font-size: 10px; font-weight: 600; fill: #334155; }
+  .pub-fig-2 .tick { font-size: 9.3px; fill: #475569; }
+  .pub-fig-2 .val { font-size: 9px; font-weight: 600; }
+  .pub-fig-2 .val-sm { font-size: 8.3px; font-weight: 600; }
+  .pub-fig-2 .leg { font-size: 9.4px; fill: #334155; }
+  .pub-fig-2 .callout-h { font-size: 9.4px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-2 .callout-b { font-size: 8.9px; fill: #334155; }
+  .pub-fig-2 .kpi-num { font-size: 17px; font-weight: 700; }
+  .pub-fig-2 .kpi-lbl { font-size: 8.5px; font-weight: 600; fill: #475569; }
+</style>
+<rect x="0.5" y="0.5" width="1199" height="519" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" rx="6"/>
+<text x="26" y="26" class="title">Fig 2. Open-Weight LLM Structured-Subspace Memory Trap &amp; Scale-Up Discovery (124M → 1.54B, 4 Families)</text>
+<text x="26" y="44" class="subtitle">A: Full AUC (±SD) across 4 architectures (Grand N=18 meta-test, 262,144 exact flips). B: Scale-up suppresses P1 erasure while amplifying |P1−RAND| trap 3.83×. C: Shrink-and-Perturb (α=0.5) latch-release threshold (N=23).</text>
+<text x="269.0" y="76.0" text-anchor="middle" class="panel-t">A. Full P2 Learning AUC Across 4 LLM Families (±SD)</text>
+<line x1="50.0" y1="406.0" x2="488.0" y2="406.0" stroke="#E2E8F0"/>
+<text x="44.0" y="409.2" text-anchor="end" class="tick">0.0</text>
+<line x1="50.0" y1="345.8" x2="488.0" y2="345.8" stroke="#E2E8F0"/>
+<text x="44.0" y="349.0" text-anchor="end" class="tick">0.2</text>
+<line x1="50.0" y1="285.6" x2="488.0" y2="285.6" stroke="#E2E8F0"/>
+<text x="44.0" y="288.8" text-anchor="end" class="tick">0.4</text>
+<line x1="50.0" y1="225.4" x2="488.0" y2="225.4" stroke="#E2E8F0"/>
+<text x="44.0" y="228.6" text-anchor="end" class="tick">0.6</text>
+<line x1="50.0" y1="165.2" x2="488.0" y2="165.2" stroke="#E2E8F0"/>
+<text x="44.0" y="168.4" text-anchor="end" class="tick">0.8</text>
+<line x1="50.0" y1="105.0" x2="488.0" y2="105.0" stroke="#E2E8F0"/>
+<text x="44.0" y="108.2" text-anchor="end" class="tick">1.0</text>
+<line x1="50.0" y1="90.0" x2="50.0" y2="406.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="50.0" y1="406.0" x2="488.0" y2="406.0" stroke="#334155" stroke-width="1.2"/>
+<text x="15" y="248.0" text-anchor="middle" transform="rotate(-90 15 248.0)" class="axis-l">D13_STATE Full Learning AUC</text>
+<rect x="67.8" y="237.5" width="14.8" height="168.5" fill="#64748B" rx="1.8"/>
+<line x1="75.2" y1="232.5" x2="75.2" y2="242.6" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="72.5" y1="232.5" x2="78.0" y2="232.5" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="72.5" y1="242.6" x2="78.0" y2="242.6" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="84.8" y="233.9" width="14.8" height="172.1" fill="#2563EB" rx="1.8"/>
+<line x1="92.2" y1="226.5" x2="92.2" y2="241.3" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="89.5" y1="226.5" x2="95.0" y2="226.5" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="89.5" y1="241.3" x2="95.0" y2="241.3" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="101.8" y="236.0" width="14.8" height="170.0" fill="#7C3AED" rx="1.8"/>
+<line x1="109.2" y1="230.4" x2="109.2" y2="241.6" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="106.5" y1="230.4" x2="112.0" y2="230.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="106.5" y1="241.6" x2="112.0" y2="241.6" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="118.8" y="262.0" width="14.8" height="144.0" fill="#DC2626" rx="1.8"/>
+<line x1="126.2" y1="249.4" x2="126.2" y2="274.6" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="123.5" y1="249.4" x2="129.1" y2="249.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="123.5" y1="274.6" x2="129.1" y2="274.6" stroke="#0F172A" stroke-width="1.1"/>
+<text x="126.2" y="401.0" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#FFFFFF;">0.48</text>
+<rect x="135.8" y="238.1" width="14.8" height="167.9" fill="#059669" rx="1.8"/>
+<line x1="143.2" y1="230.3" x2="143.2" y2="245.9" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="140.4" y1="230.3" x2="146.1" y2="230.3" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="140.4" y1="245.9" x2="146.1" y2="245.9" stroke="#0F172A" stroke-width="1.1"/>
+<text x="109.2" y="420.0" text-anchor="middle" class="val" fill="#0F172A">gpt2</text>
+<text x="109.2" y="432.0" text-anchor="middle" class="tick">124M (n=5)</text>
+<rect x="174.3" y="281.5" width="14.8" height="124.5" fill="#64748B" rx="1.8"/>
+<line x1="181.8" y1="245.8" x2="181.8" y2="317.1" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="178.9" y1="245.8" x2="184.6" y2="245.8" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="178.9" y1="317.1" x2="184.6" y2="317.1" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="191.3" y="273.6" width="14.8" height="132.4" fill="#2563EB" rx="1.8"/>
+<line x1="198.8" y1="230.8" x2="198.8" y2="316.3" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="195.9" y1="230.8" x2="201.6" y2="230.8" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="195.9" y1="316.3" x2="201.6" y2="316.3" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="208.3" y="278.3" width="14.8" height="127.7" fill="#7C3AED" rx="1.8"/>
+<line x1="215.8" y1="251.0" x2="215.8" y2="305.5" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="212.9" y1="251.0" x2="218.6" y2="251.0" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="212.9" y1="305.5" x2="218.6" y2="305.5" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="225.3" y="295.5" width="14.8" height="110.5" fill="#DC2626" rx="1.8"/>
+<line x1="232.8" y1="282.8" x2="232.8" y2="308.2" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="229.9" y1="282.8" x2="235.6" y2="282.8" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="229.9" y1="308.2" x2="235.6" y2="308.2" stroke="#0F172A" stroke-width="1.1"/>
+<text x="232.8" y="401.0" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#FFFFFF;">0.37</text>
+<rect x="242.3" y="250.8" width="14.8" height="155.2" fill="#059669" rx="1.8"/>
+<line x1="249.8" y1="244.8" x2="249.8" y2="256.9" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="246.9" y1="244.8" x2="252.6" y2="244.8" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="246.9" y1="256.9" x2="252.6" y2="256.9" stroke="#0F172A" stroke-width="1.1"/>
+<text x="215.8" y="420.0" text-anchor="middle" class="val" fill="#0F172A">pythia-160m</text>
+<text x="215.8" y="432.0" text-anchor="middle" class="tick">162M (n=5)</text>
+<rect x="280.9" y="185.3" width="14.8" height="220.7" fill="#64748B" rx="1.8"/>
+<line x1="288.2" y1="182.3" x2="288.2" y2="188.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="285.4" y1="182.3" x2="291.1" y2="182.3" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="285.4" y1="188.4" x2="291.1" y2="188.4" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="297.9" y="179.9" width="14.8" height="226.1" fill="#2563EB" rx="1.8"/>
+<line x1="305.2" y1="176.7" x2="305.2" y2="183.2" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="302.4" y1="176.7" x2="308.1" y2="176.7" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="302.4" y1="183.2" x2="308.1" y2="183.2" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="314.9" y="179.8" width="14.8" height="226.2" fill="#7C3AED" rx="1.8"/>
+<line x1="322.2" y1="177.2" x2="322.2" y2="182.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="319.4" y1="177.2" x2="325.1" y2="177.2" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="319.4" y1="182.4" x2="325.1" y2="182.4" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="331.9" y="272.0" width="14.8" height="134.0" fill="#DC2626" rx="1.8"/>
+<line x1="339.2" y1="250.7" x2="339.2" y2="293.3" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="336.4" y1="250.7" x2="342.1" y2="250.7" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="336.4" y1="293.3" x2="342.1" y2="293.3" stroke="#0F172A" stroke-width="1.1"/>
+<text x="339.2" y="401.0" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#FFFFFF;">0.45</text>
+<rect x="348.9" y="264.0" width="14.8" height="142.0" fill="#059669" rx="1.8"/>
+<line x1="356.2" y1="251.5" x2="356.2" y2="276.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="353.4" y1="251.5" x2="359.1" y2="251.5" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="353.4" y1="276.4" x2="359.1" y2="276.4" stroke="#0F172A" stroke-width="1.1"/>
+<text x="322.2" y="420.0" text-anchor="middle" class="val" fill="#0F172A">Qwen2.5-0.5B</text>
+<text x="322.2" y="432.0" text-anchor="middle" class="tick">494M (n=5)</text>
+<rect x="387.4" y="186.2" width="14.8" height="219.8" fill="#64748B" rx="1.8"/>
+<line x1="394.8" y1="185.4" x2="394.8" y2="187.0" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="391.9" y1="185.4" x2="397.6" y2="185.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="391.9" y1="187.0" x2="397.6" y2="187.0" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="404.4" y="168.3" width="14.8" height="237.7" fill="#2563EB" rx="1.8"/>
+<line x1="411.8" y1="167.1" x2="411.8" y2="169.6" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="408.9" y1="167.1" x2="414.6" y2="167.1" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="408.9" y1="169.6" x2="414.6" y2="169.6" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="421.4" y="169.8" width="14.8" height="236.2" fill="#7C3AED" rx="1.8"/>
+<line x1="428.8" y1="167.3" x2="428.8" y2="172.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="425.9" y1="167.3" x2="431.6" y2="167.3" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="425.9" y1="172.4" x2="431.6" y2="172.4" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="438.4" y="270.7" width="14.8" height="135.3" fill="#DC2626" rx="1.8"/>
+<line x1="445.8" y1="182.0" x2="445.8" y2="359.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="442.9" y1="182.0" x2="448.6" y2="182.0" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="442.9" y1="359.4" x2="448.6" y2="359.4" stroke="#0F172A" stroke-width="1.1"/>
+<text x="445.8" y="401.0" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#FFFFFF;">0.45</text>
+<rect x="455.4" y="202.9" width="14.8" height="203.1" fill="#059669" rx="1.8"/>
+<line x1="462.8" y1="178.0" x2="462.8" y2="227.7" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="459.9" y1="178.0" x2="465.6" y2="178.0" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="459.9" y1="227.7" x2="465.6" y2="227.7" stroke="#0F172A" stroke-width="1.1"/>
+<text x="428.8" y="420.0" text-anchor="middle" class="val" fill="#0F172A">Qwen2.5-1.5B</text>
+<text x="428.8" y="432.0" text-anchor="middle" class="tick">1.54B (n=3)</text>
+<rect x="56.0" y="95.0" width="290.0" height="56.0" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.1" rx="4.5"/>
+<text x="64.0" y="109.0" class="callout-h" fill="#991B1B">Grand N=18 Meta-Test (262,144 exact flips)</text>
+<text x="64.0" y="123.0" class="callout-b">P1&lt;BASE st80: 18/18 (p=7.6e-6) · P1&lt;RAND full: p=0.0001</text>
+<text x="64.0" y="137.0" class="callout-b">LOMO 4/4 families p&lt;0.01 (max p=0.0051) · SNP inter p=0.0006</text>
+<rect x="50" y="448.0" width="11" height="9" fill="#64748B" rx="1.5"/>
+<text x="65" y="456.0" class="leg">PRETRAINED_BASE</text>
+<rect x="190" y="448.0" width="11" height="9" fill="#2563EB" rx="1.5"/>
+<text x="205" y="456.0" class="leg">NORM_MATCHED_RAND</text>
+<rect x="344" y="448.0" width="11" height="9" fill="#7C3AED" rx="1.5"/>
+<text x="359" y="456.0" class="leg">PERM_DELTA_P1</text>
+<rect x="106" y="465.0" width="11" height="9" fill="#DC2626" rx="1.5"/>
+<text x="121" y="473.0" class="leg">MEMORIZED_P1 (Trap)</text>
+<rect x="272" y="465.0" width="11" height="9" fill="#059669" rx="1.5"/>
+<text x="287" y="473.0" class="leg">MEMORIZED_P1_SNP (α=0.5)</text>
+<text x="680.0" y="76.0" text-anchor="middle" class="panel-t">B. Dual Scale-Up: Retention vs. Trap</text>
+<rect x="556.0" y="90.0" width="85.9" height="316.0" fill="#F8FAFC"/>
+<rect x="641.9" y="90.0" width="162.1" height="316.0" fill="#FFFBEB" fill-opacity="0.55"/>
+<line x1="641.9" y1="90.0" x2="641.9" y2="406.0" stroke="#CBD5E1" stroke-dasharray="4,3" stroke-width="1.1"/>
+<text x="599.0" y="103.0" text-anchor="middle" style="font-size:8.2px;font-weight:600;fill:#64748B;">Erasure Regime</text>
+<text x="723.0" y="103.0" text-anchor="middle" style="font-size:8.2px;font-weight:600;fill:#B45309;">Non-Erasure + 3.83× Trap</text>
+<line x1="556.0" y1="406.0" x2="804.0" y2="406.0" stroke="#E2E8F0"/>
+<text x="551.0" y="409.2" text-anchor="end" class="tick" fill="#2563EB">0.0</text>
+<text x="809.0" y="409.2" text-anchor="start" class="tick" fill="#DC2626">0.00</text>
+<line x1="556.0" y1="349.6" x2="804.0" y2="349.6" stroke="#E2E8F0"/>
+<text x="551.0" y="352.8" text-anchor="end" class="tick" fill="#2563EB">0.2</text>
+<text x="809.0" y="352.8" text-anchor="start" class="tick" fill="#DC2626">0.08</text>
+<line x1="556.0" y1="293.1" x2="804.0" y2="293.1" stroke="#E2E8F0"/>
+<text x="551.0" y="296.3" text-anchor="end" class="tick" fill="#2563EB">0.4</text>
+<text x="809.0" y="296.3" text-anchor="start" class="tick" fill="#DC2626">0.16</text>
+<line x1="556.0" y1="236.7" x2="804.0" y2="236.7" stroke="#E2E8F0"/>
+<text x="551.0" y="239.9" text-anchor="end" class="tick" fill="#2563EB">0.6</text>
+<text x="809.0" y="239.9" text-anchor="start" class="tick" fill="#DC2626">0.24</text>
+<line x1="556.0" y1="180.3" x2="804.0" y2="180.3" stroke="#E2E8F0"/>
+<text x="551.0" y="183.5" text-anchor="end" class="tick" fill="#2563EB">0.8</text>
+<text x="809.0" y="183.5" text-anchor="start" class="tick" fill="#DC2626">0.32</text>
+<line x1="556.0" y1="123.9" x2="804.0" y2="123.9" stroke="#E2E8F0"/>
+<text x="551.0" y="127.1" text-anchor="end" class="tick" fill="#2563EB">1.0</text>
+<text x="809.0" y="127.1" text-anchor="start" class="tick" fill="#DC2626">0.40</text>
+<line x1="556.0" y1="90.0" x2="556.0" y2="406.0" stroke="#2563EB" stroke-width="1.2"/>
+<line x1="804.0" y1="90.0" x2="804.0" y2="406.0" stroke="#DC2626" stroke-width="1.2"/>
+<line x1="556.0" y1="406.0" x2="804.0" y2="406.0" stroke="#334155" stroke-width="1.2"/>
+<text x="524.0" y="248.0" text-anchor="middle" transform="rotate(-90 524.0 248.0)" class="axis-l" fill="#2563EB">P1 Recall @ P2≥80%</text>
+<text x="841.0" y="248.0" text-anchor="middle" transform="rotate(90 841.0 248.0)" class="axis-l" fill="#DC2626">Trap |P1 − RAND| Full AUC</text>
+<line x1="577.4" y1="406.0" x2="577.4" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="571.4" y="422.0" text-anchor="middle" class="tick">124M</text>
+<line x1="598.6" y1="406.0" x2="598.6" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="605.6" y="422.0" text-anchor="middle" class="tick">162M</text>
+<line x1="687.1" y1="406.0" x2="687.1" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="687.1" y="422.0" text-anchor="middle" class="tick">494M</text>
+<line x1="777.7" y1="406.0" x2="777.7" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="777.7" y="422.0" text-anchor="middle" class="tick">1.54B</text>
+<text x="680.0" y="438.0" text-anchor="middle" class="axis-l">Model Scale (Params, log₁₀)</text>
+<polyline points="577.5,406.0 598.6,405.3 687.1,146.3 777.7,241.8" fill="none" stroke="#2563EB" stroke-width="2.4"/>
+<polyline points="577.5,340.1 598.6,354.6 687.1,190.2 777.7,166.1" fill="none" stroke="#DC2626" stroke-width="2.4"/>
+<circle cx="577.5" cy="406.0" r="4.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="575.5" y="396.0" text-anchor="middle" class="val" fill="#2563EB">0.000</text>
+<circle cx="598.6" cy="405.3" r="4.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="618.6" y="399.3" text-anchor="middle" class="val" fill="#2563EB">0.003</text>
+<circle cx="687.1" cy="146.3" r="4.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="689.1" y="136.3" text-anchor="middle" class="val" fill="#2563EB">0.920</text>
+<circle cx="777.7" cy="241.8" r="4.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="773.7" y="257.8" text-anchor="middle" class="val" fill="#2563EB">0.582</text>
+<rect x="573.8" y="336.4" width="7.4" height="7.4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="575.5" y="330.1" text-anchor="middle" class="val" fill="#DC2626">0.093</text>
+<rect x="594.9" y="350.9" width="7.4" height="7.4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="586.6" y="370.6" text-anchor="middle" class="val" fill="#DC2626">0.073</text>
+<rect x="683.4" y="186.5" width="7.4" height="7.4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="709.1" y="203.2" text-anchor="middle" class="val" fill="#DC2626">0.306</text>
+<rect x="774.0" y="162.4" width="7.4" height="7.4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="771.7" y="156.1" text-anchor="middle" class="val" fill="#DC2626">0.340</text>
+<rect x="561.0" y="113.0" width="114.0" height="56.0" fill="#FFFFFF" fill-opacity="0.95" stroke="#CBD5E1" rx="4"/>
+<text x="567.0" y="127.0" class="callout-h" fill="#DC2626">Trap ↑ 3.83×</text>
+<text x="567.0" y="139.0" style="font-size:8.3px;fill:#334155;">p = 6.9e-5</text>
+<text x="567.0" y="152.0" style="font-size:8.3px;font-weight:600;fill:#2563EB;">P1@80: .001→.824</text>
+<text x="567.0" y="163.0" style="font-size:8.3px;fill:#334155;">MW p = 0.0003</text>
+<circle cx="564" cy="453.0" r="4.0" fill="#2563EB"/>
+<text x="573" y="456.0" class="leg">P1 recall @ P2≥80% (left)</text>
+<rect x="560" y="466.0" width="8" height="8" fill="#DC2626"/>
+<text x="573" y="473.0" class="leg">Trap |P1−RAND| Full AUC (right)</text>
+<text x="1048.0" y="76.0" text-anchor="middle" class="panel-t">C. SNP Latch-Release (N=23)</text>
+<rect x="918.0" y="90.0" width="54.3" height="316.0" fill="#F1F5F9"/>
+<rect x="972.3" y="90.0" width="205.7" height="316.0" fill="#ECFDF5" fill-opacity="0.7"/>
+<line x1="918.0" y1="378.4" x2="1178.0" y2="378.4" stroke="#E2E8F0" />
+<text x="912.0" y="381.6" text-anchor="end" class="tick">-0.4</text>
+<line x1="918.0" y1="317.0" x2="1178.0" y2="317.0" stroke="#E2E8F0" />
+<text x="912.0" y="320.2" text-anchor="end" class="tick">-0.2</text>
+<line x1="918.0" y1="255.7" x2="1178.0" y2="255.7" stroke="#64748B" stroke-dasharray="3,2"/>
+<text x="912.0" y="258.9" text-anchor="end" class="tick">+0.0</text>
+<line x1="918.0" y1="194.3" x2="1178.0" y2="194.3" stroke="#E2E8F0" />
+<text x="912.0" y="197.5" text-anchor="end" class="tick">+0.2</text>
+<line x1="918.0" y1="133.0" x2="1178.0" y2="133.0" stroke="#E2E8F0" />
+<text x="912.0" y="136.2" text-anchor="end" class="tick">+0.4</text>
+<line x1="972.3" y1="90.0" x2="972.3" y2="406.0" stroke="#059669" stroke-dasharray="4,3" stroke-width="1.3"/>
+<text x="976.3" y="103.0" style="font-size:8.3px;font-weight:700;fill:#065F46;">Latch broken (&lt;0.90)</text>
+<text x="921.0" y="103.0" style="font-size:8.0px;font-weight:600;fill:#64748B;">Locked</text>
+<line x1="918.0" y1="90.0" x2="918.0" y2="406.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="918.0" y1="406.0" x2="1178.0" y2="406.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="933.5" y1="406.0" x2="933.5" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="933.5" y="422.0" text-anchor="middle" class="tick">0.0</text>
+<line x1="1011.1" y1="406.0" x2="1011.1" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="1011.1" y="422.0" text-anchor="middle" class="tick">0.2</text>
+<line x1="1088.7" y1="406.0" x2="1088.7" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="1088.7" y="422.0" text-anchor="middle" class="tick">0.4</text>
+<line x1="1166.4" y1="406.0" x2="1166.4" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="1166.4" y="422.0" text-anchor="middle" class="tick">0.6</text>
+<text x="1048.0" y="438.0" text-anchor="middle" class="axis-l">P1 Drop by α=0.5 SNP (init)</text>
+<text x="884.0" y="248.0" text-anchor="middle" transform="rotate(-90 884.0 248.0)" class="axis-l">SNP Selective Inter. (Full AUC)</text>
+<line x1="921.0" y1="253.4" x2="969.3" y2="253.4" stroke="#475569" stroke-width="2.6"/>
+<line x1="976.3" y1="184.9" x2="1174.0" y2="184.9" stroke="#059669" stroke-width="2.6"/>
+<text x="1173.0" y="179.9" text-anchor="end" class="val" fill="#065F46">mean +0.231 (n=7)</text>
+<circle cx="959.3" cy="245.5" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="962.3" cy="223.1" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="974.5" cy="213.6" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<circle cx="954.7" cy="221.0" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="953.2" cy="252.7" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="977.5" cy="172.1" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<circle cx="1010.8" cy="134.5" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<circle cx="995.7" cy="184.8" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<circle cx="1089.7" cy="197.6" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<circle cx="1156.4" cy="279.4" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<circle cx="944.1" cy="223.5" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="933.5" cy="259.2" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="944.1" cy="260.4" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="938.1" cy="248.9" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="936.6" cy="250.3" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<polygon points="944.1,241.1 948.3,245.3 944.1,249.5 939.9,245.3" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+<polygon points="933.5,383.8 937.7,388.0 933.5,392.2 929.3,388.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+<polygon points="944.1,301.2 948.3,305.4 944.1,309.6 939.9,305.4" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+<polygon points="938.1,271.0 942.3,275.2 938.1,279.4 933.9,275.2" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+<polygon points="936.6,201.6 940.8,205.8 936.6,210.0 932.4,205.8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+<circle cx="957.8" cy="231.4" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="941.1" cy="218.3" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="1135.1" cy="112.3" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<rect x="1006.0" y="340.0" width="166.0" height="58.0" fill="#FFFFFF" fill-opacity="0.95" stroke="#6EE7B7" stroke-width="1.1" rx="4"/>
+<text x="1013.0" y="354.0" class="callout-h" fill="#065F46">Broken vs. Locked Mean</text>
+<text x="1013.0" y="368.0" class="callout-b">+0.231 (n=7) vs +0.008 (n=16)</text>
+<text x="1013.0" y="381.0" class="callout-b">exact perm p_2s = 0.0023</text>
+<text x="1013.0" y="393.0" class="callout-b">Spearman ρ = +0.545 (p=0.0086)</text>
+<circle cx="922" cy="453.0" r="3.8" fill="#059669" stroke="#064E3B" stroke-width="1"/>
+<text x="931" y="456.0" class="leg">Broken (&lt;0.90, n=7)</text>
+<circle cx="1058" cy="453.0" r="3.6" fill="#64748B" stroke="#1E293B" stroke-width="0.9"/>
+<text x="1067" y="456.0" class="leg">Locked D13</text>
+<polygon points="922,465.0 926,469.0 922,473.0 918,469.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+<text x="931" y="473.0" class="leg">Locked VARBIND (n=5)</text>
+<line x1="1056" y1="469.0" x2="1070" y2="469.0" stroke="#059669" stroke-width="2.4"/>
+<text x="1074" y="473.0" class="leg">Group means</text>
+</svg>
+
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs">
+          <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <span class="font-bold text-[var(--error)]">Pure Weight Topology:</span>
+            <span class="text-[var(--muted-foreground)]"> Memorized LLMs lose <span class="font-semibold text-[var(--foreground)]">17/18</span> to exact layerwise norm-matched random offsets (<code class="text-xs">p = 0.00011</code>) and <span class="font-semibold text-[var(--foreground)]">17/18</span> to shuffled weights (<code class="text-xs">p = 0.000046</code>).</span>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <span class="font-bold text-[var(--warning)]">Surprise #1 · Trap Without Forgetting:</span>
+            <span class="text-[var(--muted-foreground)]"> Qwen 0.5B &amp; 1.5B keep <span class="font-semibold text-[var(--foreground)]">58%&ndash;92%</span> of memorized facts (vs. 0% in small LLMs), yet their learning trap amplifies <span class="font-semibold text-[var(--foreground)]">3.83&times;</span> (<code class="text-xs">p = 0.00007</code>).</span>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <span class="font-bold text-[var(--success)]">Surprise #2 · Latch-Release Threshold:</span>
+            <span class="text-[var(--muted-foreground)]"> Shrink-and-Perturb selectively rescues memorized LLMs (<code class="text-xs">p = 0.00015</code>) — <span class="font-semibold text-[var(--foreground)]">+0.231</span> when latch breaks &lt;90% vs. <span class="font-semibold text-[var(--foreground)]">+0.008</span> when still locked (<code class="text-xs">p = 0.0023</code>).</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-xs text-[var(--muted-foreground)] pt-2.5 border-t border-[var(--card-border)] flex flex-wrap justify-between gap-2">
+        <span>Models: gpt2 (124M), pythia-160m (162M), Qwen2.5-0.5B (494M), Qwen2.5-1.5B (1.54B) · 262,144 exact sign flips</span>
+        <span>Multi-task Gate 5 pool: p = 0.00061</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 8: DISCOVERY 3 HIDDEN CHANNELS (FIG 3) ==================== -->
+    <section class="slide-panel flex-col justify-between rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-sm p-5 sm:p-8 min-h-[540px]" data-title="Discovery 3: Why Cells Need Hidden Channels">
+      <div class="space-y-3.5">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-2">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Discovery 3 · Shared-Port Simplex &amp; Hidden Channels (LAW-1 &amp; LAW-2)</div>
+            <h2 class="text-xl sm:text-2xl font-bold mt-0.5 text-[var(--foreground)]">Identical cells can&rsquo;t both remember &amp; self-repair without hidden channels</h2>
+          </div>
+          <div class="flex flex-wrap gap-1.5 shrink-0">
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--error)]">dim_Z = 0: 0% Pass</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--success)]">NCA Repair: +13.75 dB</span>
+          </div>
+        </div>
+
+        <div class="pub-fig-frame w-full overflow-x-auto rounded-xl border border-[var(--border)] p-1.5 shadow-sm" style="background:#ffffff;">
+          <div class="min-w-[660px]">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" class="pub-fig-3" role="img">
+<style>
+
+  .pub-fig-3 text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1E293B; }
+  .pub-fig-3 .title { font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-3 .subtitle { font-size: 10.6px; fill: #475569; }
+  .pub-fig-3 .panel-t { font-size: 12px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-3 .sub-t { font-size: 10.5px; font-weight: 700; fill: #1E293B; }
+  .pub-fig-3 .axis-l { font-size: 10px; font-weight: 600; fill: #334155; }
+  .pub-fig-3 .tick { font-size: 9.3px; fill: #475569; }
+  .pub-fig-3 .val { font-size: 9px; font-weight: 600; }
+  .pub-fig-3 .val-sm { font-size: 8.3px; font-weight: 600; }
+  .pub-fig-3 .leg { font-size: 9.4px; fill: #334155; }
+  .pub-fig-3 .callout-h { font-size: 9.4px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-3 .callout-b { font-size: 8.9px; fill: #334155; }
+  .pub-fig-3 .kpi-num { font-size: 17px; font-weight: 700; }
+  .pub-fig-3 .kpi-lbl { font-size: 8.5px; font-weight: 600; fill: #475569; }
+</style>
+<rect x="0.5" y="0.5" width="1099" height="459" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" rx="6"/>
+<text x="26" y="26" class="title">Fig 3. Shared-Port Capacity Simplex &amp; Orthogonal Hidden-Channel Necessity (BPTT RNN &amp; 2D Growing NCA)</text>
+<text x="26" y="44" class="subtitle">A: Gate 2 EXP_N1 BPTT RNN Pareto scatter on shared 3-bit port (same-schedule ρ=-1.000, 0/45 breaches; dual-schedule dim_Z=4 reaches 6.000b). B: Real 40×40 Mordvintsev Growing NCA (N=5).</text>
+<text x="269.0" y="70.0" text-anchor="middle" class="panel-t">A. EXP_N1 BPTT RNN Pareto Frontier (m = 3.0-bit Port)</text>
+<polygon points="83.7,355.0 445.8,355.0 83.7,104.8" fill="#EFF6FF" fill-opacity="0.72"/>
+<line x1="83.7" y1="84.0" x2="83.7" y2="370.0" stroke="#E2E8F0"/>
+<line x1="62.0" y1="355.0" x2="476.0" y2="355.0" stroke="#E2E8F0"/>
+<text x="83.7" y="385.0" text-anchor="middle" class="tick">0.0</text>
+<text x="55.0" y="358.2" text-anchor="end" class="tick">0.0</text>
+<line x1="204.4" y1="84.0" x2="204.4" y2="370.0" stroke="#E2E8F0"/>
+<line x1="62.0" y1="271.6" x2="476.0" y2="271.6" stroke="#E2E8F0"/>
+<text x="204.4" y="385.0" text-anchor="middle" class="tick">1.0</text>
+<text x="55.0" y="274.8" text-anchor="end" class="tick">1.0</text>
+<line x1="325.1" y1="84.0" x2="325.1" y2="370.0" stroke="#E2E8F0"/>
+<line x1="62.0" y1="188.2" x2="476.0" y2="188.2" stroke="#E2E8F0"/>
+<text x="325.1" y="385.0" text-anchor="middle" class="tick">2.0</text>
+<text x="55.0" y="191.4" text-anchor="end" class="tick">2.0</text>
+<line x1="445.8" y1="84.0" x2="445.8" y2="370.0" stroke="#E2E8F0"/>
+<line x1="62.0" y1="104.8" x2="476.0" y2="104.8" stroke="#E2E8F0"/>
+<text x="445.8" y="385.0" text-anchor="middle" class="tick">3.0</text>
+<text x="55.0" y="108.0" text-anchor="end" class="tick">3.0</text>
+<line x1="62.0" y1="84.0" x2="62.0" y2="370.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="62.0" y1="370.0" x2="476.0" y2="370.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="83.7" y1="104.8" x2="445.8" y2="355.0" stroke="#DC2626" stroke-width="2.1" stroke-dasharray="6,3"/>
+<text x="296.2" y="242.6" text-anchor="middle" transform="rotate(34.7 296.2 242.6)" class="val" fill="#DC2626">Simplex Bound: C_mem + C_step_cond = 3.0b</text>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="199.7,350.9 203.8,355.0 199.7,359.1 195.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="130.8,350.9 134.9,355.0 130.8,359.1 126.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="163.4,350.9 167.5,355.0 163.4,359.1 159.3,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="173.7,350.9 177.8,355.0 173.7,359.1 169.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="164.9,350.9 169.0,355.0 164.9,359.1 160.8,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="433.0,350.9 437.1,355.0 433.0,359.1 428.9,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="442.6,350.9 446.7,355.0 442.6,359.1 438.5,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="440.4,350.9 444.5,355.0 440.4,359.1 436.3,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="445.8,350.9 449.9,355.0 445.8,359.1 441.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="86.0,350.9 90.1,355.0 86.0,359.1 81.9,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="83.7,350.9 87.8,355.0 83.7,359.1 79.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="206.3,350.9 210.4,355.0 206.3,359.1 202.2,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="189.0,350.9 193.1,355.0 189.0,359.1 184.9,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="207.4,350.9 211.5,355.0 207.4,359.1 203.3,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="213.4,350.9 217.5,355.0 213.4,359.1 209.3,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="257.0,350.9 261.1,355.0 257.0,359.1 252.9,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="308.6,350.9 312.7,355.0 308.6,359.1 304.5,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="298.3,350.9 302.4,355.0 298.3,359.1 294.2,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="301.3,350.9 305.4,355.0 301.3,359.1 297.2,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="305.9,350.9 310.0,355.0 305.9,359.1 301.8,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="323.0,350.9 327.1,355.0 323.0,359.1 318.9,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="341.1,350.9 345.2,355.0 341.1,359.1 337.0,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="292.2,350.9 296.3,355.0 292.2,359.1 288.1,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="290.2,350.9 294.3,355.0 290.2,359.1 286.1,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="298.9,350.9 303.0,355.0 298.9,359.1 294.8,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="286.7,350.9 290.8,355.0 286.7,359.1 282.6,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="385.5,350.9 389.6,355.0 385.5,359.1 381.4,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="376.9,350.9 381.0,355.0 376.9,359.1 372.8,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="363.0,350.9 367.1,355.0 363.0,359.1 358.9,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="369.6,350.9 373.7,355.0 369.6,359.1 365.5,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="370.9,350.9 375.0,355.0 370.9,359.1 366.8,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="385.5,350.9 389.6,355.0 385.5,359.1 381.4,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="385.5,350.9 389.6,355.0 385.5,359.1 381.4,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="374.2,350.9 378.3,355.0 374.2,359.1 370.1,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="380.8,350.9 384.9,355.0 380.8,359.1 376.7,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<polygon points="385.5,350.9 389.6,355.0 385.5,359.1 381.4,355.0" fill="#D97706" fill-opacity="0.55" stroke="#92400E" stroke-width="0.7"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="83.7" cy="104.8" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="163.9" cy="265.3" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="208.1" cy="287.1" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="182.2" cy="255.9" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="146.0" cy="248.1" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="148.7" cy="254.1" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<circle cx="445.8" cy="355.0" r="4.3" fill="#2563EB" fill-opacity="0.62" stroke="#1E40AF" stroke-width="0.9"/>
+<rect x="410.5" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="400.7" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="322.9" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="341.4" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="429.3" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="360.7" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="339.9" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="409.6" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="396.3" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="376.4" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="395.5" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="425.8" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="424.1" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="438.8" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="436.6" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="433.0" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="436.6" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="438.8" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="425.7" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="112.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="101.1" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="115.9" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="403.2" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="398.9" y="102.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="101.5" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="376.6" y="115.7" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="121.3" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="101.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="101.1" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="349.3" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="302.2" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="321.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="330.0" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="442.0" y="317.6" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="381.7" y="351.2" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="381.7" y="351.2" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="381.7" y="351.2" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="381.7" y="351.2" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="321.3" y="351.2" width="7.6" height="7.6" fill="#059669" fill-opacity="0.65" stroke="#065F46" stroke-width="0.9"/>
+<rect x="255.1" y="126.5" width="176" height="36" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1" rx="4"/>
+<text x="262.1" y="140.5" class="callout-h" fill="#065F46">Dual-Schedule dim_Z=4</text>
+<text x="262.1" y="154.5" class="callout-b">Reaches (3,3) = 6.000b (39/45)</text>
+<line x1="431.1" y1="136.5" x2="438.6" y2="108.2" stroke="#059669" stroke-width="1.2"/>
+<rect x="89.8" y="193.2" width="138" height="36" fill="#FFFFFF" fill-opacity="0.94" stroke="#93C5FD" stroke-width="1" rx="4"/>
+<text x="96.8" y="207.2" class="callout-h" fill="#1E40AF">Same-Schedule dim_Z=4</text>
+<text x="96.8" y="221.2" class="callout-b">ρ = -1.000 · 0/45 breaches</text>
+<rect x="91.0" y="308.3" width="192" height="22" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1" rx="3.5"/>
+<text x="187.0" y="322.3" text-anchor="middle" class="val-sm" fill="#92400E">dim_Z=0 (n=90): C_step_cond = 0.000b</text>
+<line x1="187.0" y1="330.3" x2="198.4" y2="350.8" stroke="#D97706" stroke-width="1.1"/>
+<text x="269.0" y="403.0" text-anchor="middle" class="axis-l">Memory Capacity C_mem [bits]</text>
+<text x="18" y="227.0" text-anchor="middle" transform="rotate(-90 18 227.0)" class="axis-l">Conditional Ashby Homeostasis C_step_cond [bits]</text>
+<circle cx="70" cy="423.0" r="4.0" fill="#2563EB" stroke="#1E40AF" stroke-width="0.9"/>
+<text x="79" y="426.0" class="leg">Same-sched dim_Z=4 (n=45)</text>
+<rect x="234" y="419.0" width="8" height="8" fill="#059669" stroke="#065F46" stroke-width="0.9"/>
+<text x="247" y="426.0" class="leg">Dual-sched dim_Z=4 (n=45)</text>
+<polygon points="70,435.0 74,439.0 70,443.0 66,439.0" fill="#D97706" stroke="#92400E" stroke-width="0.9"/>
+<text x="79" y="442.0" class="leg">Memoryless dim_Z=0 (same &amp; dual, n=90)</text>
+<text x="815.0" y="70.0" text-anchor="middle" class="panel-t">B. Real 2D 40×40 Mordvintsev Growing NCA (Gecko, N=5)</text>
+<text x="625.0" y="95.0" text-anchor="middle" class="sub-t">Hole-Repair PSNR [dB]</text>
+<line x1="556.0" y1="370.0" x2="694.0" y2="370.0" stroke="#E2E8F0"/>
+<text x="551.0" y="373.2" text-anchor="end" class="tick">0</text>
+<line x1="556.0" y1="280.7" x2="694.0" y2="280.7" stroke="#E2E8F0"/>
+<text x="551.0" y="283.9" text-anchor="end" class="tick">10</text>
+<line x1="556.0" y1="191.3" x2="694.0" y2="191.3" stroke="#E2E8F0"/>
+<text x="551.0" y="194.5" text-anchor="end" class="tick">20</text>
+<line x1="556.0" y1="102.0" x2="694.0" y2="102.0" stroke="#E2E8F0"/>
+<text x="551.0" y="105.2" text-anchor="end" class="tick">30</text>
+<line x1="556.0" y1="102.0" x2="556.0" y2="370.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="556.0" y1="370.0" x2="694.0" y2="370.0" stroke="#334155" stroke-width="1.2"/>
+<rect x="568.7" y="158.4" width="30.0" height="211.6" fill="#059669" rx="2.5"/>
+<line x1="583.7" y1="145.2" x2="583.7" y2="171.7" stroke="#0F172A" stroke-width="1.2"/>
+<line x1="579.7" y1="145.2" x2="587.7" y2="145.2" stroke="#0F172A" stroke-width="1.2"/>
+<line x1="579.7" y1="171.7" x2="587.7" y2="171.7" stroke="#0F172A" stroke-width="1.2"/>
+<text x="583.7" y="140.2" text-anchor="middle" class="val" fill="#059669">23.69</text>
+<text x="583.7" y="384.0" text-anchor="middle" class="tick">16ch</text>
+<rect x="610.0" y="281.3" width="30.0" height="88.7" fill="#D97706" rx="2.5"/>
+<line x1="625.0" y1="267.5" x2="625.0" y2="295.1" stroke="#0F172A" stroke-width="1.2"/>
+<line x1="621.0" y1="267.5" x2="629.0" y2="267.5" stroke="#0F172A" stroke-width="1.2"/>
+<line x1="621.0" y1="295.1" x2="629.0" y2="295.1" stroke="#0F172A" stroke-width="1.2"/>
+<text x="625.0" y="262.5" text-anchor="middle" class="val" fill="#D97706">9.93</text>
+<text x="625.0" y="384.0" text-anchor="middle" class="tick">4ch</text>
+<rect x="651.3" y="288.3" width="30.0" height="81.7" fill="#94A3B8" rx="2.5"/>
+<text x="666.3" y="283.3" text-anchor="middle" class="val" fill="#64748B">9.15</text>
+<text x="666.3" y="384.0" text-anchor="middle" class="tick">Rand</text>
+<text x="809.0" y="95.0" text-anchor="middle" class="sub-t">Foreground IoU</text>
+<line x1="740.0" y1="370.0" x2="878.0" y2="370.0" stroke="#E2E8F0"/>
+<text x="735.0" y="373.2" text-anchor="end" class="tick">0.00</text>
+<line x1="740.0" y1="311.7" x2="878.0" y2="311.7" stroke="#E2E8F0"/>
+<text x="735.0" y="314.9" text-anchor="end" class="tick">0.25</text>
+<line x1="740.0" y1="253.5" x2="878.0" y2="253.5" stroke="#E2E8F0"/>
+<text x="735.0" y="256.7" text-anchor="end" class="tick">0.50</text>
+<line x1="740.0" y1="195.2" x2="878.0" y2="195.2" stroke="#E2E8F0"/>
+<text x="735.0" y="198.4" text-anchor="end" class="tick">0.75</text>
+<line x1="740.0" y1="137.0" x2="878.0" y2="137.0" stroke="#E2E8F0"/>
+<text x="735.0" y="140.2" text-anchor="end" class="tick">1.00</text>
+<line x1="740.0" y1="102.0" x2="740.0" y2="370.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="740.0" y1="370.0" x2="878.0" y2="370.0" stroke="#334155" stroke-width="1.2"/>
+<rect x="752.7" y="155.1" width="30.0" height="214.9" fill="#059669" rx="2.5"/>
+<line x1="767.7" y1="147.9" x2="767.7" y2="162.4" stroke="#0F172A" stroke-width="1.2"/>
+<line x1="763.7" y1="147.9" x2="771.7" y2="147.9" stroke="#0F172A" stroke-width="1.2"/>
+<line x1="763.7" y1="162.4" x2="771.7" y2="162.4" stroke="#0F172A" stroke-width="1.2"/>
+<text x="767.7" y="142.9" text-anchor="middle" class="val" fill="#059669">0.922</text>
+<text x="767.7" y="384.0" text-anchor="middle" class="tick">16ch</text>
+<rect x="794.0" y="272.4" width="30.0" height="97.6" fill="#D97706" rx="2.5"/>
+<line x1="809.0" y1="263.4" x2="809.0" y2="281.5" stroke="#0F172A" stroke-width="1.2"/>
+<line x1="805.0" y1="263.4" x2="813.0" y2="263.4" stroke="#0F172A" stroke-width="1.2"/>
+<line x1="805.0" y1="281.5" x2="813.0" y2="281.5" stroke="#0F172A" stroke-width="1.2"/>
+<text x="809.0" y="258.4" text-anchor="middle" class="val" fill="#D97706">0.419</text>
+<text x="809.0" y="384.0" text-anchor="middle" class="tick">4ch</text>
+<rect x="835.3" y="368.3" width="30.0" height="1.7" fill="#94A3B8" rx="2.5"/>
+<text x="850.3" y="363.3" text-anchor="middle" class="val" fill="#64748B">0.007</text>
+<text x="850.3" y="384.0" text-anchor="middle" class="tick">Rand</text>
+<text x="993.0" y="95.0" text-anchor="middle" class="sub-t">Ashby C_step_cond [bits]</text>
+<line x1="924.0" y1="370.0" x2="1062.0" y2="370.0" stroke="#E2E8F0"/>
+<text x="919.0" y="373.2" text-anchor="end" class="tick">0.0</text>
+<line x1="924.0" y1="318.5" x2="1062.0" y2="318.5" stroke="#E2E8F0"/>
+<text x="919.0" y="321.7" text-anchor="end" class="tick">0.5</text>
+<line x1="924.0" y1="266.9" x2="1062.0" y2="266.9" stroke="#E2E8F0"/>
+<text x="919.0" y="270.1" text-anchor="end" class="tick">1.0</text>
+<line x1="924.0" y1="215.4" x2="1062.0" y2="215.4" stroke="#E2E8F0"/>
+<text x="919.0" y="218.6" text-anchor="end" class="tick">1.5</text>
+<line x1="924.0" y1="163.8" x2="1062.0" y2="163.8" stroke="#E2E8F0"/>
+<text x="919.0" y="167.0" text-anchor="end" class="tick">2.0</text>
+<line x1="924.0" y1="112.3" x2="1062.0" y2="112.3" stroke="#E2E8F0"/>
+<text x="919.0" y="115.5" text-anchor="end" class="tick">2.5</text>
+<line x1="924.0" y1="102.0" x2="924.0" y2="370.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="924.0" y1="370.0" x2="1062.0" y2="370.0" stroke="#334155" stroke-width="1.2"/>
+<rect x="936.7" y="176.0" width="30.0" height="194.0" fill="#059669" rx="2.5"/>
+<line x1="951.7" y1="142.4" x2="951.7" y2="209.6" stroke="#0F172A" stroke-width="1.2"/>
+<line x1="947.7" y1="142.4" x2="955.7" y2="142.4" stroke="#0F172A" stroke-width="1.2"/>
+<line x1="947.7" y1="209.6" x2="955.7" y2="209.6" stroke="#0F172A" stroke-width="1.2"/>
+<text x="951.7" y="137.4" text-anchor="middle" class="val" fill="#059669">1.882</text>
+<text x="951.7" y="384.0" text-anchor="middle" class="tick">16ch</text>
+<rect x="978.0" y="367.5" width="30.0" height="2.5" fill="#D97706" rx="1"/>
+<text x="993.0" y="365.0" text-anchor="middle" class="val" fill="#D97706">0.000</text>
+<text x="993.0" y="384.0" text-anchor="middle" class="tick">4ch</text>
+<rect x="1019.3" y="333.1" width="30.0" height="36.9" fill="#94A3B8" rx="2.5"/>
+<text x="1034.3" y="328.1" text-anchor="middle" class="val" fill="#64748B">0.358</text>
+<text x="1034.3" y="384.0" text-anchor="middle" class="tick">Rand</text>
+<text x="815.0" y="403.0" text-anchor="middle" class="callout-b">16-ch vs 4-ch: +13.75 dB PSNR · 0.922 vs 0.419 IoU · 1.882b vs 0.000b (zero hidden-Z loss supervision)</text>
+<rect x="556" y="418.0" width="11" height="9" fill="#059669" rx="1.5"/>
+<text x="571" y="426.0" class="leg">NCA_16CH (12 hidden Z, N=5)</text>
+<rect x="752" y="418.0" width="11" height="9" fill="#D97706" rx="1.5"/>
+<text x="767" y="426.0" class="leg">NCA_4CH (dim_Z=0, N=5)</text>
+<rect x="920" y="418.0" width="11" height="9" fill="#94A3B8" rx="1.5"/>
+<text x="935" y="426.0" class="leg">Untrained 16-ch Null (N=3)</text>
+</svg>
+
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)] text-xs sm:text-sm text-[var(--foreground)] leading-relaxed">
+          <span class="font-bold text-[var(--primary)]">Plain-English Analogy — The Single Phone Line:</span>
+          Trying to hold a long-term memory <em>and</em> erase external shocks on one shared visible channel obeys a hard budget (<code class="text-xs">C_mem + C_step &le; m</code>, <span class="font-semibold">0 violations</span> across every substrate). If every cell runs the same rule with zero private scratchpad (<code class="text-xs">dim_Z = 0</code>), multitasking is <span class="font-semibold text-[var(--error)]">mathematically impossible (0%)</span>. Adding <span class="font-semibold text-[var(--success)]">hidden internal channels</span> unlocks 100% coexistence — confirmed in a real 2D 16-channel Growing NCA, where deleting the 12 hidden channels crashed permanent hole repair by <span class="font-semibold">&minus;13.75 dB</span> (23.69 &rarr; 9.93 dB) and dropped active error-absorption from <span class="font-semibold">1.882 bits &rarr; 0.000 bits</span> (<code class="text-xs">p = 0.031</code>).
+        </div>
+      </div>
+
+      <div class="text-xs text-[var(--muted-foreground)] pt-2.5 border-t border-[var(--card-border)] flex flex-wrap justify-between gap-2">
+        <span>BPTT spontaneously discovers 6.000b dual-schedule hidden-channel separation with zero supervision on Z</span>
+        <span>40&times;40 Gecko NCA · N = 5 seeds</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 9: DISCOVERY 4 SIGN FLIP (FIG 4) ==================== -->
+    <section class="slide-panel flex-col justify-between rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-sm p-5 sm:p-8 min-h-[540px]" data-title="Discovery 4: The 100% Fault-Tolerance Sign Flip">
+      <div class="space-y-3.5">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-2">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Discovery 4 · Theorem G4.2 &amp; Live GPU Red-Team Discovery</div>
+            <h2 class="text-xl sm:text-2xl font-bold mt-0.5 text-[var(--foreground)]">A 100% flip in how AI architectures survive noise vs. glitches</h2>
+          </div>
+          <div class="flex flex-wrap gap-1.5 shrink-0">
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--warning)]">4-Bit Noise: Unshared 8/8</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--primary)]">Lethal Glitches: Looped 10/10</span>
+          </div>
+        </div>
+
+        <div class="pub-fig-frame w-full overflow-x-auto rounded-xl border border-[var(--border)] p-1.5 shadow-sm" style="background:#ffffff;">
+          <div class="min-w-[660px]">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 460" class="pub-fig-4" role="img">
+<style>
+
+  .pub-fig-4 text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1E293B; }
+  .pub-fig-4 .title { font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-4 .subtitle { font-size: 10.6px; fill: #475569; }
+  .pub-fig-4 .panel-t { font-size: 12px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-4 .sub-t { font-size: 10.5px; font-weight: 700; fill: #1E293B; }
+  .pub-fig-4 .axis-l { font-size: 10px; font-weight: 600; fill: #334155; }
+  .pub-fig-4 .tick { font-size: 9.3px; fill: #475569; }
+  .pub-fig-4 .val { font-size: 9px; font-weight: 600; }
+  .pub-fig-4 .val-sm { font-size: 8.3px; font-weight: 600; }
+  .pub-fig-4 .leg { font-size: 9.4px; fill: #334155; }
+  .pub-fig-4 .callout-h { font-size: 9.4px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-4 .callout-b { font-size: 8.9px; fill: #334155; }
+  .pub-fig-4 .kpi-num { font-size: 17px; font-weight: 700; }
+  .pub-fig-4 .kpi-lbl { font-size: 8.5px; font-weight: 600; fill: #475569; }
+</style>
+<rect x="0.5" y="0.5" width="1149" height="459" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" rx="6"/>
+<text x="26" y="26" class="title">Fig 4. 100% Fault-Tolerance Sign Flip: Bounded 4-Bit vs. Lethal Single-Parameter Noise (G4-RT2)</text>
+<text x="26" y="44" class="subtitle">Identical Transformers (5.86× param ratio, N=3×40 copies): UNSHARED wins 8/8 on bounded 4-bit flips, but LOOPED wins 7/7 (fp32) &amp; 3/3 (±100 spikes).</text>
+<text x="300.0" y="72.0" text-anchor="middle" class="panel-t">A. Bounded 4-Bit Quantization Flips (UNSHARED Wins 8/8)</text>
+<line x1="60.0" y1="372.0" x2="540.0" y2="372.0" stroke="#E2E8F0"/>
+<text x="54.0" y="375.2" text-anchor="end" class="tick">0%</text>
+<line x1="60.0" y1="318.0" x2="540.0" y2="318.0" stroke="#E2E8F0"/>
+<text x="54.0" y="321.2" text-anchor="end" class="tick">20%</text>
+<line x1="60.0" y1="264.1" x2="540.0" y2="264.1" stroke="#E2E8F0"/>
+<text x="54.0" y="267.3" text-anchor="end" class="tick">40%</text>
+<line x1="60.0" y1="210.1" x2="540.0" y2="210.1" stroke="#E2E8F0"/>
+<text x="54.0" y="213.3" text-anchor="end" class="tick">60%</text>
+<line x1="60.0" y1="156.2" x2="540.0" y2="156.2" stroke="#E2E8F0"/>
+<text x="54.0" y="159.4" text-anchor="end" class="tick">80%</text>
+<line x1="60.0" y1="102.2" x2="540.0" y2="102.2" stroke="#E2E8F0"/>
+<text x="54.0" y="105.4" text-anchor="end" class="tick">100%</text>
+<line x1="60.0" y1="86.0" x2="60.0" y2="372.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="60.0" y1="372.0" x2="540.0" y2="372.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="80.5" y1="86.0" x2="80.5" y2="372.0" stroke="#F1F5F9"/>
+<line x1="80.5" y1="372.0" x2="80.5" y2="376.5" stroke="#334155"/>
+<text x="80.5" y="388.0" text-anchor="middle" class="tick">10⁻⁶</text>
+<line x1="212.6" y1="86.0" x2="212.6" y2="372.0" stroke="#F1F5F9"/>
+<line x1="212.6" y1="372.0" x2="212.6" y2="376.5" stroke="#334155"/>
+<text x="212.6" y="388.0" text-anchor="middle" class="tick">10⁻⁵</text>
+<line x1="344.8" y1="86.0" x2="344.8" y2="372.0" stroke="#F1F5F9"/>
+<line x1="344.8" y1="372.0" x2="344.8" y2="376.5" stroke="#334155"/>
+<text x="344.8" y="388.0" text-anchor="middle" class="tick">10⁻⁴</text>
+<line x1="476.9" y1="86.0" x2="476.9" y2="372.0" stroke="#F1F5F9"/>
+<line x1="476.9" y1="372.0" x2="476.9" y2="376.5" stroke="#334155"/>
+<text x="476.9" y="388.0" text-anchor="middle" class="tick">10⁻³</text>
+<text x="300.0" y="405.0" text-anchor="middle" class="axis-l">Per-Bit Flip Rate μ (log₁₀ scale)</text>
+<text x="18" y="229.0" text-anchor="middle" transform="rotate(-90 18 229.0)" class="axis-l">Whole-Sequence Viability (%)</text>
+<polyline points="80.5,102.2 172.8,102.2 212.6,102.8 305.0,102.9 344.8,106.0 407.8,108.4 476.9,148.1 516.7,248.9" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+<polyline points="80.5,102.7 172.8,102.8 212.6,105.7 305.0,115.0 344.8,122.2 407.8,184.6 476.9,286.8 516.7,357.3" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+<circle cx="80.5" cy="102.2" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="77.1" y="99.3" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="172.8" cy="102.2" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="169.4" y="99.4" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="212.6" cy="102.8" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="209.2" y="102.3" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="305.0" cy="102.9" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="301.6" y="111.6" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="344.8" cy="106.0" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="341.4" y="118.8" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="407.8" cy="108.4" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="404.4" y="181.2" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="476.9" cy="148.1" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="473.5" y="283.4" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="516.7" cy="248.9" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="513.3" y="353.9" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="476.9" y1="154.1" x2="476.9" y2="280.8" stroke="#334155" stroke-dasharray="2,2" stroke-width="1.2"/>
+<rect x="390.9" y="138.6" width="79" height="17" fill="#EFF6FF" stroke="#93C5FD" rx="3"/>
+<text x="430.4" y="150.1" text-anchor="middle" class="val-sm" fill="#1E40AF">83.0% vs 31.6%</text>
+<rect x="74.0" y="226.0" width="212.0" height="134.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1" rx="5"/>
+<text x="83.0" y="241.0" class="callout-h">Mechanism: Depth Amplification (μ=10⁻³)</text>
+<text x="83.0" y="254.0" class="callout-b">Looped t₆/t₁ = 4.26× vs Unshared 1.77×</text>
+<line x1="104.0" y1="265.0" x2="104.0" y2="340.0" stroke="#94A3B8" stroke-width="1"/>
+<line x1="104.0" y1="340.0" x2="272.0" y2="340.0" stroke="#94A3B8" stroke-width="1"/>
+<text x="100.0" y="343.0" text-anchor="end" style="font-size:7.6px;fill:#64748B;">0.0</text>
+<text x="100.0" y="305.5" text-anchor="end" style="font-size:7.6px;fill:#64748B;">0.2</text>
+<text x="100.0" y="268.0" text-anchor="end" style="font-size:7.6px;fill:#64748B;">0.4</text>
+<text x="104.0" y="351.0" text-anchor="middle" style="font-size:7.6px;fill:#64748B;">t1</text>
+<text x="137.6" y="351.0" text-anchor="middle" style="font-size:7.6px;fill:#64748B;">t2</text>
+<text x="171.2" y="351.0" text-anchor="middle" style="font-size:7.6px;fill:#64748B;">t3</text>
+<text x="204.8" y="351.0" text-anchor="middle" style="font-size:7.6px;fill:#64748B;">t4</text>
+<text x="238.4" y="351.0" text-anchor="middle" style="font-size:7.6px;fill:#64748B;">t5</text>
+<text x="272.0" y="351.0" text-anchor="middle" style="font-size:7.6px;fill:#64748B;">t6</text>
+<polyline points="104.0,324.6 137.6,315.2 171.2,309.1 204.8,303.0 238.4,290.0 272.0,274.4" fill="none" stroke="#DC2626" stroke-width="2"/>
+<polyline points="104.0,318.5 137.6,312.3 171.2,312.1 204.8,307.3 238.4,304.9 272.0,302.1" fill="none" stroke="#2563EB" stroke-width="2"/>
+<text x="270.0" y="270.4" text-anchor="end" style="font-size:8px;font-weight:700;fill:#DC2626;">4.26×</text>
+<text x="270.0" y="312.1" text-anchor="end" style="font-size:8px;font-weight:700;fill:#2563EB;">1.77×</text>
+<text x="871.0" y="72.0" text-anchor="middle" class="panel-t">B. Lethal Single-Parameter Faults — 100% Sign Flip (LOOPED Wins 7/7 &amp; 3/3)</text>
+<line x1="616.0" y1="372.0" x2="948.0" y2="372.0" stroke="#E2E8F0"/>
+<text x="610.0" y="375.2" text-anchor="end" class="tick">0%</text>
+<line x1="616.0" y1="318.0" x2="948.0" y2="318.0" stroke="#E2E8F0"/>
+<text x="610.0" y="321.2" text-anchor="end" class="tick">20%</text>
+<line x1="616.0" y1="264.1" x2="948.0" y2="264.1" stroke="#E2E8F0"/>
+<text x="610.0" y="267.3" text-anchor="end" class="tick">40%</text>
+<line x1="616.0" y1="210.1" x2="948.0" y2="210.1" stroke="#E2E8F0"/>
+<text x="610.0" y="213.3" text-anchor="end" class="tick">60%</text>
+<line x1="616.0" y1="156.2" x2="948.0" y2="156.2" stroke="#E2E8F0"/>
+<text x="610.0" y="159.4" text-anchor="end" class="tick">80%</text>
+<line x1="616.0" y1="102.2" x2="948.0" y2="102.2" stroke="#E2E8F0"/>
+<text x="610.0" y="105.4" text-anchor="end" class="tick">100%</text>
+<line x1="616.0" y1="86.0" x2="616.0" y2="372.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="616.0" y1="372.0" x2="948.0" y2="372.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="637.5" y1="86.0" x2="637.5" y2="372.0" stroke="#F1F5F9"/>
+<line x1="637.5" y1="372.0" x2="637.5" y2="376.5" stroke="#334155"/>
+<text x="637.5" y="388.0" text-anchor="middle" class="tick">10⁻⁸</text>
+<line x1="734.4" y1="86.0" x2="734.4" y2="372.0" stroke="#F1F5F9"/>
+<line x1="734.4" y1="372.0" x2="734.4" y2="376.5" stroke="#334155"/>
+<text x="734.4" y="388.0" text-anchor="middle" class="tick">10⁻⁷</text>
+<line x1="831.3" y1="86.0" x2="831.3" y2="372.0" stroke="#F1F5F9"/>
+<line x1="831.3" y1="372.0" x2="831.3" y2="376.5" stroke="#334155"/>
+<text x="831.3" y="388.0" text-anchor="middle" class="tick">10⁻⁶</text>
+<line x1="928.2" y1="86.0" x2="928.2" y2="372.0" stroke="#F1F5F9"/>
+<line x1="928.2" y1="372.0" x2="928.2" y2="376.5" stroke="#334155"/>
+<text x="928.2" y="388.0" text-anchor="middle" class="tick">10⁻⁵</text>
+<text x="782.0" y="405.0" text-anchor="middle" class="axis-l">IEEE-754 fp32 Bit-Flip Rate μ (log₁₀)</text>
+<polyline points="637.5,104.4 683.7,115.7 734.4,142.7 780.6,212.3 831.3,321.5 877.5,369.8 928.2,372.0" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+<polyline points="637.5,102.2 683.7,104.4 734.4,108.9 780.6,121.1 831.3,177.8 877.5,279.5 928.2,367.5" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+<circle cx="637.5" cy="104.4" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="634.1" y="98.8" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="683.7" cy="115.7" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="680.3" y="101.0" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="734.4" cy="142.7" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="731.0" y="105.5" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="780.6" cy="212.3" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="777.2" y="117.7" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="831.3" cy="321.5" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="827.9" y="174.4" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="877.5" cy="369.8" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="874.1" y="276.1" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="928.2" cy="372.0" r="3.9" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="924.8" y="364.1" width="6.8" height="6.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<line x1="831.3" y1="183.8" x2="831.3" y2="315.5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="3,2"/>
+<rect x="843.3" y="145.4" width="76" height="28" fill="#FEF2F2" stroke="#FCA5A5" rx="3.5"/>
+<line x1="843.3" y1="159.4" x2="833.3" y2="179.8" stroke="#FCA5A5" stroke-width="1.1"/>
+<text x="881.3" y="157.9" text-anchor="middle" class="callout-h" fill="#991B1B">3.85× higher</text>
+<text x="881.3" y="168.9" text-anchor="middle" style="font-size:8px;fill:#7F1D1D;">at μ=10⁻⁶</text>
+<rect x="624.0" y="290.0" width="162.0" height="70.0" fill="#FFFFFF" fill-opacity="0.95" stroke="#CBD5E1" rx="4.5"/>
+<text x="631.0" y="304.0" class="callout-h" fill="#991B1B">Eigen Corollary 1.1 Match</text>
+<text x="631.0" y="319.0" class="callout-b">Log-hazard ratio: 5.10×</text>
+<text x="631.0" y="333.0" class="callout-b">Param-count ratio: 5.86×</text>
+<text x="631.0" y="347.0" style="font-size:8.3px;fill:#334155;">Smaller genome = fewer hits</text>
+<text x="1057.0" y="97.0" text-anchor="middle" class="sub-t">±100 Spikes (3/3)</text>
+<line x1="988.0" y1="372.0" x2="1126.0" y2="372.0" stroke="#E2E8F0"/>
+<line x1="988.0" y1="318.0" x2="1126.0" y2="318.0" stroke="#E2E8F0"/>
+<line x1="988.0" y1="264.1" x2="1126.0" y2="264.1" stroke="#E2E8F0"/>
+<line x1="988.0" y1="210.1" x2="1126.0" y2="210.1" stroke="#E2E8F0"/>
+<line x1="988.0" y1="156.2" x2="1126.0" y2="156.2" stroke="#E2E8F0"/>
+<line x1="988.0" y1="102.2" x2="1126.0" y2="102.2" stroke="#E2E8F0"/>
+<line x1="988.0" y1="104.0" x2="988.0" y2="372.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="988.0" y1="372.0" x2="1126.0" y2="372.0" stroke="#334155" stroke-width="1.2"/>
+<rect x="1001.5" y="165.9" width="21.0" height="206.1" fill="#DC2626" rx="2"/>
+<rect x="1026.5" y="283.7" width="21.0" height="88.3" fill="#2563EB" rx="2"/>
+<text x="1012.0" y="161.9" text-anchor="middle" class="val-sm" fill="#DC2626">76%</text>
+<text x="1037.0" y="279.7" text-anchor="middle" class="val-sm" fill="#2563EB">33%</text>
+<text x="1024.5" y="148.9" text-anchor="middle" class="val" fill="#991B1B">2.3×</text>
+<text x="1024.5" y="388.0" text-anchor="middle" class="tick">10⁻⁶</text>
+<rect x="1066.5" y="271.2" width="21.0" height="100.8" fill="#DC2626" rx="2"/>
+<rect x="1091.5" y="364.0" width="21.0" height="8.0" fill="#2563EB" rx="2"/>
+<text x="1077.0" y="267.2" text-anchor="middle" class="val-sm" fill="#DC2626">37%</text>
+<text x="1102.0" y="360.0" text-anchor="middle" class="val-sm" fill="#2563EB">3%</text>
+<text x="1089.5" y="254.2" text-anchor="middle" class="val" fill="#991B1B">12.6×</text>
+<text x="1089.5" y="388.0" text-anchor="middle" class="tick">3×10⁻⁶</text>
+<text x="1057.0" y="405.0" text-anchor="middle" class="axis-l">Spike μ_param</text>
+<line x1="330" y1="431.0" x2="356" y2="431.0" stroke="#2563EB" stroke-width="2.6"/>
+<circle cx="343" cy="431.0" r="3.8" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<text x="364" y="434.0" class="leg">UNSHARED_6LAYER (5.86× params — wins bounded 4-bit 8/8)</text>
+<line x1="705" y1="431.0" x2="731" y2="431.0" stroke="#DC2626" stroke-width="2.6"/>
+<rect x="714.5" y="427.5" width="7" height="7" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<text x="739" y="434.0" class="leg">LOOPED_WIDE (weight-shared — wins lethal fp32 7/7 &amp; spikes 3/3)</text>
+</svg>
+
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="font-bold text-[var(--warning)]">Gentle Everyday Static (Bounded 4-Bit Flips) &rarr; Unshared Wins 8 / 8</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1 leading-relaxed">
+              Repeating one shared layer in a loop re-amplifies the same small glitch every pass (<span class="font-semibold text-[var(--foreground)]">4.26&times;</span> drift), whereas 6 separate layers average independent static out (<span class="font-semibold text-[var(--foreground)]">1.77&times;</span>).
+            </p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="font-bold text-[var(--primary)]">Catastrophic Glitches (Float32 Flips / &plusmn;100 Spikes) &rarr; Looped Wins 10 / 10</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1 leading-relaxed">
+              When one single bad weight can crash the model, the <span class="font-semibold text-[var(--foreground)]">5.86&times; smaller compressed blueprint</span> is a <span class="font-semibold text-[var(--foreground)]">5.10&times; smaller target</span> — delivering up to <span class="font-semibold text-[var(--foreground)]">3.85&times;</span> (float32) and <span class="font-semibold text-[var(--foreground)]">12.6&times;</span> (&plusmn;100 spike) better survival!
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-xs text-[var(--muted-foreground)] pt-2.5 border-t border-[var(--card-border)] flex flex-wrap justify-between gap-2">
+        <span>Architecture: LOOPED_WIDE (307K params, 6 passes) vs. UNSHARED_6LAYER (1.80M params)</span>
+        <span>Explains DNA compression vs. quantization design</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 10: BELL TEST & MODEL COLLAPSE (FIG 5) ==================== -->
+    <section class="slide-panel flex-col justify-between rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-sm p-5 sm:p-8 min-h-[540px]" data-title="No Free Lunches: Bell Test & Real LLM Collapse">
+      <div class="space-y-3.5">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-2">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Real-World Bounds · Target 4 &amp; Direct WikiText-2 Collapse</div>
+            <h2 class="text-xl sm:text-2xl font-bold mt-0.5 text-[var(--foreground)]">Zero &ldquo;free lunches&rdquo; in nature — and why AI collapses without real data</h2>
+          </div>
+          <div class="flex flex-wrap gap-1.5 shrink-0">
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--success)]">Bell Violations: 0 / 5</span>
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--primary)]">25% Anchor: &minus;85.7% Drift</span>
+          </div>
+        </div>
+
+        <div class="pub-fig-frame w-full overflow-x-auto rounded-xl border border-[var(--border)] p-1.5 shadow-sm" style="background:#ffffff;">
+          <div class="min-w-[660px]">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 460" class="pub-fig-5" role="img">
+<style>
+
+  .pub-fig-5 text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1E293B; }
+  .pub-fig-5 .title { font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-5 .subtitle { font-size: 10.6px; fill: #475569; }
+  .pub-fig-5 .panel-t { font-size: 12px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-5 .sub-t { font-size: 10.5px; font-weight: 700; fill: #1E293B; }
+  .pub-fig-5 .axis-l { font-size: 10px; font-weight: 600; fill: #334155; }
+  .pub-fig-5 .tick { font-size: 9.3px; fill: #475569; }
+  .pub-fig-5 .val { font-size: 9px; font-weight: 600; }
+  .pub-fig-5 .val-sm { font-size: 8.3px; font-weight: 600; }
+  .pub-fig-5 .leg { font-size: 9.4px; fill: #334155; }
+  .pub-fig-5 .callout-h { font-size: 9.4px; font-weight: 700; fill: #0F172A; }
+  .pub-fig-5 .callout-b { font-size: 8.9px; fill: #334155; }
+  .pub-fig-5 .kpi-num { font-size: 17px; font-weight: 700; }
+  .pub-fig-5 .kpi-lbl { font-size: 8.5px; font-weight: 600; fill: #475569; }
+</style>
+<rect x="0.5" y="0.5" width="1149" height="459" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" rx="6"/>
+<text x="26" y="26" class="title">Fig 5. Direct GPT-2 WikiText-2 Recursive Model Collapse &amp; Project Cartography Epistemic Rigor (Gates 1–5)</text>
+<text x="26" y="44" class="subtitle">A: Direct gpt2 (124M) recursive collapse on WikiText-2 (N=3 ±SD): 10%/25% anchoring cuts PPL drift 67.9%/85.7%. B: 7/7 pre-registrations, 244 checks, 21 dead ends, 0.000b leaks.</text>
+<text x="310.0" y="72.0" text-anchor="middle" class="panel-t">A. GPT-2 (124M) Recursive Model Collapse on WikiText-2 (N=3 ±SD)</text>
+<line x1="60.0" y1="357.7" x2="560.0" y2="357.7" stroke="#E2E8F0"/>
+<text x="54.0" y="360.9" text-anchor="end" class="tick">30</text>
+<line x1="60.0" y1="300.5" x2="560.0" y2="300.5" stroke="#E2E8F0"/>
+<text x="54.0" y="303.7" text-anchor="end" class="tick">50</text>
+<line x1="60.0" y1="243.3" x2="560.0" y2="243.3" stroke="#E2E8F0"/>
+<text x="54.0" y="246.5" text-anchor="end" class="tick">70</text>
+<line x1="60.0" y1="186.1" x2="560.0" y2="186.1" stroke="#E2E8F0"/>
+<text x="54.0" y="189.3" text-anchor="end" class="tick">90</text>
+<line x1="60.0" y1="128.9" x2="560.0" y2="128.9" stroke="#E2E8F0"/>
+<text x="54.0" y="132.1" text-anchor="end" class="tick">110</text>
+<line x1="60.0" y1="86.0" x2="60.0" y2="372.0" stroke="#F1F5F9"/>
+<line x1="60.0" y1="372.0" x2="60.0" y2="376.5" stroke="#334155"/>
+<text x="60.0" y="388.0" text-anchor="middle" class="tick">G=0</text>
+<line x1="141.3" y1="86.0" x2="141.3" y2="372.0" stroke="#F1F5F9"/>
+<line x1="141.3" y1="372.0" x2="141.3" y2="376.5" stroke="#334155"/>
+<text x="141.3" y="388.0" text-anchor="middle" class="tick">G=1</text>
+<line x1="222.6" y1="86.0" x2="222.6" y2="372.0" stroke="#F1F5F9"/>
+<line x1="222.6" y1="372.0" x2="222.6" y2="376.5" stroke="#334155"/>
+<text x="222.6" y="388.0" text-anchor="middle" class="tick">G=2</text>
+<line x1="303.9" y1="86.0" x2="303.9" y2="372.0" stroke="#F1F5F9"/>
+<line x1="303.9" y1="372.0" x2="303.9" y2="376.5" stroke="#334155"/>
+<text x="303.9" y="388.0" text-anchor="middle" class="tick">G=3</text>
+<line x1="385.2" y1="86.0" x2="385.2" y2="372.0" stroke="#F1F5F9"/>
+<line x1="385.2" y1="372.0" x2="385.2" y2="376.5" stroke="#334155"/>
+<text x="385.2" y="388.0" text-anchor="middle" class="tick">G=4</text>
+<line x1="466.5" y1="86.0" x2="466.5" y2="372.0" stroke="#F1F5F9"/>
+<line x1="466.5" y1="372.0" x2="466.5" y2="376.5" stroke="#334155"/>
+<text x="466.5" y="388.0" text-anchor="middle" class="tick">G=5</text>
+<line x1="60.0" y1="86.0" x2="60.0" y2="372.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="60.0" y1="372.0" x2="560.0" y2="372.0" stroke="#334155" stroke-width="1.2"/>
+<text x="263.3" y="405.0" text-anchor="middle" class="axis-l">Recursive Generation G (Synthetic Retraining)</text>
+<text x="18" y="229.0" text-anchor="middle" transform="rotate(-90 18 229.0)" class="axis-l">Held-Out WikiText-2 Test Perplexity (PPL)</text>
+<polygon points="60.0,339.6 141.3,297.3 222.6,242.5 303.9,204.5 385.2,165.3 466.5,150.1 466.5,161.9 385.2,184.6 303.9,215.5 222.6,251.3 141.3,300.6 60.0,340.3" fill="#FCA5A5" fill-opacity="0.48"/>
+<polygon points="60.0,339.6 141.3,309.9 222.6,287.8 303.9,281.1 385.2,275.1 466.5,279.0 466.5,282.8 385.2,291.3 303.9,287.6 222.6,292.7 141.3,311.2 60.0,340.3" fill="#FDE68A" fill-opacity="0.48"/>
+<polygon points="60.0,339.6 141.3,321.0 222.6,309.7 303.9,308.8 385.2,309.0 466.5,312.9 466.5,314.3 385.2,314.7 303.9,315.2 222.6,314.5 141.3,322.2 60.0,340.3" fill="#A7F3D0" fill-opacity="0.48"/>
+<polyline points="60.0,340.0 141.3,312.4 222.6,277.5 303.9,233.4 385.2,177.5 466.5,106.8" fill="none" stroke="#334155" stroke-width="1.8" stroke-dasharray="5,3"/>
+<text x="472.5" y="109.8" class="val-sm" fill="#334155">Eigen fit</text>
+<text x="472.5" y="119.8" class="val-sm" fill="#334155">(R²_log=0.904)</text>
+<polyline points="60.0,340.0 141.3,299.0 222.6,246.9 303.9,210.0 385.2,175.0 466.5,156.0" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+<circle cx="60.0" cy="340.0" r="3.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="141.3" cy="299.0" r="3.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="222.6" cy="246.9" r="3.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="303.9" cy="210.0" r="3.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="385.2" cy="175.0" r="3.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="466.5" cy="156.0" r="3.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.1"/>
+<text x="472.5" y="155.0" class="val" fill="#DC2626">100.5 PPL</text>
+<text x="472.5" y="166.0" style="font-size:8.1px;fill:#7F1D1D;">(0% anchor)</text>
+<polyline points="60.0,340.0 141.3,310.6 222.6,290.3 303.9,284.3 385.2,283.2 466.5,280.9" fill="none" stroke="#D97706" stroke-width="2.5"/>
+<circle cx="60.0" cy="340.0" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="141.3" cy="310.6" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="222.6" cy="290.3" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="303.9" cy="284.3" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="385.2" cy="283.2" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="466.5" cy="280.9" r="3.8" fill="#D97706" stroke="#FFFFFF" stroke-width="1.1"/>
+<text x="472.5" y="277.9" class="val" fill="#D97706">56.9 PPL</text>
+<text x="472.5" y="288.9" style="font-size:8.1px;fill:#92400E;">−67.9% drift</text>
+<polyline points="60.0,340.0 141.3,321.6 222.6,312.1 303.9,312.0 385.2,311.8 466.5,313.6" fill="none" stroke="#059669" stroke-width="2.5"/>
+<circle cx="60.0" cy="340.0" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="141.3" cy="321.6" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="222.6" cy="312.1" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="303.9" cy="312.0" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="385.2" cy="311.8" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.1"/>
+<circle cx="466.5" cy="313.6" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.1"/>
+<text x="472.5" y="315.6" class="val" fill="#059669">45.4 PPL</text>
+<text x="472.5" y="326.6" style="font-size:8.1px;fill:#065F46;">−85.7% drift</text>
+<text x="66.0" y="357.0" class="val-sm" fill="#334155">G=0: 36.2</text>
+<rect x="70.0" y="92.0" width="212" height="44" fill="#FFFFFF" fill-opacity="0.93" stroke="#CBD5E1" rx="4"/>
+<text x="78.0" y="106.0" class="callout-h">Real-Data Anchor Drift Reduction</text>
+<text x="78.0" y="119.0" class="callout-b">10% anchor: −67.9% (p=0.0002)</text>
+<text x="78.0" y="131.0" class="callout-b">25% anchor: −85.7% (p=0.0003)</text>
+<line x1="60" y1="427.0" x2="80" y2="427.0" stroke="#DC2626" stroke-width="2.4"/>
+<text x="85" y="430.0" class="leg">0% Anchor</text>
+<line x1="166" y1="427.0" x2="186" y2="427.0" stroke="#D97706" stroke-width="2.4"/>
+<text x="191" y="430.0" class="leg">10% Anchor</text>
+<line x1="278" y1="427.0" x2="298" y2="427.0" stroke="#059669" stroke-width="2.4"/>
+<text x="303" y="430.0" class="leg">25% Anchor</text>
+<line x1="392" y1="427.0" x2="414" y2="427.0" stroke="#334155" stroke-width="1.8" stroke-dasharray="4,2"/>
+<text x="419" y="430.0" class="leg">Eigen Fit (shaded ±SD)</text>
+<text x="870.0" y="72.0" text-anchor="middle" class="panel-t">B. Project Cartography Epistemic Rigor Audit (Gates 1–5)</text>
+<rect x="616.0" y="88.0" width="119.5" height="52.0" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.1" rx="5"/>
+<text x="675.8" y="113.0" text-anchor="middle" class="kpi-num" fill="#2563EB">7/7</text>
+<text x="675.8" y="130.0" text-anchor="middle" class="kpi-lbl">Commit-Verified Pre-Regs</text>
+<rect x="745.5" y="88.0" width="119.5" height="52.0" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.1" rx="5"/>
+<text x="805.2" y="113.0" text-anchor="middle" class="kpi-num" fill="#059669">0.000b</text>
+<text x="805.2" y="130.0" text-anchor="middle" class="kpi-lbl">Dead-Rock Leaks (G1–5)</text>
+<rect x="875.0" y="88.0" width="119.5" height="52.0" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.1" rx="5"/>
+<text x="934.8" y="113.0" text-anchor="middle" class="kpi-num" fill="#DC2626">21</text>
+<text x="934.8" y="130.0" text-anchor="middle" class="kpi-lbl">Logged DEAD_ENDS.jsonl</text>
+<rect x="1004.5" y="88.0" width="119.5" height="52.0" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.1" rx="5"/>
+<text x="1064.2" y="113.0" text-anchor="middle" class="kpi-num" fill="#7C3AED">85+</text>
+<text x="1064.2" y="130.0" text-anchor="middle" class="kpi-lbl">SHA-256 Ledger Artifacts</text>
+<text x="616.0" y="162.0" class="sub-t">Blind-Oracle Zero-Goalpost-Shift Checks (175 PASS / 25 PARTIAL / 44 FAIL = 244)</text>
+<text x="690.0" y="183.0" text-anchor="end" style="font-size:9.2px;font-weight:600;fill:#1E293B;">Gate 2</text>
+<rect x="698.0" y="172.0" width="298.7" height="15.0" fill="#059669" rx="2"/>
+<rect x="996.7" y="172.0" width="21.3" height="15.0" fill="#D97706"/>
+<rect x="1018.0" y="172.0" width="32.0" height="15.0" fill="#DC2626" rx="2"/>
+<text x="847.3" y="182.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">84</text>
+<text x="1007.3" y="182.8" text-anchor="middle" style="font-size:8.2px;font-weight:700;fill:#FFFFFF;">6</text>
+<text x="1034.0" y="182.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">9</text>
+<text x="1057.0" y="182.8" class="val-sm" fill="#334155">84/99 (85%)</text>
+<text x="690.0" y="205.0" text-anchor="end" style="font-size:9.2px;font-weight:600;fill:#1E293B;">Gate 3</text>
+<rect x="698.0" y="194.0" width="227.1" height="15.0" fill="#059669" rx="2"/>
+<rect x="925.1" y="194.0" width="34.1" height="15.0" fill="#D97706"/>
+<rect x="959.2" y="194.0" width="90.8" height="15.0" fill="#DC2626" rx="2"/>
+<text x="811.5" y="204.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">40</text>
+<text x="942.1" y="204.8" text-anchor="middle" style="font-size:8.2px;font-weight:700;fill:#FFFFFF;">6</text>
+<text x="1004.6" y="204.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">16</text>
+<text x="1057.0" y="204.8" class="val-sm" fill="#334155">40/62 (65%)</text>
+<text x="690.0" y="227.0" text-anchor="end" style="font-size:9.2px;font-weight:600;fill:#1E293B;">Gate 4</text>
+<rect x="698.0" y="216.0" width="232.6" height="15.0" fill="#059669" rx="2"/>
+<rect x="930.6" y="216.0" width="56.6" height="15.0" fill="#D97706"/>
+<rect x="987.1" y="216.0" width="62.9" height="15.0" fill="#DC2626" rx="2"/>
+<text x="814.3" y="226.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">37</text>
+<text x="958.9" y="226.8" text-anchor="middle" style="font-size:8.2px;font-weight:700;fill:#FFFFFF;">9</text>
+<text x="1018.6" y="226.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">10</text>
+<text x="1057.0" y="226.8" class="val-sm" fill="#334155">37/56 (66%)</text>
+<text x="690.0" y="249.0" text-anchor="end" style="font-size:9.2px;font-weight:600;fill:#1E293B;">Gate 5</text>
+<rect x="698.0" y="238.0" width="182.5" height="15.0" fill="#059669" rx="2"/>
+<rect x="880.5" y="238.0" width="52.1" height="15.0" fill="#D97706"/>
+<rect x="932.7" y="238.0" width="117.3" height="15.0" fill="#DC2626" rx="2"/>
+<text x="789.3" y="248.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">14</text>
+<text x="906.6" y="248.8" text-anchor="middle" style="font-size:8.2px;font-weight:700;fill:#FFFFFF;">4</text>
+<text x="991.3" y="248.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">9</text>
+<text x="1057.0" y="248.8" class="val-sm" fill="#334155">14/27 (52%)</text>
+<line x1="616.0" y1="259.0" x2="1124.0" y2="259.0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="690.0" y="274.0" text-anchor="end" style="font-size:9.2px;font-weight:700;fill:#1E293B;">Total (G2–5)</text>
+<rect x="698.0" y="263.0" width="252.5" height="15.0" fill="#059669" rx="2"/>
+<rect x="950.5" y="263.0" width="36.1" height="15.0" fill="#D97706"/>
+<rect x="986.5" y="263.0" width="63.5" height="15.0" fill="#DC2626" rx="2"/>
+<text x="824.2" y="273.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">175</text>
+<text x="968.5" y="273.8" text-anchor="middle" style="font-size:8.2px;font-weight:700;fill:#FFFFFF;">25</text>
+<text x="1018.3" y="273.8" text-anchor="middle" style="font-size:8.4px;font-weight:700;fill:#FFFFFF;">44</text>
+<text x="1057.0" y="273.8" class="val-sm" fill="#334155">175/244 (72%)</text>
+<text x="616.0" y="304.0" class="sub-t">Permanently Logged DEAD_ENDS.jsonl by Gate (Total = 21, 0% Silent Deletion)</text>
+<rect x="616.0" y="314.0" width="119.0" height="26.0" fill="#991B1B" rx="3"/>
+<text x="675.5" y="330.5" text-anchor="middle" style="font-size:9.5px;font-weight:700;fill:#FFFFFF;">Gate 1: 5</text>
+<rect x="737.0" y="314.0" width="94.8" height="26.0" fill="#B91C1C" rx="3"/>
+<text x="784.3" y="330.5" text-anchor="middle" style="font-size:9.5px;font-weight:700;fill:#FFFFFF;">Gate 2: 4</text>
+<rect x="833.7" y="314.0" width="119.0" height="26.0" fill="#DC2626" rx="3"/>
+<text x="893.2" y="330.5" text-anchor="middle" style="font-size:9.5px;font-weight:700;fill:#FFFFFF;">Gate 3: 5</text>
+<rect x="954.7" y="314.0" width="94.8" height="26.0" fill="#EF4444" rx="3"/>
+<text x="1002.0" y="330.5" text-anchor="middle" style="font-size:9.5px;font-weight:700;fill:#FFFFFF;">Gate 4: 4</text>
+<rect x="1051.4" y="314.0" width="70.6" height="26.0" fill="#F87171" rx="3"/>
+<text x="1086.7" y="330.5" text-anchor="middle" style="font-size:9.5px;font-weight:700;fill:#FFFFFF;">Gate 5: 3</text>
+<text x="616.0" y="355.0" class="callout-b">Killed claims preserved verbatim across Gates 1–5 (5 / 4 / 5 / 4 / 3) · 0 non-finite values across all gates.</text>
+<rect x="616" y="422.0" width="11" height="9" fill="#059669" rx="1.5"/>
+<text x="631" y="430.0" class="leg">PASS (175)</text>
+<rect x="716" y="422.0" width="11" height="9" fill="#D97706" rx="1.5"/>
+<text x="731" y="430.0" class="leg">PARTIAL (25)</text>
+<rect x="832" y="422.0" width="11" height="9" fill="#DC2626" rx="1.5"/>
+<text x="847" y="430.0" class="leg">FAIL (44)</text>
+<rect x="930" y="422.0" width="11" height="9" fill="#B91C1C" rx="1.5"/>
+<text x="945" y="430.0" class="leg">Killed Dead Ends (21)</text>
+</svg>
+
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="font-bold text-[var(--success)]">5 Classic Real-World Benchmarks: 0 / 5 Local Bound Violations</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1 leading-relaxed">
+              Across Planaria head-regeneration (<code class="text-xs">R&sup2; = 0.998</code> 2D percolation), <em>E. coli</em> chemotaxis (<code class="text-xs">9/9</code>), synthetic genetic clocks, sheared plastic beads, and Growing NCAs, local physics predicted <span class="font-semibold text-[var(--foreground)]">89.4%</span> of blind checks with zero anomalies.
+            </p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)]">
+            <div class="font-bold text-[var(--primary)]">Direct gpt2 Recursive Collapse on Real WikiText-2 (0 Overlap)</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1 leading-relaxed">
+              Training <code class="text-xs">gpt2</code> recursively on its own text (<code class="text-xs">0%</code> real anchor) degraded perplexity <span class="font-semibold text-[var(--foreground)]">2.78&times;</span> (36.2 &rarr; 100.5, <code class="text-xs">R&sup2; = 0.904</code>). Mixing just <span class="font-semibold text-[var(--foreground)]">10%</span> or <span class="font-semibold text-[var(--foreground)]">25%</span> fresh real data cut collapse by <span class="font-semibold text-[var(--foreground)]">67.9%</span> and <span class="font-semibold text-[var(--foreground)]">85.7%</span> (<code class="text-xs">p = 0.0002</code>).
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-xs text-[var(--muted-foreground)] pt-2.5 border-t border-[var(--card-border)] flex flex-wrap justify-between gap-2">
+        <span>Right panel of Fig 5: Full Project Cartography epistemic scorecard across all 5 gates</span>
+        <span>Zero post-hoc data filtering</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 11: WHAT OUR RED TEAM KILLED ==================== -->
+    <section class="slide-panel flex-col justify-between rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-sm p-6 sm:p-9 min-h-[540px]" data-title="What Our Red Team Killed (21 Dead Ends)">
+      <div class="space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--error)]">Radical Transparency · DEAD_ENDS.jsonl</div>
+            <h2 class="text-2xl sm:text-3xl font-bold mt-1 text-[var(--foreground)]">Why you can trust what survived: we publicly killed 21 of our own ideas</h2>
+          </div>
+          <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-[var(--background)] border border-[var(--border)] text-[var(--error)] shrink-0">
+            21 / 21 Permanently Logged
+          </span>
+        </div>
+
+        <p class="text-sm text-[var(--muted-foreground)]">
+          Instead of hiding failed predictions in a file drawer, every hypothesis our adversarial Red Team broke stayed in our permanent ledger — and several kills led straight to our deepest discoveries:
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-xs font-bold text-[var(--error)]">KILLED · Gate 1</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">0/6 metrics</span>
+            </div>
+            <div class="text-sm font-bold text-[var(--foreground)]">&ldquo;Agency lives on the edge of chaos&rdquo;</div>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">All 6 complexity/chaos estimators failed to predict working controllers; 0/90 real living gene networks live in chaos.</p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-xs font-bold text-[var(--error)]">KILLED · Gate 3</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">Beaten by norm</span>
+            </div>
+            <div class="text-sm font-bold text-[var(--foreground)]">&ldquo;Per-neuron MI beats simple pruning&rdquo;</div>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">Fancy conditional mutual-information neuron surgery was beaten by dumb zero-label <code class="text-xs">||W_out||</code> magnitude.</p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-xs font-bold text-[var(--error)]">KILLED · Gate 4</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">0/8 on 4-bit</span>
+            </div>
+            <div class="text-sm font-bold text-[var(--foreground)]">&ldquo;Looped Transformers always win&rdquo;</div>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">Looped models lost 0/8 under bounded 4-bit noise — uncovering the 100% bounded-vs.-lethal sign flip!</p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-xs font-bold text-[var(--error)]">KILLED · Gate 4</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">Shared head</span>
+            </div>
+            <div class="text-sm font-bold text-[var(--foreground)]">&ldquo;LoRA or weight decay bypasses the trap&rdquo;</div>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">Unswitched active LoRA adapters and direct anchored weight decay both failed to rescue <code class="text-xs">gpt2</code> / <code class="text-xs">pythia</code>.</p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-xs font-bold text-[var(--error)]">KILLED · Gate 5</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">58%&ndash;92% kept</span>
+            </div>
+            <div class="text-sm font-bold text-[var(--foreground)]">&ldquo;LLMs must forget to escape&rdquo;</div>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">At 0.5B&ndash;1.54B scale, LLMs kept most memorized facts while trapping 3.8&times; harder — decoupling plasticity loss from forgetting.</p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-xs font-bold text-[var(--error)]">KILLED · Gate 5</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)]">&rho; = +0.545</span>
+            </div>
+            <div class="text-sm font-bold text-[var(--foreground)]">&ldquo;Any &alpha;=0.5 Shrink rescues every model&rdquo;</div>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">Fixed 50% shrink didn&rsquo;t unlock Qwen-0.5B — revealing the exact <span class="font-semibold text-[var(--foreground)]">latch-release threshold</span> (<code class="text-xs">p = 0.0023</code>).</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-xs text-[var(--muted-foreground)] pt-4 border-t border-[var(--card-border)] flex flex-wrap justify-between gap-2">
+        <span>Full blind scorecard across 5 gates: 175 PASS (71.7%) · 25 PARTIAL · 44 FAIL out of 244 checks</span>
+        <span>Zero silent edits</span>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 12: TAKEAWAY & NEXT STEP ==================== -->
+    <section class="slide-panel flex-col justify-between rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-sm p-6 sm:p-9 min-h-[540px]" data-title="The Takeaway & Next Real-World Test">
+      <div class="space-y-5">
+        <div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Why It Matters &amp; What&rsquo;s Next</div>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-1 text-[var(--foreground)]">One geometry connects living evolution, AI training, and hardware design</h2>
+        </div>
+
+        <blockquote class="p-4 sm:p-5 rounded-xl bg-[var(--background)] border-l-4 border-[var(--primary)] text-sm sm:text-base font-medium leading-relaxed text-[var(--foreground)]">
+          &ldquo;Platonic space&rdquo; isn&rsquo;t mystical magic reaching down into biology — it is a real, measurable <span class="font-bold text-[var(--primary)]">geometry of adaptation</span> whose memory traps, hidden-channel rules, and fault-tolerance cliffs govern pure math, living cells, and billion-parameter AI alike.
+        </blockquote>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--primary)]">For AI &amp; Continual Learning</div>
+            <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed">
+              Fine-tuning LLMs on static facts creates a <span class="text-[var(--foreground)] font-semibold">topological plasticity trap</span> that deepens at 1.54B scale even without forgetting. Unlocking models requires crossing their <span class="text-[var(--foreground)] font-semibold">latch-release threshold</span> (or using explicit master-switch routing).
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--success)]">For Biology &amp; Evolution</div>
+            <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed">
+              Explains why real living gene networks stay <span class="text-[var(--foreground)] font-semibold">96.7% calm</span>, avoid deep distributed lock-in, rely on <span class="text-[var(--foreground)] font-semibold">hidden biochemical channels</span> for homeostasis, and use <span class="text-[var(--foreground)] font-semibold">master gene regulators</span> to switch cell fates rapidly.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--warning)]">For Chips &amp; Architecture</div>
+            <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed">
+              Gives a crisp engineering law: use <span class="text-[var(--foreground)] font-semibold">unshared layers</span> for noisy low-bit quantization, and <span class="text-[var(--foreground)] font-semibold">compressed weight-sharing</span> when rare catastrophic bit-flips dominate survival.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-0.5">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--success)]">Next Real-World Experiment — Ready for a Wet Lab</div>
+            <p class="text-xs sm:text-sm text-[var(--foreground)]">
+              Turnkey pre-registered <span class="font-semibold">living <em>E. coli</em> protocol</span>: directly test distributed Local-Latch circuits vs. a Global Master-Regulator circuit in a 7-day evolutionary switching assay.
+            </p>
+          </div>
+          <span class="px-3 py-1.5 rounded-lg text-xs font-mono font-semibold bg-[var(--card)] border border-[var(--border)] text-[var(--muted-foreground)] shrink-0">
+            wetlab_preregistered_protocol.md
+          </span>
+        </div>
+      </div>
+
+      <div class="text-xs text-[var(--muted-foreground)] pt-3 border-t border-[var(--card-border)] flex flex-wrap justify-between gap-2">
+        <span>Full Preprint · 93/93 SHA-256 Reproducible Code &amp; Data · 21 Logged Dead Ends</span>
+        <span>Thank you — Questions?</span>
+      </div>
+    </section>
+
+    <!-- Collapsible Presenter Speaker Notes Drawer -->
+    <aside id="speaker-notes-drawer" class="speaker-notes-drawer no-print hidden rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 space-y-1.5">
+      <div class="flex items-center justify-between gap-2">
+        <span class="text-xs font-bold uppercase tracking-wider text-[var(--primary)]">Presenter Talk Track (~30 sec for this slide)</span>
+        <button type="button" onclick="toggleNotes()" class="text-xs text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer">Hide</button>
+      </div>
+      <p id="speaker-notes-text" class="text-sm leading-relaxed text-[var(--foreground)]"></p>
+    </aside>
+
+    <!-- Bottom Controls Bar -->
+    <footer class="no-print flex flex-wrap items-center justify-between gap-3 pt-1 pb-2">
+      <div class="flex items-center gap-2">
+        <button id="btn-prev" type="button" onclick="stepSlide(-1)" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] hover:opacity-85 disabled:opacity-40 transition cursor-pointer">
+          &larr; Prev
+        </button>
+        <button id="btn-next" type="button" onclick="stepSlide(1)" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 disabled:opacity-40 transition cursor-pointer">
+          Next &rarr;
+        </button>
+      </div>
+
+      <!-- Clickable Slide Dots -->
+      <div id="slide-dots" class="flex items-center gap-1.5 flex-wrap justify-center"></div>
+
+      <div class="hidden md:flex items-center gap-2 text-xs text-[var(--muted-foreground)]">
+        <span class="kbd-pill">&larr;</span><span class="kbd-pill">&rarr;</span> Navigate
+        <span class="kbd-pill ml-1">N</span> Notes
+        <span class="kbd-pill ml-1">G</span> Grid
+      </div>
+    </footer>
+  </main>
+
+  <!-- Slide Overview Grid Modal -->
+  <div id="overview-modal" class="no-print hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs p-4 sm:p-8 overflow-y-auto" onclick="if(event.target===this) toggleOverview()">
+    <div class="max-w-5xl mx-auto rounded-2xl bg-[var(--card)] border border-[var(--border)] shadow-xl p-5 sm:p-6 space-y-4">
+      <div class="flex items-center justify-between border-b border-[var(--card-border)] pb-3">
+        <div>
+          <h3 class="text-lg font-bold text-[var(--foreground)]">All 12 Slides — Jump Directly</h3>
+          <p class="text-xs text-[var(--muted-foreground)]">Click any slide card to jump straight there, or press Esc to close.</p>
+        </div>
+        <button type="button" onclick="toggleOverview()" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer">
+          Close
+        </button>
+      </div>
+      <div id="overview-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+    </div>
+  </div>
+
+  <script>
+    const SPEAKER_NOTES = [
+      "Open simply: We set out to answer a weird puzzle — why do living cells, chemical reactions, and AI neural networks keep reinventing the exact same tricks? What we found isn't magic, and it isn't coincidence: across 15 totally different systems up to 1.54-billion-parameter LLMs, there is one universal road map of adaptation, complete with a hidden memory trap.",
+      "Frame the debate in two sentences. On one side, biologists like Michael Levin suggest a 'Platonic space' of patterns guiding matter. On the other, skeptics say it's just boring simplicity bias — easy patterns are common. We tested a third idea: does pattern space have a real, shared 1-edit road map? And zero systems broke local physics, yet the road map turned out to be strikingly real.",
+      "Build immediate credibility before showing any chart. Every single prediction was cryptographically sealed before running code, every probe was tested on blank 'dead rocks' that had to score exact zero, and an adversarial Red Team permanently killed 21 of our own hypotheses. And all of our cloud LLM runs cost just $5.82 total.",
+      "Pause on this visual — it's the whole deck in one picture. Everyone assumes learning climbs a staircase from blank to memory to control. In reality, static memory is a walled cul-de-sac off to the side. Meanwhile, real working agency lives in the calm habitable valley — NOT in chaos, where zero out of 90 real living gene networks sit.",
+      "Here is our first big proof. On the left, even after stripping out island sizes AND smooth 1D walking, continuous chemistry, pure symbolic logic, and 90 real published biological gene networks all line up with neural networks on the exact same 1-edit transition map — while random fake gene networks with the exact same wiring statistics completely fail at minus 0.08.",
+      "Explain why the memory trap happens using a simple household analogy: a combination lock versus a master breaker switch. If memory is spread across local switches, changing one at a time leaves the rest holding onto the old rule. We proved this barrier mathematically in Z3, saw it across cellular automata, Ising magnets, and small RNNs — and confirmed that a single global master switch collapses the cliff right back to 1 edit.",
+      "Now the headline AI result: does this trap vanish in huge modern LLMs? No — across 4 completely different open-weight LLM families from 124M up to 1.54 billion parameters, memorized models lost 18 out of 18 times to untouched baselines and 17 out of 18 times to exact norm-matched random weights. Even wilder: big models didn't even forget their facts, yet their trap got 3.8 times deeper — and Shrink-and-Perturb only rescues them once it crosses the latch-release threshold.",
+      "Our third discovery explains why living cells have so much hidden internal chemistry. One visible channel cannot simultaneously hold memory and absorb outside shocks — we proved a strict zero-percent lockout when identical cells have no hidden channels. In a real 2D 16-channel Growing NCA regrowing a damaged gecko, removing the 12 hidden channels crashes hole repair by nearly 14 decibels and wipes active homeostasis down to exact zero.",
+      "Discovery four came straight from our Red Team breaking our original guess! When we compared looped weight-shared Transformers against 6 separate layers, separate layers won 8 out of 8 times against gentle 4-bit static because independent errors cancel out. Flip to rare catastrophic weight glitches, and the winner flips 100 percent — looped layers win 10 out of 10 times, up to 12.6x better survival, simply because a compressed blueprint is a smaller target.",
+      "Two reality checks on 'free lunches.' First, across 5 classic empirical benchmarks from flatworms to bacteria, zero systems violated local information bounds. Second, when you train real GPT-2 recursively on its own WikiText-2 output with no fresh data, perplexity crashes nearly 3x — but anchoring just 10 to 25 percent fresh real data cuts collapse by 68 to 86 percent.",
+      "Always show this slide to scientists and skeptics — it earns instant respect. We didn't bury our misses: we publicly killed 21 hypotheses, including edge-of-chaos agency, per-neuron MI surgery, and our initial Looped-always-wins guess. Several of those kills directly forced us to uncover the real mechanisms.",
+      "Close with the one-sentence takeaway and concrete next step: Pattern space isn't mysticism, it's measurable geometry — explaining plasticity loss in billion-parameter AI, why biology uses master regulators and hidden channels, and how to design fault-tolerant chips. Best of all, we already wrote a turnkey 7-day E. coli wet-lab protocol so a biology lab can test the Local-Latch vs. Master-Switch prediction in living bacteria next."
+    ];
+
+    const slides = Array.from(document.querySelectorAll('.slide-panel'));
+    let current = 0;
+    let notesVisible = false;
+
+    const headerTitle = document.getElementById('header-slide-title');
+    const slideCounter = document.getElementById('slide-counter');
+    const progressFill = document.getElementById('progress-fill');
+    const dotsWrap = document.getElementById('slide-dots');
+    const btnPrev = document.getElementById('btn-prev');
+    const btnNext = document.getElementById('btn-next');
+    const notesDrawer = document.getElementById('speaker-notes-drawer');
+    const notesText = document.getElementById('speaker-notes-text');
+    const btnNotes = document.getElementById('btn-notes');
+    const overviewModal = document.getElementById('overview-modal');
+    const overviewGrid = document.getElementById('overview-grid');
+
+    function buildNavUI() {
+      dotsWrap.innerHTML = '';
+      overviewGrid.innerHTML = '';
+      slides.forEach((s, idx) => {
+        const title = s.dataset.title || `Slide ${idx + 1}`;
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'w-2.5 h-2.5 rounded-full transition-all cursor-pointer border border-[var(--border)]';
+        dot.title = `${idx + 1}. ${title}`;
+        dot.onclick = () => goToSlide(idx);
+        dotsWrap.appendChild(dot);
+
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = 'text-left p-3.5 rounded-xl border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] transition cursor-pointer space-y-1';
+        card.innerHTML = `<div class="text-xs font-mono font-bold text-[var(--primary)]">Slide ${idx + 1} / ${slides.length}</div>
+                          <div class="text-sm font-semibold text-[var(--foreground)] leading-snug">${title}</div>`;
+        card.onclick = () => { goToSlide(idx); toggleOverview(false); };
+        overviewGrid.appendChild(card);
+      });
+    }
+
+    function goToSlide(idx) {
+      current = Math.max(0, Math.min(slides.length - 1, idx));
+      slides.forEach((s, i) => s.classList.toggle('active', i === current));
+
+      const title = slides[current].dataset.title || `Slide ${current + 1}`;
+      headerTitle.textContent = `${current + 1}. ${title}`;
+      slideCounter.textContent = `${current + 1} / ${slides.length}`;
+      progressFill.style.width = `${((current + 1) / slides.length) * 100}%`;
+
+      btnPrev.disabled = current === 0;
+      btnNext.disabled = current === slides.length - 1;
+      notesText.textContent = SPEAKER_NOTES[current] || '';
+
+      Array.from(dotsWrap.children).forEach((dot, i) => {
+        if (i === current) {
+          dot.style.background = 'var(--primary)';
+          dot.style.width = '1.5rem';
+        } else {
+          dot.style.background = 'var(--border)';
+          dot.style.width = '0.625rem';
+        }
+      });
+
+      Array.from(overviewGrid.children).forEach((card, i) => {
+        card.style.outline = i === current ? '2px solid var(--primary)' : 'none';
+      });
+    }
+
+    function stepSlide(delta) {
+      goToSlide(current + delta);
+    }
+
+    function toggleNotes(force) {
+      notesVisible = typeof force === 'boolean' ? force : !notesVisible;
+      notesDrawer.classList.toggle('hidden', !notesVisible);
+      btnNotes.style.borderColor = notesVisible ? 'var(--primary)' : 'var(--border)';
+    }
+
+    function toggleOverview(force) {
+      const show = typeof force === 'boolean' ? force : overviewModal.classList.contains('hidden');
+      overviewModal.classList.toggle('hidden', !show);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.target && ['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return;
+      if (e.key === 'Escape') { toggleOverview(false); return; }
+      if (!overviewModal.classList.contains('hidden')) return;
+      if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
+        e.preventDefault(); stepSlide(1);
+      } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+        e.preventDefault(); stepSlide(-1);
+      } else if (e.key === 'Home') {
+        e.preventDefault(); goToSlide(0);
+      } else if (e.key === 'End') {
+        e.preventDefault(); goToSlide(slides.length - 1);
+      } else if (e.key.toLowerCase() === 'n') {
+        toggleNotes();
+      } else if (e.key.toLowerCase() === 'g') {
+        toggleOverview();
+      }
+    });
+
+    // Basic touch swipe for mobile viewing
+    let touchStartX = 0;
+    document.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+    document.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(dx) > 60) stepSlide(dx < 0 ? 1 : -1);
+    }, { passive: true });
+
+    
+    function toggleTheme() { document.documentElement.classList.toggle('dark'); }
+    document.addEventListener('keydown', (e) => {
+      if (e.target && ['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return;
+      if (e.key.toLowerCase() === 't') toggleTheme();
+    });
+    const mHash = location.hash.match(/slide=(\d+)/);
+    if (mHash) {
+      const idx = parseInt(mHash[1], 10) - 1;
+      if (!isNaN(idx)) setTimeout(() => goToSlide(idx), 0);
+    }
+
+    buildNavUI();
+    goToSlide(0);
+  </script>
+  <!-- Verified: 12 slides, 5 scoped vector SVGs, 100% offline zero-CDN standalone deck -->
+</body>
+</html>

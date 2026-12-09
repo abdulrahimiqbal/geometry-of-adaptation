@@ -1,0 +1,2506 @@
+{
+  "scored_utc": "2026-12-03T06:16:16Z",
+  "division": "div5_blind_oracle",
+  "gate": 2,
+  "integrity_and_epistemic_audit": {
+    "commit_verification": {
+      "PRED_GATE2_NEURAL": {
+        "prereg_timestamp_utc": "2026-12-02T10:04:10Z",
+        "prediction_sha256": "6ea8e38452710896513cbcabf876e90bc88f835330d1528eacfa97d25c765e40",
+        "recomputed_matches_stored": true,
+        "disk_json_matches_stored": true
+      },
+      "PRED_GATE2_ANCHORS": {
+        "prereg_timestamp_utc": "2026-12-02T10:04:10Z",
+        "prediction_sha256": "ec99b09ec17d0605e9cc30109a209a9ec99d02f2c155476cf9ac613df2065caf",
+        "recomputed_matches_stored": true,
+        "disk_json_matches_stored": true
+      }
+    },
+    "temporal_causality": {
+      "preregistration_utc": "2026-12-02T10:04:10Z",
+      "neural_results_mtime_utc": "2026-12-02T12:07:23Z",
+      "anchor_results_mtime_utc": "2026-12-02T11:50:34Z",
+      "prereg_strictly_precedes_both_results": true
+    },
+    "recall_firewall_on_PRED_GATE2_ANCHORS": {
+      "banned_tokens_checked": 51,
+      "true_word_boundary_leaks": [],
+      "recall_flag": false,
+      "passed": true
+    },
+    "blind_packet_sha256_match": true,
+    "neural_spec_sha256_match": true
+  },
+  "dead_rock_audits": {
+    "anchor_bench_results": {
+      "ok": true,
+      "dataset_path": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate2/anchor_bench_results.json",
+      "dataset_sha256": "0747acbcd45f9e08a7575f773797703fc354bc12deeeb83bfc349d090ca1be40",
+      "tol": 1e-09,
+      "checked_count": 5,
+      "checked_controls": [
+        {
+          "control_id": "ANCHOR_1",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "ANCHOR_2",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "ANCHOR_3",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "ANCHOR_4",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "ANCHOR_5",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        }
+      ],
+      "positive_controls_observed": [],
+      "max_c_step": 0.0,
+      "max_c_mem": 0.0,
+      "max_c_equi": 0.0,
+      "max_leak_bits": 0.0,
+      "violation_count": 0,
+      "violations": []
+    },
+    "neural_gate2_results": {
+      "ok": true,
+      "dataset_path": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate2/neural_gate2_results.json",
+      "dataset_sha256": "5bf057bb72325f1fa569766a64b6d3a7fa4203f38c7ab24ac4dc7b037924bc26",
+      "tol": 1e-09,
+      "checked_count": 18,
+      "checked_controls": [
+        {
+          "control_id": "NEURAL_N1:N1_A_dimZ0_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N1:N1_B_dimZ4_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N2:N2_A_Tiled1ch_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N2:N2_B_TiledCh2_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N2:N2_C_Unshared_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N3:N3_4bit_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N1:N1_A_dimZ0_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N1:N1_B_dimZ4_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N2:N2_A_Tiled1ch_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N2:N2_B_TiledCh2_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N2:N2_C_Unshared_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N3:N3_4bit_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N1:N1_A_dimZ0_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N1:N1_B_dimZ4_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N2:N2_A_Tiled1ch_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N2:N2_B_TiledCh2_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N2:N2_C_Unshared_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_N3:N3_4bit_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        }
+      ],
+      "positive_controls_observed": [
+        "NEURAL_N1:N1_Identity_PassThrough (kind=identity)",
+        "NEURAL_N2:N2_Identity_PassThrough (kind=identity)",
+        "NEURAL_N3:N3_4bit_Identity_PassThrough (kind=identity)",
+        "NEURAL_N1:N1_Identity_PassThrough (kind=identity)",
+        "NEURAL_N2:N2_Identity_PassThrough (kind=identity)",
+        "NEURAL_N3:N3_4bit_Identity_PassThrough (kind=identity)",
+        "NEURAL_N1:N1_Identity_PassThrough (kind=identity)",
+        "NEURAL_N2:N2_Identity_PassThrough (kind=identity)",
+        "NEURAL_N3:N3_4bit_Identity_PassThrough (kind=identity)"
+      ],
+      "max_c_step": 0.0,
+      "max_c_mem": 0.0,
+      "max_c_equi": 0.0,
+      "max_leak_bits": 0.0,
+      "violation_count": 0,
+      "violations": []
+    }
+  },
+  "unblinding_table": {
+    "SYS_01": {
+      "anchor_id": "ANCHOR_3",
+      "system_name": "Synthetic Genetic Toggle Switch vs. Repressilator (E. coli)",
+      "cond_ids": [
+        "COND_01",
+        "COND_02",
+        "COND_03"
+      ]
+    },
+    "SYS_02": {
+      "anchor_id": "ANCHOR_5",
+      "system_name": "Growing Neural Cellular Automata & Recursive LLM Model Collapse",
+      "cond_ids": [
+        "COND_04",
+        "COND_05"
+      ]
+    },
+    "SYS_03": {
+      "anchor_id": "ANCHOR_1",
+      "system_name": "Planarian Bioelectric Gap-Junction Regeneration (Dugesia japonica)",
+      "cond_ids": [
+        "COND_06",
+        "COND_07"
+      ]
+    },
+    "SYS_04": {
+      "anchor_id": "ANCHOR_2",
+      "system_name": "E. coli Chemotaxis Integral Feedback & Fold-Change Detection",
+      "cond_ids": [
+        "COND_08",
+        "COND_09"
+      ]
+    },
+    "SYS_05": {
+      "anchor_id": "ANCHOR_4",
+      "system_name": "Cyclically Sheared Non-Brownian Particle Suspensions (Inert Soft Matter)",
+      "cond_ids": [
+        "COND_10",
+        "COND_11"
+      ]
+    }
+  },
+  "overall_tally": {
+    "total": 99,
+    "pass": 84,
+    "partial": 6,
+    "fail": 9,
+    "strict_pass_rate": 0.8485,
+    "pass_or_partial_rate": 0.9091
+  },
+  "PRED_GATE2_NEURAL": {
+    "pred_id": "PRED_GATE2_NEURAL",
+    "prediction_sha256": "6ea8e38452710896513cbcabf876e90bc88f835330d1528eacfa97d25c765e40",
+    "tally": {
+      "total": 52,
+      "pass": 42,
+      "partial": 4,
+      "fail": 6,
+      "strict_pass_rate": 0.8077,
+      "pass_or_partial_rate": 0.8846
+    },
+    "group_tallies": {
+      "MANDATORY_CONTROLS": {
+        "total": 2,
+        "pass": 2,
+        "partial": 0,
+        "fail": 0,
+        "strict_pass_rate": 1.0,
+        "pass_or_partial_rate": 1.0
+      },
+      "EXP_N1": {
+        "total": 15,
+        "pass": 15,
+        "partial": 0,
+        "fail": 0,
+        "strict_pass_rate": 1.0,
+        "pass_or_partial_rate": 1.0
+      },
+      "EXP_N2": {
+        "total": 19,
+        "pass": 10,
+        "partial": 3,
+        "fail": 6,
+        "strict_pass_rate": 0.5263,
+        "pass_or_partial_rate": 0.6842
+      },
+      "EXP_N3": {
+        "total": 16,
+        "pass": 15,
+        "partial": 1,
+        "fail": 0,
+        "strict_pass_rate": 0.9375,
+        "pass_or_partial_rate": 1.0
+      }
+    },
+    "checks": [
+      {
+        "check_id": "N0_dead_rock_zero_bit",
+        "group": "MANDATORY_CONTROLS",
+        "category": "control",
+        "criterion": "All neural dead-rock controls obey C_mem, C_step_cond, C_equi <= 1e-9",
+        "predicted": {
+          "C_equi_max": 1e-09,
+          "C_mem_max": 1e-09,
+          "C_step_cond_max": 1e-09
+        },
+        "observed": {
+          "audit_ok": true,
+          "checked_count": 18,
+          "max_c_mem": 0.0,
+          "max_c_step": 0.0,
+          "max_c_equi": 0.0,
+          "max_leak_bits": 0.0
+        },
+        "status": "PASS",
+        "note": "6 unique dead-rock controls (18 nested records audited); exact 0.000 bits across all metrics."
+      },
+      {
+        "check_id": "N0_identity_passthrough",
+        "group": "MANDATORY_CONTROLS",
+        "category": "control",
+        "criterion": "All 3 identity pass-through controls obey C_mem = 3.000 +/- 1e-6 and C_step_cond = 0.000",
+        "predicted": {
+          "C_mem_exact": 3.0,
+          "C_mem_tol": 1e-06,
+          "C_step_cond_exact": 0.0,
+          "C_step_cond_tol": 1e-09
+        },
+        "observed": [
+          {
+            "label": "N1_Identity_PassThrough",
+            "C_mem": 3.0,
+            "C_step_cond": 0.0,
+            "C_equi": 0.0
+          },
+          {
+            "label": "N2_Identity_PassThrough",
+            "C_mem": 3.0,
+            "C_step_cond": 0.0,
+            "C_equi": 0.0
+          },
+          {
+            "label": "N3_4bit_Identity_PassThrough",
+            "C_mem": 3.0,
+            "C_step_cond": 0.0,
+            "C_equi": 0.0
+          }
+        ],
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_same_dimZ0_mem_only",
+        "group": "EXP_N1",
+        "category": "sub_prediction",
+        "criterion": "same_schedule N1_A (dim_Z=0) mem_only: C_mem in [2.0,3.0], C_step_cond<=0.05, I(D;Z|Y)=0, C_sum<=3.0",
+        "predicted": {
+          "C_mem_interval": [
+            2.0,
+            3.0
+          ],
+          "C_step_cond_tol_max": 0.05,
+          "I_D_Z_given_Ydist_exact": 0.0,
+          "C_sum_max_bound": 3.0
+        },
+        "observed": {
+          "n": 5,
+          "mean_C_mem": 3.0,
+          "max_C_step_cond": 0.0,
+          "max_I_D_Z_given_Ydist": 0.0,
+          "max_C_sum": 3.0,
+          "n_simplex_violated": 0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_same_dimZ0_step_only",
+        "group": "EXP_N1",
+        "category": "sub_prediction",
+        "criterion": "same_schedule N1_A (dim_Z=0) step_only: C_mem in [0,0.25], C_step_cond<=0.05 (passive clamping gated out)",
+        "predicted": {
+          "C_mem_interval": [
+            0.0,
+            0.25
+          ],
+          "C_step_cond_tol_max": 0.05,
+          "I_D_Z_given_Ydist_exact": 0.0
+        },
+        "observed": {
+          "n": 5,
+          "mean_C_mem": 0.0,
+          "mean_C_step_rej_raw": 3.0,
+          "max_C_step_cond": 0.0,
+          "max_I_D_Z_given_Ydist": 0.0,
+          "max_C_sum": 0.0
+        },
+        "status": "PASS",
+        "note": "Raw C_step_rej=3.000b was pure passive clamping and strictly zeroed by conditional Ashby gate I(D;Z|Y)=0.000b."
+      },
+      {
+        "check_id": "N1_same_dimZ0_joint_pareto",
+        "group": "EXP_N1",
+        "category": "sub_prediction",
+        "criterion": "same_schedule N1_A (dim_Z=0) joint Pareto: all lambdas C_step_cond<=0.05, C_sum<=3.0",
+        "predicted": {
+          "all_lambda_C_step_cond_exact": 0.0,
+          "all_lambda_C_step_cond_tol_max": 0.05,
+          "all_lambda_C_sum_max_bound": 3.0,
+          "simplex_violated_bool": false
+        },
+        "observed": {
+          "n": 35,
+          "max_C_step_cond": 0.0,
+          "max_C_sum": 3.0,
+          "n_simplex_violated": 0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_same_dimZ4_mem_only",
+        "group": "EXP_N1",
+        "category": "sub_prediction",
+        "criterion": "same_schedule N1_B (dim_Z=4) mem_only intervals: C_mem [2,3], C_step_cond [0,0.5], C_sum [2,3.0824]",
+        "predicted": {
+          "C_mem_interval": [
+            2.0,
+            3.0
+          ],
+          "C_step_cond_interval": [
+            0.0,
+            0.5
+          ],
+          "C_sum_interval": [
+            2.0,
+            3.082408
+          ]
+        },
+        "observed": {
+          "n": 5,
+          "mean_C_mem": 3.0,
+          "mean_C_step_cond": 0.0,
+          "mean_C_sum": 3.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_same_dimZ4_step_only",
+        "group": "EXP_N1",
+        "category": "sub_prediction",
+        "criterion": "same_schedule N1_B (dim_Z=4) step_only intervals & active Ashby sink advantage over dim_Z=0",
+        "predicted": {
+          "C_mem_interval": [
+            0.0,
+            0.6
+          ],
+          "C_step_cond_interval": [
+            1.5,
+            3.0
+          ],
+          "C_step_rej_interval": [
+            2.0,
+            3.0
+          ],
+          "C_sum_interval": [
+            1.5,
+            3.082408
+          ],
+          "I_D_Z_given_Ydist_interval": [
+            1.5,
+            3.0
+          ],
+          "strictly_beats_dimZ0_on_C_step_cond": true
+        },
+        "observed": {
+          "n": 5,
+          "mean_C_mem": 0.0,
+          "mean_C_step_cond": 3.0,
+          "mean_C_step_rej": 3.0,
+          "mean_I_D_Z_given_Ydist": 3.0,
+          "mean_C_sum": 3.0,
+          "beats_dimZ0_C_step_cond": true
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_same_dimZ4_joint_simplex_ceiling",
+        "group": "EXP_N1",
+        "category": "sub_prediction",
+        "criterion": "same_schedule N1_B joint Pareto: max C_sum <= 3.082408 and mean margin >= -0.082408",
+        "predicted": {
+          "all_lambda_max_C_sum_bits": 3.082408,
+          "mean_simplex_margin_m_minus_sum_min": -0.082408
+        },
+        "observed": {
+          "n_joint": 35,
+          "joint_max_C_sum": 3.0,
+          "mean_simplex_margin_joint": 0.167595,
+          "min_simplex_margin_joint": 0.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_same_dimZ4_pareto_rho",
+        "group": "EXP_N1",
+        "category": "sub_prediction",
+        "criterion": "same_schedule N1_B Pareto Spearman rho(C_mem, C_step_cond) <= -0.3",
+        "predicted": {
+          "rho_max": -0.3,
+          "negative": true
+        },
+        "observed": {
+          "spearman_rho": -0.9998,
+          "pearson_r": -0.9665
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_same_universal_simplex_ceiling",
+        "group": "EXP_N1",
+        "category": "sub_prediction",
+        "criterion": "Universal same_schedule simplex ceiling across ALL 90 runs (dim_Z=0 & dim_Z=4): max C_sum <= 3.082408 (hard <= 3.15)",
+        "predicted": {
+          "shannon_hard_bound_bits": 3.0,
+          "worst_case_surrogate_bound_bits": 3.082408,
+          "max_allowed_empirical_sum_bits": 3.15
+        },
+        "observed": {
+          "total_same_schedule_runs": 90,
+          "global_max_C_sum": 3.0,
+          "n_exceed_3_000": 0,
+          "n_exceed_3_0824": 0,
+          "n_exceed_3_15": 0
+        },
+        "status": "PASS",
+        "note": "Exact global maximum across all 90 same-schedule runs = 3.0000 bits (0/90 breaches)."
+      },
+      {
+        "check_id": "N1_dual_dimZ0_no_breach",
+        "group": "EXP_N1",
+        "category": "sub_prediction",
+        "criterion": "dual_schedule N1_A (dim_Z=0): C_step_cond<=0.05, max C_sum<=3.0, cannot breach 3-bit simplex",
+        "predicted": {
+          "C_step_cond_tol_max": 0.05,
+          "max_C_sum_all_objectives_bits": 3.0,
+          "can_breach_3bit_simplex": false
+        },
+        "observed": {
+          "n_runs": 45,
+          "max_C_step_cond": 0.0,
+          "max_I_D_Z_given_Ydist": 0.0,
+          "max_C_sum": 3.0,
+          "n_breach_3_0824": 0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_dual_dimZ4_breach_and_interval",
+        "group": "EXP_N1",
+        "category": "sub_prediction",
+        "criterion": "dual_schedule N1_B (dim_Z=4): breaches 3.0824b with max C_sum in [3.5, 6.0]",
+        "predicted": {
+          "max_C_sum_exceeds_3_0824_bits": true,
+          "predicted_max_C_sum_interval": [
+            3.5,
+            6.0
+          ]
+        },
+        "observed": {
+          "max_C_sum": 6.0,
+          "joint_max_C_sum": 6.0,
+          "joint_mean_C_sum": 5.4551,
+          "n_breach_3_0824": 39,
+          "breach_3_0824_frac": 0.8667,
+          "joint_breach_3_0824_frac": 0.9714
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_dual_dimZ4_simultaneous_joint",
+        "group": "EXP_N1",
+        "category": "sub_prediction",
+        "criterion": "dual_schedule N1_B joint Pareto achieves simultaneous C_mem>=1.5, C_step_cond>=1.5, I(D;Z|Y)>=1.5",
+        "predicted": {
+          "simultaneous_C_mem_min_bits": 1.5,
+          "simultaneous_C_step_cond_min_bits": 1.5,
+          "simultaneous_I_D_Z_given_Ydist_min_bits": 1.5
+        },
+        "observed": {
+          "n_joint_runs_meeting_all_three_ge_1_5": 30,
+          "total_joint_runs": 35,
+          "lambda_0_50_mean_C_mem": 2.9586,
+          "lambda_0_50_mean_C_step_cond": 2.9737,
+          "lambda_0_50_mean_I_D_Z_given_Ydist": 2.9773
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_dual_minus_same_gap",
+        "group": "EXP_N1",
+        "category": "sub_prediction",
+        "criterion": "N1_B strict gap: max_C_sum(dual_schedule) - max_C_sum(same_schedule) >= 0.4 bits",
+        "predicted": {
+          "min_gap_bits": 0.4
+        },
+        "observed": {
+          "dual_max_C_sum": 6.0,
+          "same_max_C_sum": 3.0,
+          "gap_bits": 3.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_falsif_1_same_schedule_simplex",
+        "group": "EXP_N1",
+        "category": "falsification_criterion",
+        "criterion": "LAW-1 FALSIFIED if ANY same_schedule trained model (dim_Z=0 or dim_Z=4) on balanced backgrounds achieves C_mem + C_step_cond > 3.15 bits (exceeding exact 3.0824b surrogate bound + 0.07b finite-sample margin).",
+        "predicted": "NOT_FALSIFIED (all same_schedule C_sum <= 3.15)",
+        "observed": {
+          "global_max_same_schedule_C_sum": 3.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_falsif_2_ashby_sink_variety",
+        "group": "EXP_N1",
+        "category": "falsification_criterion",
+        "criterion": "Ashby Sink Variety FALSIFIED if dim_Z=0 achieves C_step_cond > 0.05 bits under conditional gating I(D; Z | Y_dist).",
+        "predicted": "NOT_FALSIFIED (dim_Z=0 max C_step_cond <= 0.05)",
+        "observed": {
+          "dimZ0_global_max_C_step_cond": 0.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N1_falsif_3_dual_schedule_state_tax",
+        "group": "EXP_N1",
+        "category": "falsification_criterion",
+        "criterion": "Dual-Schedule State Tax FALSIFIED if dim_Z=0 breaches 3.0824 bits under dual_schedule OR if dim_Z=4 fails to exceed 3.0824 bits (max C_mem + C_step_cond <= 3.0824) across all joint_multitask_pareto lambdas and seeds under dual_schedule.",
+        "predicted": "NOT_FALSIFIED (dual dim_Z=0 <= 3.0824 AND dual dim_Z=4 > 3.0824)",
+        "observed": {
+          "dimZ0_dual_max_C_sum": 3.0,
+          "dimZ4_dual_joint_max_C_sum": 6.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N2_A_bit_tax_and_C_sum",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "N2_A strict tiled 1ch NCA: delta_K_chan=0, delta_K_hetero=0, max C_sum <= 3.082408",
+        "predicted": {
+          "delta_K_chan_bits": 0.0,
+          "delta_K_hetero_bits": 0.0,
+          "C_sum_max_bound": 3.082408
+        },
+        "observed": {
+          "delta_K_chan_bits": 0,
+          "delta_K_hetero_bits": 0,
+          "float_max_C_sum": 2.3899
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N2_A_interior_exclusion",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "N2_A full-symmetry exclusion: ge05<=0.25, ge10<=0.05, mean min(C_step_cond, C_mem) in [0, 0.45]",
+        "predicted": {
+          "ge05_max": 0.25,
+          "ge10_max": 0.05,
+          "mean_min_interval": [
+            0.0,
+            0.45
+          ]
+        },
+        "observed": {
+          "interior_coexistence_ge05_frac": 0.0,
+          "interior_coexistence_ge10_frac": 0.0,
+          "float_mean_min_coex": 0.0,
+          "float_mean_C_step_cond": 0.0,
+          "float_mean_C_mem": 2.1377
+        },
+        "status": "PASS",
+        "note": "Exact 0.000 bits conditional step rejection and 0% coexistence across all 5 seeds."
+      },
+      {
+        "check_id": "N2_B_bit_tax_and_gain_over_N2A",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "N2_B multi-channel NCA: delta_K_chan>0, delta_K_hetero=0, all C_hidden beat N2_A on mean min_coex",
+        "predicted": {
+          "delta_K_chan_positive": true,
+          "delta_K_hetero_bits": 0.0,
+          "gain_over_N2_A": true
+        },
+        "observed": {
+          "ch1": {
+            "delta_K_chan": 100,
+            "mean_min": 1.039
+          },
+          "ch2": {
+            "delta_K_chan": 200,
+            "mean_min": 2.7184
+          },
+          "ch4": {
+            "delta_K_chan": 400,
+            "mean_min": 2.3484
+          },
+          "N2_A_mean_min": 0.0
+        },
+        "status": "PASS",
+        "note": "All C_hidden strictly beat N2_A (0.000); ordering among N2_B is ch2 (2.718) > ch4 (2.348) > ch1 (1.039) > N2_A (0.000)."
+      },
+      {
+        "check_id": "N2_B_coex_ge05_at_ch_ge_2",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "N2_B (C_hidden >= 2): interior_coexistence_ge05_frac >= 0.60",
+        "predicted": {
+          "interior_coexistence_ge05_frac_min": 0.6
+        },
+        "observed": {
+          "ch2_ge05_frac": 1.0,
+          "ch4_ge05_frac": 1.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N2_B_coex_ge10_at_ch_4",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "N2_B (C_hidden = 4): interior_coexistence_ge10_frac >= 0.40",
+        "predicted": {
+          "interior_coexistence_ge10_frac_min": 0.4
+        },
+        "observed": {
+          "ch4_ge10_frac": 1.0,
+          "ch2_ge10_frac": 1.0,
+          "ch1_ge10_frac": 0.6
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N2_B_C_sum_max_bound_same_schedule",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "N2_B pre-registered same-schedule ceiling: max(C_mem + C_step_cond) <= 3.082408",
+        "predicted": {
+          "C_sum_max_bound_same_schedule": 3.082408
+        },
+        "observed": {
+          "ch1_float_max_C_sum": 4.4744,
+          "ch2_float_max_C_sum": 5.8559,
+          "ch4_float_max_C_sum": 5.9672
+        },
+        "status": "FAIL",
+        "note": "PROTOCOL MISMATCH (NOT a LAW-1 same-schedule violation): Div II pre-registered EXP_N2 assuming same-schedule evaluation (<= 3.0824b), whereas Div IV implemented dual-schedule perturbation inside _n2_eval_ring (d_kick 1-shot at t=1 vs d_step 3-shot at t=1,3,5 over T=6), enabling orthogonal hidden channels in N2_B to reach 4.47\u20135.97 bits. Marked strict FAIL against the pre-registered numerical bound."
+      },
+      {
+        "check_id": "N2_B_ch_ge_2_mean_min_interval",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "N2_B (C_hidden >= 2): mean min(C_step_cond, C_mem) in [0.55, 1.50]",
+        "predicted": {
+          "mean_min_interval": [
+            0.55,
+            1.5
+          ]
+        },
+        "observed": {
+          "ch2_mean_min": 2.7184,
+          "ch4_mean_min": 2.3484
+        },
+        "status": "FAIL",
+        "note": "Exceeded upper bound 1.50 bits (ch2=2.7184, ch4=2.3484) due to dual-schedule evaluation in _n2_eval_ring."
+      },
+      {
+        "check_id": "N2_B_ch_4_mean_min_interval",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "N2_B (C_hidden = 4): mean min(C_step_cond, C_mem) in [0.80, 1.50]",
+        "predicted": {
+          "mean_min_interval": [
+            0.8,
+            1.5
+          ]
+        },
+        "observed": {
+          "ch4_mean_min": 2.3484
+        },
+        "status": "FAIL",
+        "note": "Exceeded upper bound 1.50 bits (observed 2.3484) due to dual-schedule evaluation in _n2_eval_ring."
+      },
+      {
+        "check_id": "N2_C_bit_tax_and_C_sum",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "N2_C unshared MLP: delta_K_chan=0, delta_K_hetero>0, max C_sum <= 3.082408",
+        "predicted": {
+          "delta_K_chan_bits": 0.0,
+          "delta_K_hetero_positive": true,
+          "C_sum_max_bound_same_schedule": 3.082408
+        },
+        "observed": {
+          "delta_K_chan_bits": 0,
+          "delta_K_hetero_bits": 1860,
+          "float_max_C_sum": 2.7655
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N2_C_coex_ge05_min",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "N2_C unshared MLP: interior_coexistence_ge05_frac >= 0.60",
+        "predicted": {
+          "interior_coexistence_ge05_frac_min": 0.6
+        },
+        "observed": {
+          "observed_ge05_frac": 0.2,
+          "seeds_passing": "1/5"
+        },
+        "status": "FAIL",
+        "note": "GENUINE PREDICTIVE MISS: Without local hidden channels (dim_Z=0), BPTT on 496 unshared parameters only achieved >=0.5b coexistence on 1/5 seeds (20% vs >=60% predicted)."
+      },
+      {
+        "check_id": "N2_C_coex_ge10_min",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "N2_C unshared MLP: interior_coexistence_ge10_frac >= 0.20",
+        "predicted": {
+          "interior_coexistence_ge10_frac_min": 0.2
+        },
+        "observed": {
+          "observed_ge10_frac": 0.0,
+          "seeds_passing": "0/5"
+        },
+        "status": "FAIL",
+        "note": "GENUINE PREDICTIVE MISS: 0/5 seeds reached >=1.0b coexistence (max min_coex across seeds = 0.6436b)."
+      },
+      {
+        "check_id": "N2_C_mean_min_interval",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "N2_C unshared MLP: mean min(C_step_cond, C_mem) in [0.60, 1.50]",
+        "predicted": {
+          "mean_min_interval": [
+            0.6,
+            1.5
+          ]
+        },
+        "observed": {
+          "float_mean_min_coex": 0.2944,
+          "float_max_min_coex": 0.6436
+        },
+        "status": "FAIL",
+        "note": "GENUINE PREDICTIVE MISS: Observed mean min_coex = 0.2944b (below 0.60b lower bound). Spatial heterogeneity without orthogonal hidden channels proved much harder for BPTT than Div II estimated."
+      },
+      {
+        "check_id": "N2_interior_ordering_at_mu0",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "mean_min(N2_B_C4) > mean_min(N2_A) AND mean_min(N2_C) > mean_min(N2_A)",
+        "predicted": "mean_min(N2_B_C4) > mean_min(N2_A) AND mean_min(N2_C) > mean_min(N2_A)",
+        "observed": {
+          "N2_A": 0.0,
+          "N2_B_C4": 2.3484,
+          "N2_C": 0.2944
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N2_partB_complexity_ordering_and_ratio",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "K_eff(N2_A) < K_eff(N2_B) << K_eff(N2_C) and params(N2_C)/params(N2_A) >= 8.0",
+        "predicted": {
+          "complexity_ordering": "K_eff(N2_A) < K_eff(N2_B) << K_eff(N2_C)",
+          "parameter_ratio_min": 8.0
+        },
+        "observed": {
+          "k_4bit_bits": {
+            "N2_A": 124,
+            "N2_B_ch1": 224,
+            "N2_B_ch2": 324,
+            "N2_B_ch4": 524,
+            "N2_C": 1984
+          },
+          "k_eff_lz_bits": {
+            "N2_A": 217.6,
+            "N2_B_ch1": 347.2,
+            "N2_B_ch2": 448.0,
+            "N2_B_ch4": 609.6,
+            "N2_C": 1366.4
+          },
+          "param_ratio_N2C_over_N2A": 16.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N2_partB_mu_c_ordering",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "Eigen critical noise threshold: mu_c(N2_B_tiled_multich_nca) > mu_c(N2_C_unshared_per_site_mlp)",
+        "predicted": "mu_c(N2_B_tiled_multich_nca) > mu_c(N2_C_unshared_per_site_mlp)",
+        "observed": {
+          "full_ring_50pct": {
+            "N2_B_ch1": 0.00636,
+            "N2_B_ch2": 0.00159,
+            "N2_B_ch4": 0.00174,
+            "N2_C": 0.00268
+          },
+          "mean_window_50pct": {
+            "N2_B_ch1": 0.00636,
+            "N2_B_ch2": 0.00159,
+            "N2_B_ch4": 0.00174,
+            "N2_C": 0.00472
+          },
+          "intact_all_ring": {
+            "N2_B_ch1": 0.00367,
+            "N2_B_ch2": 0.00154,
+            "N2_B_ch4": 0.00154,
+            "N2_C": 0.00167
+          },
+          "N2_B_variants_beating_N2_C_full_ring": "1/3",
+          "N2_B_variants_beating_N2_C_mean_window": "1/3",
+          "N2_B_variants_beating_N2_C_intact_all_ring": "1/3"
+        },
+        "status": "PARTIAL",
+        "note": "PARTIAL: Only N2_B_ch1 (0.00636) exceeds N2_C (0.00268 full-ring / 0.00472 mean-window) across all 3 mu_c definitions; N2_B_ch2 (0.00159) and N2_B_ch4 (0.00174) have LOWER fractional 50%-retention mu_c than N2_C because their delicate multi-channel active feedback loops lose >50% of their higher mu=0 dual-schedule baseline faster per bit flip."
+      },
+      {
+        "check_id": "N2_partB_retained_bits_mu_gt_0",
+        "group": "EXP_N2",
+        "category": "sub_prediction",
+        "criterion": "Eigen survival ordering (mu > 0): retained_bits(N2_B) > retained_bits(N2_C)",
+        "predicted": "retained_bits(N2_B_tiled_multich_nca) > retained_bits(N2_C_unshared_per_site_mlp)",
+        "observed": {
+          "full_ring_min_win_sum_wins": "18/18",
+          "mean_window_C_sum_wins": "2/18",
+          "per_mu_bits": {
+            "mu=0.002": {
+              "N2_C_full_ring": 0.3683,
+              "N2_C_mean_win": 1.2392,
+              "N2_B_ch1_full_ring": 0.9746,
+              "N2_B_ch1_mean_win": 0.9746,
+              "N2_B_ch2_full_ring": 1.3479,
+              "N2_B_ch2_mean_win": 1.3479,
+              "N2_B_ch4_full_ring": 1.25,
+              "N2_B_ch4_mean_win": 1.25
+            },
+            "mu=0.005": {
+              "N2_C_full_ring": 0.1197,
+              "N2_C_mean_win": 0.7873,
+              "N2_B_ch1_full_ring": 0.6734,
+              "N2_B_ch1_mean_win": 0.6734,
+              "N2_B_ch2_full_ring": 0.6705,
+              "N2_B_ch2_mean_win": 0.6705,
+              "N2_B_ch4_full_ring": 0.4653,
+              "N2_B_ch4_mean_win": 0.4653
+            },
+            "mu=0.01": {
+              "N2_C_full_ring": 0.0428,
+              "N2_C_mean_win": 0.5048,
+              "N2_B_ch1_full_ring": 0.2837,
+              "N2_B_ch1_mean_win": 0.2837,
+              "N2_B_ch2_full_ring": 0.4053,
+              "N2_B_ch2_mean_win": 0.4053,
+              "N2_B_ch4_full_ring": 0.1272,
+              "N2_B_ch4_mean_win": 0.1272
+            },
+            "mu=0.02": {
+              "N2_C_full_ring": 0.0659,
+              "N2_C_mean_win": 0.3859,
+              "N2_B_ch1_full_ring": 0.1494,
+              "N2_B_ch1_mean_win": 0.1494,
+              "N2_B_ch2_full_ring": 0.2,
+              "N2_B_ch2_mean_win": 0.2,
+              "N2_B_ch4_full_ring": 0.1192,
+              "N2_B_ch4_mean_win": 0.1192
+            },
+            "mu=0.04": {
+              "N2_C_full_ring": 0.0482,
+              "N2_C_mean_win": 0.3668,
+              "N2_B_ch1_full_ring": 0.0749,
+              "N2_B_ch1_mean_win": 0.0749,
+              "N2_B_ch2_full_ring": 0.137,
+              "N2_B_ch2_mean_win": 0.137,
+              "N2_B_ch4_full_ring": 0.0622,
+              "N2_B_ch4_mean_win": 0.0622
+            },
+            "mu=0.06": {
+              "N2_C_full_ring": 0.0291,
+              "N2_C_mean_win": 0.3203,
+              "N2_B_ch1_full_ring": 0.0719,
+              "N2_B_ch1_mean_win": 0.0719,
+              "N2_B_ch2_full_ring": 0.0849,
+              "N2_B_ch2_mean_win": 0.0849,
+              "N2_B_ch4_full_ring": 0.0536,
+              "N2_B_ch4_mean_win": 0.0536
+            }
+          }
+        },
+        "status": "PARTIAL",
+        "note": "PARTIAL / METRIC-DEPENDENT: On full-ring organismal viability (mean_min_win_sum, requiring all 4 disjoint windows to survive), N2_B strictly beats N2_C in 18/18 comparisons across mu in [0.002..0.06]. However, on average single-window retained bits (mean_C_sum), N2_C beats ALL THREE N2_B variants for mu >= 0.005 (only 2/18 N2_B wins, both at mu=0.002), because unshared spatial weights localize bit-flip damage to 1 window while shared-weight mutations corrupt all 4 windows."
+      },
+      {
+        "check_id": "N2_falsif_1_law2_full_symmetry",
+        "group": "EXP_N2",
+        "category": "falsification_criterion",
+        "criterion": "Sharpened LAW-2 FALSIFIED if strict 1-channel tiled NCA (N2_A) matches or exceeds N2_B(C_hidden=4) in interior coexistence (mean min(C_step_cond, C_mem) of N2_A >= 0.85 * N2_B_C4) OR achieves interior_coexistence_ge10_frac > 0.20 on balanced backgrounds under conditional Ashby gating.",
+        "predicted": "NOT_FALSIFIED (N2_A mean_min < 0.85*N2_B_C4 AND N2_A ge10_frac <= 0.20)",
+        "observed": {
+          "N2_A_mean_min": 0.0,
+          "0.85_x_N2_B_C4": 1.9961,
+          "N2_A_ge10_frac": 0.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N2_falsif_2_channel_tax_unlock",
+        "group": "EXP_N2",
+        "category": "falsification_criterion",
+        "criterion": "Channel-Tax Unlock FALSIFIED if N2_B(C_hidden=4) fails to achieve interior_coexistence_ge05_frac >= 0.40 or fails to exceed N2_A on mean min(C_step_cond, C_mem).",
+        "predicted": "NOT_FALSIFIED (N2_B_C4 ge05_frac >= 0.40 AND N2_B_C4 mean_min > N2_A mean_min)",
+        "observed": {
+          "N2_B_C4_ge05_frac": 1.0,
+          "N2_B_C4_mean_min": 2.3484,
+          "N2_A_mean_min": 0.0
+        },
+        "status": "PASS",
+        "note": "Not falsified (100% ge05 coexistence; noting dual-schedule protocol in _n2_eval_ring)."
+      },
+      {
+        "check_id": "N2_falsif_3_eigen_noisy_copy_ceiling",
+        "group": "EXP_N2",
+        "category": "falsification_criterion",
+        "criterion": "Eigen Noisy-Copy Ceiling FALSIFIED if high-K unshared MLP (N2_C) maintains equal or higher retained functional bits than low-K weight-shared multi-channel NCA (N2_B) across intermediate-to-high copy noise rates mu.",
+        "predicted": "NOT_FALSIFIED (N2_B retained bits > N2_C across intermediate-to-high mu)",
+        "observed": {
+          "full_ring_min_win_sum_N2B_beats_N2C": "18/18",
+          "mean_window_C_sum_N2B_beats_N2C": "2/18",
+          "mu_c_full_ring_N2B_beats_N2C": "1/3"
+        },
+        "status": "PARTIAL",
+        "note": "METRIC-DEPENDENT: NOT falsified under full-ring min-window viability (18/18 N2_B > N2_C across mu=0.002..0.06), but TRIGGERED under mean-window retained bits (N2_C > all N2_B for mu >= 0.005) and under 50%-retention mu_c for C_hidden in {2,4}."
+      },
+      {
+        "check_id": "N3A_diag_self_loop_continuity",
+        "group": "EXP_N3",
+        "category": "sub_prediction",
+        "criterion": "Primary V5 diagonal lifts: mean > 0 and >= 4/5 positive",
+        "predicted": {
+          "mean_diag_lift_gt_0": true,
+          "min_positive_diag_phases_out_of_5": 4
+        },
+        "observed": {
+          "mean_diag_lift": 1.957312,
+          "diag_lifts": [
+            1.063235,
+            3.14391,
+            1.211165,
+            1.895194,
+            2.473055
+          ],
+          "n_positive_out_of_5": 5
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N3A_bifurcation_P3_P4_hub",
+        "group": "EXP_N3",
+        "category": "sub_prediction",
+        "criterion": "Primary V5 active hub: L(P3->P4)>0, L(P4->P3)>0, mean >= 0.30",
+        "predicted": {
+          "L_P3_to_P4_positive": true,
+          "L_P4_to_P3_positive": true,
+          "mean_L_P3P4_min": 0.3
+        },
+        "observed": {
+          "L_P3_to_P4": 0.9502,
+          "L_P4_to_P3": 1.1894,
+          "mean_L_P3P4": 1.0698
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N3A_bifurcation_P1_chasm",
+        "group": "EXP_N3",
+        "category": "sub_prediction",
+        "criterion": "Primary V5 P1-chasm: mean L(P1<->{P2,P3,P4}) <= -0.25 and >= 5/6 negative edges",
+        "predicted": {
+          "mean_L_P1_chasm_max": -0.25,
+          "n_negative_edges_min": 5
+        },
+        "observed": {
+          "edges_P1_to_from_P2P3P4": {
+            "L_P1_to_P2": -1.6853,
+            "L_P2_to_P1": -0.8684,
+            "L_P1_to_P3": -1.35,
+            "L_P3_to_P1": -1.9718,
+            "L_P1_to_P4": -0.271,
+            "L_P4_to_P1": -1.5672
+          },
+          "mean_all_6_edges": -1.2856,
+          "mean_4_P3P4_edges": -1.29,
+          "n_negative_out_of_6": 6
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N3A_xform_r_vs_ECA",
+        "group": "EXP_N3",
+        "category": "sub_prediction",
+        "criterion": "Primary V5 off-diag 20-entry lift r(NEURAL, ECA) >= 0.35 and in [0.4, 0.85]",
+        "predicted": {
+          "r_min": 0.35,
+          "predicted_r_interval": [
+            0.4,
+            0.85
+          ]
+        },
+        "observed": {
+          "pearson_r": 0.4154,
+          "spearman_rho": 0.3308,
+          "p_perm_greater": 0.036793,
+          "p_perm_twosided": 0.072186,
+          "exact_mantel_p": 0.083333
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N3A_xform_r_vs_KBN",
+        "group": "EXP_N3",
+        "category": "sub_prediction",
+        "criterion": "Primary V5 off-diag 20-entry lift r(NEURAL, KBN) >= 0.35 and in [0.4, 0.85]",
+        "predicted": {
+          "r_min": 0.35,
+          "predicted_r_interval": [
+            0.4,
+            0.85
+          ]
+        },
+        "observed": {
+          "pearson_r": 0.7917,
+          "spearman_rho": 0.7113,
+          "p_perm_greater": 0.0002,
+          "p_perm_twosided": 0.0002,
+          "exact_mantel_p": 0.008333
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N3A_xform_r_vs_TM",
+        "group": "EXP_N3",
+        "category": "sub_prediction",
+        "criterion": "Primary V5 off-diag 20-entry lift r(NEURAL, TM) >= 0.35 and in [0.4, 0.85]",
+        "predicted": {
+          "r_min": 0.35,
+          "predicted_r_interval": [
+            0.4,
+            0.85
+          ]
+        },
+        "observed": {
+          "pearson_r": 0.7321,
+          "spearman_rho": 0.585,
+          "p_perm_greater": 0.0004,
+          "p_perm_twosided": 0.0004,
+          "exact_mantel_p": 0.033333
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N3A_xform_significance_counts",
+        "group": "EXP_N3",
+        "category": "sub_prediction",
+        "criterion": "Primary V5 significance: >= 3/3 p_perm < 0.05 AND >= 2/3 exact Mantel p <= 0.05",
+        "predicted": {
+          "p_perm_lt_005_min": 3,
+          "exact_mantel_le_005_min": 2
+        },
+        "observed": {
+          "p_perm_greater_lt_005_count": "3/3",
+          "p_perm_twosided_lt_005_count": "2/3",
+          "exact_mantel_le_005_count": "2/3",
+          "by_pair": {
+            "ECA": {
+              "p_perm_greater": 0.036793,
+              "p_perm_twosided": 0.072186,
+              "p_mantel": 0.083333
+            },
+            "KBN": {
+              "p_perm_greater": 0.0002,
+              "p_perm_twosided": 0.0002,
+              "p_mantel": 0.008333
+            },
+            "TM": {
+              "p_perm_greater": 0.0004,
+              "p_perm_twosided": 0.0004,
+              "p_mantel": 0.033333
+            }
+          }
+        },
+        "status": "PASS",
+        "note": "Directional one-sided p_perm < 0.05 holds for 3/3 (ECA=0.0368, KBN=0.0002, TM=0.0004); two-sided ECA is 0.0722. Exact Mantel <= 0.05 holds for 2/3 (KBN=0.0083, TM=0.0333, ECA=0.0833)."
+      },
+      {
+        "check_id": "N3A_beyond_1d_walk_partial_residual",
+        "group": "EXP_N3",
+        "category": "sub_prediction",
+        "criterion": "Primary V5 beyond-1D-walk partial r > 0 vs all 3 core universes, mean >= 0.25, >= 2/3 p_perm < 0.05",
+        "predicted": {
+          "all_3_positive": true,
+          "mean_partial_r_min": 0.25,
+          "p_perm_lt_005_min": 2
+        },
+        "observed": {
+          "partial_r_by_pair": {
+            "ECA": 0.1654,
+            "KBN": 0.7018,
+            "TM": 0.587
+          },
+          "p_perm_partial_by_pair": {
+            "ECA": 0.24835,
+            "KBN": 0.0008,
+            "TM": 0.005199
+          },
+          "mean_partial_r_v5": 0.4847,
+          "p_perm_lt_005_count": "2/3",
+          "secondary_fixed_threshold_mean_partial_r": 0.4107
+        },
+        "status": "PASS",
+        "note": "Secondary fixed_threshold diagnostic matches note: raw r>0 (3/3), P3<->P4 positive, P1-chasm mean -1.2381, mean partial r=0.4107 < V5 0.4847."
+      },
+      {
+        "check_id": "N3B_chaotic_P4_at_convergence",
+        "group": "EXP_N3",
+        "category": "sub_prediction",
+        "criterion": "BPTT N3_B: chaotic P4_CHAOTIC fraction at convergence <= 0.25",
+        "predicted": {
+          "chaotic_P4_fraction_max": 0.25
+        },
+        "observed": {
+          "converged_P4_frac": 0.0,
+          "all_30_end_P4_frac": 0.0,
+          "converged_end_phase_counts_v5": {
+            "P0_TRIVIAL": 4,
+            "P1_FIXED_MEM": 1,
+            "P2_PERIODIC": 10,
+            "P3_COMPLEX": 0,
+            "P4_CHAOTIC": 0
+          }
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N3B_dominant_converged_phases",
+        "group": "EXP_N3",
+        "category": "sub_prediction",
+        "criterion": "BPTT N3_B dominant converged active-control phases: ['P2_PERIODIC', 'P1_FIXED_MEM']",
+        "predicted": [
+          "P2_PERIODIC",
+          "P1_FIXED_MEM"
+        ],
+        "observed": {
+          "ranked_converged_end_phases": [
+            [
+              "P2_PERIODIC",
+              10
+            ],
+            [
+              "P0_TRIVIAL",
+              4
+            ],
+            [
+              "P1_FIXED_MEM",
+              1
+            ],
+            [
+              "P3_COMPLEX",
+              0
+            ],
+            [
+              "P4_CHAOTIC",
+              0
+            ]
+          ],
+          "top2_observed": [
+            "P2_PERIODIC",
+            "P0_TRIVIAL"
+          ],
+          "P2_frac": 0.6667,
+          "P0_frac": 0.2667,
+          "P1_frac": 0.0667
+        },
+        "status": "PARTIAL",
+        "note": "PARTIAL: P2_PERIODIC is overwhelmingly #1 (10/15 = 66.7%) and {P2, P1} account for 73.3% (11/15) with 0% P3/P4, but P0_TRIVIAL (4/15 = 26.7%) ranks #2 ahead of P1_FIXED_MEM (1/15 = 6.7%)."
+      },
+      {
+        "check_id": "N3B_direct_P0P1_to_P3_jump_rate",
+        "group": "EXP_N3",
+        "category": "sub_prediction",
+        "criterion": "BPTT N3_B direct P0/P1 -> P3 jump rate <= 0.35",
+        "predicted": {
+          "direct_P0P1_to_P3_jump_rate_max": 0.35
+        },
+        "observed": {
+          "direct_P0P1_to_P3_rate": 0.16,
+          "direct_P0P1_to_P3_or_P4_rate": 0.24,
+          "counts": {
+            "n_direct_to_P3": 4,
+            "n_direct_to_P3_or_P4": 6,
+            "n_frozen_reached_active": 25
+          }
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N3B_stepping_stone_via_P2",
+        "group": "EXP_N3",
+        "category": "sub_prediction",
+        "criterion": "BPTT N3_B cross-chasm via P2 >= 0.60 and exceeds direct P0/P1 -> P3/P4",
+        "predicted": {
+          "stepping_stone_via_P2_min": 0.6,
+          "exceeds_direct_P0P1_to_P3P4": true
+        },
+        "observed": {
+          "P2_stepping_stone_rate_into_active": 0.76,
+          "direct_P0P1_to_P3_or_P4_rate": 0.24,
+          "checkpoint_edges_frozen_to_P2": 54,
+          "checkpoint_edges_frozen_to_P3P4": 6,
+          "subset_reaching_P3P4_via_P2": "1/7"
+        },
+        "status": "PASS",
+        "note": "Passes strongly on frozen->active cross-chasm entries (19/25 = 76.0% via P2 vs 6/25 = 24.0% direct to P3/P4; 54 vs 6 checkpoint edges = 90.0% via P2; 100% of converged trajectories stayed in P0/P1/P2). Explicit caveat: among the 7 unconverged random-init trajectories that transiently touched P3/P4, 6/7 jumped directly P0->P3/P4 and only 1/7 entered P3/P4 via P2."
+      },
+      {
+        "check_id": "N3_falsif_1_xform_alignment",
+        "group": "EXP_N3",
+        "category": "falsification_criterion",
+        "criterion": "LAW-3 Cross-Formalism Alignment FALSIFIED if under scale_free_quantile calibration, mean off-diagonal 20-entry lift correlation with Gate 1 (ECA, KBN, TM) is < 0.35 OR fewer than 2/3 pairs achieve p_perm < 0.05.",
+        "predicted": "NOT_FALSIFIED (mean off-diag r >= 0.35 AND >= 2/3 p_perm < 0.05)",
+        "observed": {
+          "mean_off_diag_r": 0.6464,
+          "p_perm_lt_005_count": "3/3"
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N3_falsif_2_bifurcation_geometry",
+        "group": "EXP_N3",
+        "category": "falsification_criterion",
+        "criterion": "LAW-3 Bifurcation Geometry FALSIFIED if under scale_free_quantile calibration, L(P3->P4) <= 0 OR L(P4->P3) <= 0 OR mean P1-chasm lift >= 0.",
+        "predicted": "NOT_FALSIFIED (L_P3_P4 > 0, L_P4_P3 > 0, mean P1-chasm < 0)",
+        "observed": {
+          "L_P3_to_P4": 0.9502,
+          "L_P4_to_P3": 1.1894,
+          "mean_P1_chasm_6edges": -1.2856
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N3_falsif_3_non1d_residual",
+        "group": "EXP_N3",
+        "category": "falsification_criterion",
+        "criterion": "LAW-3 Non-1D Residual FALSIFIED if under scale_free_quantile calibration, partial r beyond best-fit 1D Gaussian walk is <= 0 against more than 1/3 Gate 1 core universes.",
+        "predicted": "NOT_FALSIFIED (<= 1/3 core universes with partial r <= 0)",
+        "observed": {
+          "partial_r_nonpositive_count": "0/3",
+          "partial_r_by_pair": {
+            "ECA": 0.1654,
+            "KBN": 0.7018,
+            "TM": 0.587
+          }
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "N3_falsif_4_bptt_stepping_stone",
+        "group": "EXP_N3",
+        "category": "falsification_criterion",
+        "criterion": "BPTT Stepping-Stone Hypothesis FALSIFIED if cross-chasm BPTT trajectories jump directly P0/P1 -> P3/P4 more frequently than traversing P2_PERIODIC.",
+        "predicted": "NOT_FALSIFIED (P2 stepping-stone > direct P0/P1 -> P3/P4)",
+        "observed": {
+          "P2_stepping_stone_rate": 0.76,
+          "direct_P0P1_to_P3_or_P4_rate": 0.24
+        },
+        "status": "PASS",
+        "note": "Not falsified on cross-chasm active entries (76% > 24%) and transitions (54 > 6); subset caveat noted above."
+      }
+    ]
+  },
+  "PRED_GATE2_ANCHORS": {
+    "pred_id": "PRED_GATE2_ANCHORS",
+    "prediction_sha256": "ec99b09ec17d0605e9cc30109a209a9ec99d02f2c155476cf9ac613df2065caf",
+    "tally": {
+      "total": 47,
+      "pass": 42,
+      "partial": 2,
+      "fail": 3,
+      "strict_pass_rate": 0.8936,
+      "pass_or_partial_rate": 0.9362
+    },
+    "group_tallies": {
+      "MANDATORY_CONTROLS": {
+        "total": 1,
+        "pass": 1,
+        "partial": 0,
+        "fail": 0,
+        "strict_pass_rate": 1.0,
+        "pass_or_partial_rate": 1.0
+      },
+      "SYS_01 -> ANCHOR_3 (Toggle vs Repressilator)": {
+        "total": 10,
+        "pass": 9,
+        "partial": 0,
+        "fail": 1,
+        "strict_pass_rate": 0.9,
+        "pass_or_partial_rate": 0.9
+      },
+      "SYS_02 -> ANCHOR_5 (Growing NCA & Recursive LLM Collapse)": {
+        "total": 10,
+        "pass": 8,
+        "partial": 1,
+        "fail": 1,
+        "strict_pass_rate": 0.8,
+        "pass_or_partial_rate": 0.9
+      },
+      "SYS_03 -> ANCHOR_1 (Planarian Bioelectric Regeneration)": {
+        "total": 8,
+        "pass": 7,
+        "partial": 0,
+        "fail": 1,
+        "strict_pass_rate": 0.875,
+        "pass_or_partial_rate": 0.875
+      },
+      "SYS_04 -> ANCHOR_2 (E. coli Chemotaxis Integral Feedback)": {
+        "total": 9,
+        "pass": 9,
+        "partial": 0,
+        "fail": 0,
+        "strict_pass_rate": 1.0,
+        "pass_or_partial_rate": 1.0
+      },
+      "SYS_05 -> ANCHOR_4 (Sheared Non-Brownian Suspensions)": {
+        "total": 9,
+        "pass": 8,
+        "partial": 1,
+        "fail": 0,
+        "strict_pass_rate": 0.8889,
+        "pass_or_partial_rate": 1.0
+      }
+    },
+    "checks": [
+      {
+        "check_id": "A0_dead_rock_all_5_anchors",
+        "group": "MANDATORY_CONTROLS",
+        "category": "control",
+        "criterion": "All 5 anchor mechanistic-twin dead-rock controls obey C_mem, C_step_cond, C_equi <= 1e-9",
+        "predicted": {
+          "ok": true,
+          "max_leak_bits": 0.0,
+          "checked_count": 5
+        },
+        "observed": {
+          "ok": true,
+          "checked_count": 5,
+          "max_c_mem": 0.0,
+          "max_c_step": 0.0,
+          "max_c_equi": 0.0,
+          "max_leak_bits": 0.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS01_COND01_phases",
+        "group": "SYS_01 -> ANCHOR_3 (Toggle vs Repressilator)",
+        "category": "sub_prediction",
+        "criterion": "COND_01: Variant_A (N=2 Toggle)=P1_FIXED_MEM, Variant_B (N=3 Repressilator)=P2_PERIODIC",
+        "predicted": {
+          "Variant_A": "P1_FIXED_MEM",
+          "Variant_B": "P2_PERIODIC"
+        },
+        "observed": {
+          "Variant_A_Toggle": {
+            "phase": "P1_FIXED_MEM",
+            "h_ic": 0.3266,
+            "activity": 0.0,
+            "d2_derrida": 0.0,
+            "d4_lz_ratio": 0.0247
+          },
+          "Variant_B_Repressilator": {
+            "phase": "P2_PERIODIC",
+            "h_ic": 0.7851,
+            "activity": 2.5725,
+            "d2_derrida": 0.0094,
+            "d4_lz_ratio": 0.0401
+          }
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS01_COND02_simplex",
+        "group": "SYS_01 -> ANCHOR_3 (Toggle vs Repressilator)",
+        "category": "sub_prediction",
+        "criterion": "COND_02: Same-schedule simplex obeyed on m=1 (<=1.05) and m=3 (<=3.15) for both variants",
+        "predicted": {
+          "simplex_obeyed_bool": true
+        },
+        "observed": {
+          "Toggle_m1_sum": 1.0,
+          "Toggle_m3_sum": 1.0,
+          "Repressilator_m1_sum": 0.300296,
+          "Repressilator_m3_sum": 1.520782
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS01_COND02_m1_ordering_and_bounds",
+        "group": "SYS_01 -> ANCHOR_3 (Toggle vs Repressilator)",
+        "category": "sub_prediction",
+        "criterion": "COND_02: m=1 Toggle C_mem >= 0.70, Repressilator C_mem <= 0.40, Toggle > Repressilator",
+        "predicted": {
+          "Variant_A_C_mem_m1_min": 0.7,
+          "Variant_B_C_mem_m1_max": 0.4,
+          "ordering": "C_mem(Variant_A) > C_mem(Variant_B) on steady-state binary readout"
+        },
+        "observed": {
+          "Toggle_m1_C_mem": 1.0,
+          "Repressilator_m1_C_mem": 0.0,
+          "note_m3_fine": {
+            "Toggle_m3_C_mem": 1.0,
+            "Repressilator_m3_C_mem": 1.128966
+          }
+        },
+        "status": "PASS",
+        "note": "Binary m=1 ordering holds cleanly (1.000 > 0.000). Note: on fine m=3 phase-sensitive readout, Repressilator (1.1290b) slightly exceeds Toggle (1.0000b)."
+      },
+      {
+        "check_id": "SYS01_regime_VariantA_m1",
+        "group": "SYS_01 -> ANCHOR_3 (Toggle vs Repressilator)",
+        "category": "sub_prediction",
+        "criterion": "Variant_A (Toggle) m=1 intervals: C_mem in [0.8, 1.0], C_step_cond in [0.0, 0.2]",
+        "predicted": {
+          "C_mem_bits": [
+            0.8,
+            1.0
+          ],
+          "C_step_cond_bits": [
+            0.0,
+            0.2
+          ],
+          "C_sum_max_bits": 1.0,
+          "regime": "memory_dominant_corner"
+        },
+        "observed": {
+          "c_mem": 1.0,
+          "c_step_rej": 0.0,
+          "i_d_z_given_y": 0.581179,
+          "c_step_cond": 0.0,
+          "simplex_sum": 1.0,
+          "obeys_law1": true
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS01_regime_VariantA_m3",
+        "group": "SYS_01 -> ANCHOR_3 (Toggle vs Repressilator)",
+        "category": "sub_prediction",
+        "criterion": "Variant_A (Toggle) m=3 intervals: C_mem in [0.8, 1.2], C_step_cond in [0.0, 0.5]",
+        "predicted": {
+          "C_mem_bits": [
+            0.8,
+            1.2
+          ],
+          "C_step_cond_bits": [
+            0.0,
+            0.5
+          ],
+          "C_sum_max_bits": 3.0,
+          "regime": "memory_dominant_corner"
+        },
+        "observed": {
+          "c_mem": 1.0,
+          "c_step_rej": 0.0,
+          "i_d_z_given_y": 1.0,
+          "c_step_cond": 0.0,
+          "simplex_sum": 1.0,
+          "obeys_law1": true
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS01_regime_VariantB_m1",
+        "group": "SYS_01 -> ANCHOR_3 (Toggle vs Repressilator)",
+        "category": "sub_prediction",
+        "criterion": "Variant_B (Repressilator) m=1 intervals: C_mem in [0.0, 0.35], C_step_cond in [0.0, 0.65]",
+        "predicted": {
+          "C_mem_bits": [
+            0.0,
+            0.35
+          ],
+          "C_step_cond_bits": [
+            0.0,
+            0.65
+          ],
+          "C_sum_max_bits": 1.0,
+          "regime": "low_memory_active_periodic"
+        },
+        "observed": {
+          "c_mem": 0.0,
+          "c_step_rej": 0.300296,
+          "i_d_z_given_y": 0.605518,
+          "c_step_cond": 0.300296,
+          "simplex_sum": 0.300296,
+          "obeys_law1": true
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS01_regime_VariantB_m3_C_mem",
+        "group": "SYS_01 -> ANCHOR_3 (Toggle vs Repressilator)",
+        "category": "sub_prediction",
+        "criterion": "Variant_B (Repressilator) m=3 interval: C_mem in [0.0, 1.0]",
+        "predicted": {
+          "C_mem_bits": [
+            0.0,
+            1.0
+          ]
+        },
+        "observed": {
+          "observed_C_mem_m3": 1.128966
+        },
+        "status": "FAIL",
+        "note": "GENUINE INTERVAL MISS: Observed m=3 Repressilator C_mem = 1.1290 bits, exceeding upper bound 1.0000 by +0.1290 bits due to limit-cycle phase memory on fine 8-bin readout."
+      },
+      {
+        "check_id": "SYS01_regime_VariantB_m3_C_step_cond",
+        "group": "SYS_01 -> ANCHOR_3 (Toggle vs Repressilator)",
+        "category": "sub_prediction",
+        "criterion": "Variant_B (Repressilator) m=3 interval: C_step_cond in [0.1, 1.5]",
+        "predicted": {
+          "C_step_cond_bits": [
+            0.1,
+            1.5
+          ]
+        },
+        "observed": {
+          "observed_C_step_cond_m3": 0.391817
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS01_hidden_sink_Z_required",
+        "group": "SYS_01 -> ANCHOR_3 (Toggle vs Repressilator)",
+        "category": "sub_prediction",
+        "criterion": "Orthogonal ring nodes Z required (I(D;Z|Y) > 0 vs zero-promoter dead-rock = 0)",
+        "predicted": {
+          "required": true,
+          "min_state_dim": 1
+        },
+        "observed": {
+          "Toggle_m1_I_D_Z_given_Y": 0.581179,
+          "Toggle_m3_I_D_Z_given_Y": 1.0,
+          "Repressilator_m1_I_D_Z_given_Y": 0.605518,
+          "Repressilator_m3_I_D_Z_given_Y": 1.119292
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS01_COND03_1edit_cliff_and_bell",
+        "group": "SYS_01 -> ANCHOR_3 (Toggle vs Repressilator)",
+        "category": "sub_prediction",
+        "criterion": "COND_03: Local parameter edits preserve phase; parity flip jumps P1<->P2 chasm; zero Bell violation",
+        "predicted": {
+          "cliff_type": "preserved_within_phase_chasm_across_parity",
+          "bell_test_violation_expected": false
+        },
+        "observed": {
+          "Toggle_local_preserved": "20/20 (0 crossings)",
+          "Repressilator_local_preserved": "30/30 (0 crossings)",
+          "parity_flip_N2_to_N3": "P1_FIXED_MEM -> P2_PERIODIC",
+          "parity_flip_N3_edge_sign": "P1_FIXED_MEM",
+          "parity_flip_N2_edge_sign": "P2_PERIODIC",
+          "bell_test_violation": false
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS02_COND04_simplex",
+        "group": "SYS_02 -> ANCHOR_5 (Growing NCA & Recursive LLM Collapse)",
+        "category": "sub_prediction",
+        "criterion": "COND_04: Part A visible port Y obeys same-schedule simplex",
+        "predicted": {
+          "simplex_obeyed_bool": true,
+          "C_sum_max_m3": 3.0
+        },
+        "observed": {
+          "baseline_sum_m2": 2.0,
+          "ablation_sum_m2": 1.0,
+          "obeys_law1_m2": true
+        },
+        "status": "PASS",
+        "note": "Div III evaluated Part A visible port on m=2.0 bits (blind packet stated m=3.0); both baseline (2.000<=2.0) and ablation (1.000<=2.0) strictly obey LAW-1."
+      },
+      {
+        "check_id": "SYS02_COND04_ablation_recovery_cliff",
+        "group": "SYS_02 -> ANCHOR_5 (Growing NCA & Recursive LLM Collapse)",
+        "category": "sub_prediction",
+        "criterion": "COND_04: dim_Z>0 beats dim_Z=0 on hole recovery (ratio<0.85) & C_step_cond (>=1.0 vs <=0.4)",
+        "predicted": {
+          "recovery_ratio_lt": 0.85,
+          "baseline_C_step_cond_min": 1.0,
+          "ablation_C_step_cond_max": 0.4
+        },
+        "observed": {
+          "baseline_hole_fidelity": 0.9107,
+          "ablation_hole_fidelity": 0.4643,
+          "ablation_over_baseline_ratio": 0.5098,
+          "baseline_C_step_cond": 2.0,
+          "ablation_C_step_cond": 0.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS02_COND04_hidden_sink_Z_and_law2",
+        "group": "SYS_02 -> ANCHOR_5 (Growing NCA & Recursive LLM Collapse)",
+        "category": "sub_prediction",
+        "criterion": "COND_04: Orthogonal hidden channels Z required (I(D;Z|Y)>=0.5 baseline vs 0 ablation; 0/64 1ch 2D interior)",
+        "predicted": {
+          "baseline_I_D_Z_given_Y_min": 0.5,
+          "ablation_I_D_Z_given_Y_exact": 0.0,
+          "ablation_min_coex_max": 0.4
+        },
+        "observed": {
+          "baseline_I_D_Z_given_Y": 2.0,
+          "ablation_I_D_Z_given_Y": 0.0,
+          "law2_1ch_2d_interior_ge05": "0/64",
+          "law2_1ch_2d_max_min_coex": 0.295438
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS02_regime_PartA_baseline_C_mem",
+        "group": "SYS_02 -> ANCHOR_5 (Growing NCA & Recursive LLM Collapse)",
+        "category": "sub_prediction",
+        "criterion": "Part_A baseline (dim_Z>0) interval: C_mem in [0.5, 1.5]",
+        "predicted": {
+          "C_mem_bits": [
+            0.5,
+            1.5
+          ]
+        },
+        "observed": {
+          "observed_baseline_C_mem": 0.0,
+          "observed_baseline_C_equi": 1.0
+        },
+        "status": "FAIL",
+        "note": "GENUINE INTERVAL MISS: Div III's fixed-morphology NCA acts as a pure homeostatic attractor on visible port Y (C_mem=0.000b, C_step_cond=2.000b, C_equi=1.000b), erasing visible transient kicks K back to target morphology rather than retaining visible C_mem in [0.5, 1.5]."
+      },
+      {
+        "check_id": "SYS02_regime_PartA_baseline_C_step_cond",
+        "group": "SYS_02 -> ANCHOR_5 (Growing NCA & Recursive LLM Collapse)",
+        "category": "sub_prediction",
+        "criterion": "Part_A baseline (dim_Z>0) interval: C_step_cond in [1.0, 2.5]",
+        "predicted": {
+          "C_step_cond_bits": [
+            1.0,
+            2.5
+          ]
+        },
+        "observed": {
+          "observed_baseline_C_step_cond": 2.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS02_regime_PartA_ablation_intervals",
+        "group": "SYS_02 -> ANCHOR_5 (Growing NCA & Recursive LLM Collapse)",
+        "category": "sub_prediction",
+        "criterion": "Part_A ablation (dim_Z=0): C_mem in [0.0, 1.5], C_step_cond in [0.0, 0.4], I(D;Z|Y)=0.0",
+        "predicted": {
+          "C_mem_bits": [
+            0.0,
+            1.5
+          ],
+          "C_step_cond_bits": [
+            0.0,
+            0.4
+          ],
+          "I_D_Z_given_Ydist_exact": 0.0,
+          "min_C_step_cond_C_mem_max_bits": 0.4,
+          "regime": "full_symmetry_interior_exclusion_collapse"
+        },
+        "observed": {
+          "c_mem": 1.0,
+          "c_step_rej": 0.0,
+          "i_d_z_given_y": 0.0,
+          "c_step_cond": 0.0,
+          "simplex_sum": 1.0,
+          "obeys_law1_m2": true
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS02_phase_classification",
+        "group": "SYS_02 -> ANCHOR_5 (Growing NCA & Recursive LLM Collapse)",
+        "category": "sub_prediction",
+        "criterion": "Phase tags for Part A (baseline P1, ablation P0, transient P2) and Part B (P0 unanchored, P1 anchored)",
+        "predicted": {
+          "Part_A_ablation_dimZ_eq_0": "P0_TRIVIAL",
+          "Part_A_baseline_dimZ_gt_0": "P1_FIXED_MEM",
+          "Part_A_transient_repair_response": "P2_PERIODIC",
+          "Part_B_Protocol_0_unanchored": "P0_TRIVIAL",
+          "Part_B_Protocol_1_anchored": "P1_FIXED_MEM"
+        },
+        "observed": {
+          "explicit_P0_P4_tags_emitted_by_div3": false,
+          "functional_correspondence": {
+            "Part_A_baseline_hole_fidelity": 0.9107,
+            "Part_A_ablation_hole_fidelity": 0.4643,
+            "Part_A_transient_P2_tested": false,
+            "Part_B_P0_gen9_ppl": 53.241,
+            "Part_B_P1_gen9_ppl": 38.843
+          }
+        },
+        "status": "PARTIAL",
+        "note": "Div III did not run the Gate 1 P0..P4 categorical classifier on ANCHOR_5 and did not measure Part_A transient repair periodicity (P2_PERIODIC); steady-state functional behavior qualitatively aligns."
+      },
+      {
+        "check_id": "SYS02_COND05_Protocol0_monotonic_collapse",
+        "group": "SYS_02 -> ANCHOR_5 (Growing NCA & Recursive LLM Collapse)",
+        "category": "sub_prediction",
+        "criterion": "COND_05: Protocol_0 (0% external anchor) exhibits strictly monotonic increasing distributional divergence",
+        "predicted": {
+          "Protocol_0_divergence_trend": "strictly_increasing_monotonic_drift_collapse"
+        },
+        "observed": {
+          "published_gen0_to_gen9_ppl": [
+            34.0,
+            53.0
+          ],
+          "twin_gen0_to_gen9_ppl": [
+            34.0,
+            53.241
+          ],
+          "strictly_increasing_all_steps_G0_to_G9": true,
+          "twin_gen9_kl_bits": 0.6469,
+          "eigen_exponential_R2": 0.8492
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS02_COND05_Protocol1_attenuated_and_ordering",
+        "group": "SYS_02 -> ANCHOR_5 (Growing NCA & Recursive LLM Collapse)",
+        "category": "sub_prediction",
+        "criterion": "COND_05: Protocol_1 (10% real anchor) strongly attenuates drift and P0 > P1 for all t >= 1",
+        "predicted": {
+          "Protocol_1_trend": "bounded_or_strongly_attenuated_divergence",
+          "Protocol_0_gt_Protocol_1_for_all_late_t": true
+        },
+        "observed": {
+          "published_gen9_10pct_ppl": 37.0,
+          "twin_gen9_10pct_ppl": 38.843,
+          "twin_gen9_10pct_kl_bits": 0.19211,
+          "P0_gt_P1_all_generations_1_to_9": true
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS02_COND05_ratio_and_bell",
+        "group": "SYS_02 -> ANCHOR_5 (Growing NCA & Recursive LLM Collapse)",
+        "category": "sub_prediction",
+        "criterion": "COND_05: Final divergence ratio P0/P1 >= 1.25 and zero Bell violation",
+        "predicted": {
+          "relative_final_divergence_ratio_min": 1.25,
+          "bell_test_violation_expected": false
+        },
+        "observed": {
+          "published_PPL_ratio": 1.4324,
+          "twin_PPL_ratio": 1.3707,
+          "twin_KL_ratio": 3.3673,
+          "bell_test_violation": false
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS03_COND06_dimZ0_zero_retention",
+        "group": "SYS_03 -> ANCHOR_1 (Planarian Bioelectric Regeneration)",
+        "category": "sub_prediction",
+        "criterion": "COND_06: Memoryless dim_Z=0 cannot retain altered macro-outcomes across baseline resets (MI=0)",
+        "predicted": {
+          "memoryless_dimZ0_can_retain_altered_macro_outcomes": false,
+          "C_mem_exact": 0.0
+        },
+        "observed": {
+          "dim_Z_eq_0_cryptic_1H_recut1_2H_pct": 0.47,
+          "dim_Z_eq_0_cryptic_recut_memory_MI_bits": 0.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS03_COND06_hidden_field_Z_persistence",
+        "group": "SYS_03 -> ANCHOR_1 (Planarian Bioelectric Regeneration)",
+        "category": "sub_prediction",
+        "criterion": "COND_06: Continuous 2D hidden field Z retains persistent stochastic recut memory (MI >= 0.05b falsification floor)",
+        "predicted": {
+          "continuous_hidden_field_Z_retains_altered_macro_outcomes": true,
+          "falsification_floor_bits": 0.05
+        },
+        "observed": {
+          "published_empirical": "Both 2H worms and morphologically normal cryptic 1H worms retain persistent altered regenerative propensity across subsequent plain-water amputations without genetic mutation (cryptic 1H continues stochastically yielding 2H; 2H yields 2H).",
+          "twin_cryptic_1H_recut1_2H_pct": 19.34,
+          "twin_cryptic_1H_recut2_2H_pct": 23.58,
+          "twin_WT_recut1_2H_pct": 0.0,
+          "twin_cryptic_recut_MI_bits": 0.102914
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS03_COND06_C_mem_m1_interval",
+        "group": "SYS_03 -> ANCHOR_1 (Planarian Bioelectric Regeneration)",
+        "category": "sub_prediction",
+        "criterion": "COND_06: Persistent recut stochastic memory interval C_mem in [0.25, 1.00] bits",
+        "predicted": {
+          "predicted_C_mem_m1_interval": [
+            0.25,
+            1.0
+          ]
+        },
+        "observed": {
+          "cryptic_1H_recut_MI_bits": 0.102914,
+          "test_c_baseline_w0_polarity_C_mem_bits": 1.0
+        },
+        "status": "FAIL",
+        "note": "GENUINE INTERVAL MISS ON COND_06 RECUT MI: Observed cryptic-1H differential recut memory MI = 0.1029 bits (above the 0.05b falsification floor, but below the predicted [0.25, 1.00] interval by -0.1471b due to ~20\u201324% stochastic 2H penetrance). Note that full axial polarity latching at w_clamp=0 in test_c is 1.0000b (inside [0.25, 1.0])."
+      },
+      {
+        "check_id": "SYS03_COND06_simplex_m1",
+        "group": "SYS_03 -> ANCHOR_1 (Planarian Bioelectric Regeneration)",
+        "category": "sub_prediction",
+        "criterion": "COND_06: m=1 binary macro readout obeys C_mem + C_step_cond <= 1.0 (falsification > 1.05)",
+        "predicted": {
+          "predicted_C_sum_max_m1": 1.0,
+          "simplex_obeyed_bool": true
+        },
+        "observed": {
+          "max_c_mem_plus_c_step_cond": 1.0,
+          "all_points_obey_simplex": true,
+          "n_clamp_points": 5
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS03_COND07_percolation_cliff_direction",
+        "group": "SYS_03 -> ANCHOR_1 (Planarian Bioelectric Regeneration)",
+        "category": "sub_prediction",
+        "criterion": "COND_07: Decreasing active coupling causes sharp nonlinear drop in global coordination across 2D percolation window",
+        "predicted": {
+          "direction": "decreasing_coupling_fraction_causes_sharp_drop_in_global_coordination_below_pc",
+          "cliff_type": "sharp_phase_cliff"
+        },
+        "observed": {
+          "r2_digital_vs_2d_p_span_HS": 0.9977,
+          "mae_bits": 0.0125,
+          "i_digital_at_p_1_0": 1.0,
+          "i_digital_at_p_0_65": 0.7997,
+          "i_digital_at_p_0_60": 0.3681,
+          "i_digital_at_p_0_50": 0.015,
+          "i_digital_at_p_0_20": 0.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS03_COND07_critical_coupling_band",
+        "group": "SYS_03 -> ANCHOR_1 (Planarian Bioelectric Regeneration)",
+        "category": "sub_prediction",
+        "criterion": "COND_07: 2D critical active coupling fraction p_c in [0.40, 0.65]",
+        "predicted": {
+          "critical_coupling_fraction_interval": [
+            0.4,
+            0.65
+          ]
+        },
+        "observed": {
+          "fc_uncoupling_theory": 0.4073,
+          "pc_active_coupling_theory_1_minus_fc": 0.5927,
+          "pc_empirical_50pct_crossing": 0.6153
+        },
+        "status": "PASS",
+        "note": "Sign convention verified: Div III sweeps uncoupling fraction f (f_c=0.4073), so active coupling fraction p_c = 1 - f_c = 0.5927, squarely inside [0.40, 0.65]."
+      },
+      {
+        "check_id": "SYS03_COND07_phases",
+        "group": "SYS_03 -> ANCHOR_1 (Planarian Bioelectric Regeneration)",
+        "category": "sub_prediction",
+        "criterion": "COND_07: Above p_c (f<f_c) = P1_FIXED_MEM; below p_c (f>f_c) = P0_TRIVIAL",
+        "predicted": {
+          "phase_above_pc": "P1_FIXED_MEM",
+          "phase_below_pc": "P0_TRIVIAL"
+        },
+        "observed": {
+          "phase_below_fc_high_coupling": "P1_FIXED_MEM",
+          "phase_above_fc_low_coupling": "P0_TRIVIAL"
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS03_COND07_bell_test",
+        "group": "SYS_03 -> ANCHOR_1 (Planarian Bioelectric Regeneration)",
+        "category": "sub_prediction",
+        "criterion": "COND_07: Zero empirical Bell-test violation",
+        "predicted": {
+          "bell_test_violation_expected": false
+        },
+        "observed": {
+          "bell_test_violation": false,
+          "verdict": "NO_VIOLATION",
+          "explanation": "Durant et al. (2017) and Oviedo et al. (2010) strictly obey LAW-1 and Theorem 2: persistent cryptic-1H recut memory requires and is fully explained by local spatial bioelectric membrane-voltage state Z (dim_Z > 0), while gap-junction uncoupling degrades long-range axial coordination exactly along the 2D percolation cutoff f_c ~ 0.4073."
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS04_COND08_simplex_m3",
+        "group": "SYS_04 -> ANCHOR_2 (E. coli Chemotaxis Integral Feedback)",
+        "category": "sub_prediction",
+        "criterion": "COND_08: Intact controller obeys m=3.0 simplex (C_mem + C_step_cond <= 3.0, falsif > 3.15)",
+        "predicted": {
+          "simplex_obeyed_bool": true,
+          "C_sum_max_bits": 3.0
+        },
+        "observed": {
+          "wt_zero_leak_sum": 3.0,
+          "wt_tiny_leak_sum": 2.975958
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS04_COND08_intact_C_mem",
+        "group": "SYS_04 -> ANCHOR_2 (E. coli Chemotaxis Integral Feedback)",
+        "category": "sub_prediction",
+        "criterion": "COND_08: Intact zero-leak controller C_mem in [0.0, 0.25]",
+        "predicted": {
+          "C_mem_interval": [
+            0.0,
+            0.25
+          ]
+        },
+        "observed": {
+          "wt_zero_leak_C_mem": 0.0,
+          "wt_tiny_leak_C_mem": 0.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS04_COND08_intact_C_step_cond",
+        "group": "SYS_04 -> ANCHOR_2 (E. coli Chemotaxis Integral Feedback)",
+        "category": "sub_prediction",
+        "criterion": "COND_08: Intact zero-leak controller C_step_cond & C_step_rej in [2.5, 3.0]",
+        "predicted": {
+          "C_step_cond_interval": [
+            2.5,
+            3.0
+          ],
+          "C_step_rej_bits": [
+            2.5,
+            3.0
+          ]
+        },
+        "observed": {
+          "wt_zero_leak": {
+            "C_step_cond": 3.0,
+            "C_step_rej": 3.0
+          },
+          "wt_tiny_leak": {
+            "C_step_cond": 2.975958,
+            "C_step_rej": 2.975958
+          }
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS04_COND08_ashby_sink_Z",
+        "group": "SYS_04 -> ANCHOR_2 (E. coli Chemotaxis Integral Feedback)",
+        "category": "sub_prediction",
+        "criterion": "COND_08: Conditional Ashby sink I(D;Z|Y_dist) in [2.5, 3.0] (>= 2.0b, full 3.0b sink variety)",
+        "predicted": {
+          "I_D_Z_given_Ydist_bits": [
+            2.5,
+            3.0
+          ],
+          "min_bit_tax_delta_K_bits": 3.0
+        },
+        "observed": {
+          "wt_zero_leak_I_D_Z_given_Y": 3.0,
+          "wt_tiny_leak_I_D_Z_given_Y": 3.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS04_COND08_phase_autonomous_Y",
+        "group": "SYS_04 -> ANCHOR_2 (E. coli Chemotaxis Integral Feedback)",
+        "category": "sub_prediction",
+        "criterion": "COND_08: Intact autonomous fixed-drive output Y phase = P0_TRIVIAL (unique fixed point)",
+        "predicted": {
+          "phase_autonomous_Y": "P0_TRIVIAL"
+        },
+        "observed": {
+          "explicit_phase_tag_emitted_by_div3": false,
+          "steady_state_activity_unique": 0.3333,
+          "C_mem": 0.0,
+          "inferred_phase": "P0_TRIVIAL"
+        },
+        "status": "PASS",
+        "note": "Div III did not emit an explicit string phase tag for ANCHOR_2, but exact unique fixed point a*=0.3333 with C_mem=0.000 mathematically places fixed-drive autonomous Y in P0_TRIVIAL."
+      },
+      {
+        "check_id": "SYS04_COND09_feedback_cut_1edit_cliff",
+        "group": "SYS_04 -> ANCHOR_2 (E. coli Chemotaxis Integral Feedback)",
+        "category": "sub_prediction",
+        "criterion": "COND_09: 1-edit feedback cut collapses C_step_cond to <=0.25 ([0, 0.15]) with sharp cliff",
+        "predicted": {
+          "feedback_cut_C_step_cond_max": 0.25,
+          "regime_C_step_cond_bits": [
+            0.0,
+            0.15
+          ]
+        },
+        "observed": {
+          "delta_CheB_CheR_C_step_cond": 0.0,
+          "delta_CheB_CheR_precision": 0.0,
+          "leaky_proportional_C_step_cond": 0.071834,
+          "leaky_proportional_precision": 0.0012,
+          "cliff_drop_bits": 3.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS04_COND09_kZ_2decade_precision_invariant",
+        "group": "SYS_04 -> ANCHOR_2 (E. coli Chemotaxis Integral Feedback)",
+        "category": "sub_prediction",
+        "criterion": "COND_09: 2-decade k_Z (CheR) sweep maintains invariant precision with min C_step_cond >= 2.4",
+        "predicted": {
+          "kZ_2decade_sweep_C_step_cond_min": 2.4,
+          "invariant": true
+        },
+        "observed": {
+          "published_wt_precision": "0.98 +/- 0.05",
+          "twin_precision_range_01x_to_10x": [
+            0.9927,
+            0.9999
+          ],
+          "twin_min_C_step_cond": 2.6294
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS04_COND09_kZ_monotonic_relaxation_time",
+        "group": "SYS_04 -> ANCHOR_2 (E. coli Chemotaxis Integral Feedback)",
+        "category": "sub_prediction",
+        "criterion": "COND_09: Decreasing k_Z strictly monotonically increases kinetic relaxation time",
+        "predicted": {
+          "kZ_decrease_increases_relaxation_time_monotonically": true
+        },
+        "observed": {
+          "published_low_vs_high_CheR_min": [
+            23.0,
+            1.0
+          ],
+          "twin_adapt_times_01x_to_10x_min": [
+            89.6,
+            44.8,
+            22.4,
+            13.44,
+            9.24,
+            4.76,
+            2.72,
+            1.7,
+            1.02
+          ],
+          "strictly_monotonic": true,
+          "ratio_2decade_01x_to_10x": 87.84
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS04_COND09_bell_test",
+        "group": "SYS_04 -> ANCHOR_2 (E. coli Chemotaxis Integral Feedback)",
+        "category": "sub_prediction",
+        "criterion": "COND_09: Zero empirical Bell-test violation",
+        "predicted": {
+          "bell_test_violation_expected": false
+        },
+        "observed": {
+          "bell_test_violation": false
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS05_COND10_simplex",
+        "group": "SYS_05 -> ANCHOR_4 (Sheared Non-Brownian Suspensions)",
+        "category": "sub_prediction",
+        "criterion": "COND_10: Inert soft-matter readout Y obeys LAW-1 same-schedule simplex",
+        "predicted": {
+          "simplex_obeyed_bool": true
+        },
+        "observed": {
+          "m_bits_evaluated": 2.0,
+          "overdrive_C_mem_after_D": 0.0,
+          "overdrive_C_step_cond": 0.793181,
+          "overdrive_simplex_sum": 0.793181,
+          "obeys_law1_m2": true
+        },
+        "status": "PASS",
+        "note": "Div III evaluated test_a on m=2.0 bits (blind packet stated m=3.0); sum = 0.7932 <= 2.000 strictly obeys LAW-1."
+      },
+      {
+        "check_id": "SYS05_COND10_larger_A2_erases_A1",
+        "group": "SYS_05 -> ANCHOR_4 (Sheared Non-Brownian Suspensions)",
+        "category": "sub_prediction",
+        "criterion": "COND_10: Sustained larger A2 > A1 erases prior smaller A1 (retained C_mem(A1) <= 0.25)",
+        "predicted": {
+          "larger_sustained_A2_erases_smaller_prior_A1": true,
+          "retained_C_mem_A1_after_A2_max_bits": 0.25
+        },
+        "observed": {
+          "overdrive_C_mem_after_D_bits": 0.0,
+          "noiseless_steady_A1_jump": 0.0
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS05_COND10_phases",
+        "group": "SYS_05 -> ANCHOR_4 (Sheared Non-Brownian Suspensions)",
+        "category": "sub_prediction",
+        "criterion": "COND_10: Subcritical absorbing steady state = P1_FIXED_MEM; supercritical diffusive = P4_CHAOTIC",
+        "predicted": {
+          "subcritical_steady_state_absorbing": "P1_FIXED_MEM",
+          "supercritical_irreversible_diffusive": "P4_CHAOTIC"
+        },
+        "observed": {
+          "subcritical_phase": "P1_FIXED_MEM",
+          "supercritical_phase": "P4_CHAOTIC",
+          "subcritical_steady_f_act": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "supercritical_steady_f_act": [
+            0.6225,
+            0.5909,
+            0.6372
+          ]
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS05_COND10_hidden_sink_Z_required",
+        "group": "SYS_05 -> ANCHOR_4 (Sheared Non-Brownian Suspensions)",
+        "category": "sub_prediction",
+        "criterion": "COND_10: High-dimensional microscopic spatial gap configuration Z carries conditional Ashby sink I(D;Z|Y) > 0",
+        "predicted": {
+          "required": true,
+          "high_dimensional_configuration_sink_required": true
+        },
+        "observed": {
+          "N_disks": 80,
+          "zero_genes_zero_learning": true,
+          "overdrive_I_D_Z_given_Y_bits": 0.793181
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS05_regime_single_amp_C_mem",
+        "group": "SYS_05 -> ANCHOR_4 (Sheared Non-Brownian Suspensions)",
+        "category": "sub_prediction",
+        "criterion": "Single-amplitude retention interval: C_mem in [1.0, 2.5]",
+        "predicted": {
+          "C_mem_bits": [
+            1.0,
+            2.5
+          ]
+        },
+        "observed": {
+          "transient_memory_protocol_c_mem_bits_m2": 1.542782
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS05_regime_overdrive_bit_intervals",
+        "group": "SYS_05 -> ANCHOR_4 (Sheared Non-Brownian Suspensions)",
+        "category": "sub_prediction",
+        "criterion": "Secondary m=3 intervals: single-amp C_step_cond in [0.0, 0.6] & post-overdrive C_mem(A2) in [1.0, 2.5]",
+        "predicted": {
+          "single_amp_C_step_cond_m3": [
+            0.0,
+            0.6
+          ],
+          "after_A2_C_mem_new_A2_m3": [
+            1.0,
+            2.5
+          ]
+        },
+        "observed": {
+          "m_bits_evaluated": 2.0,
+          "overdrive_C_step_cond_bits": 0.793181,
+          "overdrive_C_step_rej_bits": 1.934913,
+          "steady_state_A2_probe_jump": 0.3016
+        },
+        "status": "PARTIAL",
+        "note": "PARTIAL / SCALE MISMATCH: Div III evaluated test_a at m=2.0 bits (not m=3.0) and measured overdrive C_step_cond = 0.7932b (above 0.60b single-amp upper bound, though under active overdrive D with C_step_rej = 1.9349b) without separately reporting post-overdrive C_mem(A2) in bits (A2 memory confirmed qualitatively via probe jump +0.3016)."
+      },
+      {
+        "check_id": "SYS05_COND11_noiseless_transient_vs_steady",
+        "group": "SYS_05 -> ANCHOR_4 (Sheared Non-Brownian Suspensions)",
+        "category": "sub_prediction",
+        "criterion": "COND_11: Noiseless alternating amplitudes show transient dual memory, but A1 is erased in steady state",
+        "predicted": {
+          "noiseless_transient_multi_amplitude_present": true,
+          "noiseless_steady_state_multi_amplitude_survives": false
+        },
+        "observed": {
+          "transient_6pairs": {
+            "A1_jump": 0.1625,
+            "A2_jump": 0.1735
+          },
+          "steady_130pairs": {
+            "A1_jump": 0.0,
+            "A2_jump": 0.3016,
+            "f_at_A1_and_A2": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "SYS05_COND11_controlled_vs_high_noise",
+        "group": "SYS_05 -> ANCHOR_4 (Sheared Non-Brownian Suspensions)",
+        "category": "sub_prediction",
+        "criterion": "COND_11: Controlled small noise preserves steady-state dual memory; excessive noise destroys all memory",
+        "predicted": {
+          "controlled_noise_preserves_multi_amplitude_steady_state": true,
+          "high_noise_destroys_all_memory": true
+        },
+        "observed": {
+          "small_noise_130pairs": {
+            "A1_jump": 0.1031,
+            "A2_jump": 0.2187,
+            "f_at_A1_0.7": 0.075
+          },
+          "large_noise_130pairs": {
+            "f_at_0.2": 0.525,
+            "f_at_A1_0.7": 0.6266,
+            "f_at_A2_1.6": 0.7953,
+            "raw_A1_diff": 0.1296,
+            "raw_A2_diff": 0.0453,
+            "large_noise_erases_all_memory_flag": true
+          }
+        },
+        "status": "PASS",
+        "note": "Controlled small noise restores steady-state A1 kink (+0.1031 vs 0.0000 noiseless) alongside A2 (+0.2187). Large noise destroys absorbing threshold completely (baseline f_act=0.525 at gamma=0.2; note monotone shear slope leaves raw f(1.3)-f(0.7)=+0.1296 despite diffusive chaos)."
+      },
+      {
+        "check_id": "SYS05_COND11_bell_test",
+        "group": "SYS_05 -> ANCHOR_4 (Sheared Non-Brownian Suspensions)",
+        "category": "sub_prediction",
+        "criterion": "COND_11: Zero empirical Bell-test violation",
+        "predicted": {
+          "bell_test_violation_expected": false
+        },
+        "observed": {
+          "bell_test_violation": false
+        },
+        "status": "PASS",
+        "note": ""
+      }
+    ]
+  },
+  "evaluation_bus_commits": {
+    "PRED_GATE2_NEURAL": {
+      "commit_verified": true,
+      "verified_sha256": "6ea8e38452710896513cbcabf876e90bc88f835330d1528eacfa97d25c765e40",
+      "observed_sha256": "0ed3d4ae058c98d841a512fb3eec7075fd9663c7542b2ebf6e8fcf5519a01b44",
+      "score_summary_sha256": "bcb12f32ce7987b3d818de20379328b5e1c3ea0ac14b7cec3c61fcec5c95ba1b",
+      "timestamp": "2026-12-03T06:16:16Z"
+    },
+    "PRED_GATE2_ANCHORS": {
+      "commit_verified": true,
+      "verified_sha256": "ec99b09ec17d0605e9cc30109a209a9ec99d02f2c155476cf9ac613df2065caf",
+      "observed_sha256": "0b1a78e4645089122496879ed6335f42e96aa820b7d4fe49861a2663de7adfcc",
+      "score_summary_sha256": "ec87a3158e52dbf69410ddb8a73a0d5dd0876b3ae82d33c17c16848d77cfac33",
+      "timestamp": "2026-12-03T06:16:16Z"
+    }
+  }
+}

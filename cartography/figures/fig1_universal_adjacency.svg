@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1E293B; }
+  .title { font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+  .subtitle { font-size: 10.6px; fill: #475569; }
+  .panel-t { font-size: 12px; font-weight: 700; fill: #0F172A; }
+  .sub-t { font-size: 10.5px; font-weight: 700; fill: #1E293B; }
+  .axis-l { font-size: 10px; font-weight: 600; fill: #334155; }
+  .tick { font-size: 9.3px; fill: #475569; }
+  .val { font-size: 9px; font-weight: 600; }
+  .val-sm { font-size: 8.3px; font-weight: 600; }
+  .leg { font-size: 9.4px; fill: #334155; }
+  .callout-h { font-size: 9.4px; font-weight: 700; fill: #0F172A; }
+  .callout-b { font-size: 8.9px; fill: #334155; }
+  .kpi-num { font-size: 17px; font-weight: 700; }
+  .kpi-lbl { font-size: 8.5px; font-weight: 600; fill: #475569; }
+</style>
+<rect x="0.5" y="0.5" width="1099" height="479" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" rx="6"/>
+<text x="26" y="26" class="title">Fig 1. Universal 1-Edit Behavioral Adjacency Across 7 Alien Substrates &amp; Real Biological Gene Networks</text>
+<text x="26" y="44" class="subtitle">A: Raw off-diagonal 1-edit lift r vs. beyond-1D-walk partial r (8 cross-substrate pairs vs. failed bio null: partial -0.081). B: 90 real Cell Collective GRNs (96.7% P0–P2, 0.0% P4 chaotic) vs. matched random nulls.</text>
+<text x="356.0" y="70.0" text-anchor="middle" class="panel-t">A. Cross-Formalism 1-Edit Lift: Raw r vs. Beyond-1D-Walk Partial r</text>
+<line x1="178.0" y1="84.0" x2="178.0" y2="396.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="178.0" y="410.0" text-anchor="middle" class="tick">-0.2</text>
+<line x1="243.0" y1="84.0" x2="243.0" y2="396.0" stroke="#64748B" stroke-width="1.3"/>
+<text x="243.0" y="410.0" text-anchor="middle" class="tick">+0.0</text>
+<line x1="308.0" y1="84.0" x2="308.0" y2="396.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="308.0" y="410.0" text-anchor="middle" class="tick">+0.2</text>
+<line x1="373.0" y1="84.0" x2="373.0" y2="396.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="373.0" y="410.0" text-anchor="middle" class="tick">+0.4</text>
+<line x1="438.0" y1="84.0" x2="438.0" y2="396.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="438.0" y="410.0" text-anchor="middle" class="tick">+0.6</text>
+<line x1="503.0" y1="84.0" x2="503.0" y2="396.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="503.0" y="410.0" text-anchor="middle" class="tick">+0.8</text>
+<line x1="568.0" y1="84.0" x2="568.0" y2="396.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="568.0" y="410.0" text-anchor="middle" class="tick">+1.0</text>
+<line x1="178.0" y1="396.0" x2="594.0" y2="396.0" stroke="#334155" stroke-width="1.2"/>
+<text x="170.0" y="103.2" text-anchor="end" class="val" fill="#0F172A">CRN vs NEURAL</text>
+<text x="170.0" y="113.7" text-anchor="end" style="font-size:8.1px;fill:#64748B;">Mass-Action ODE · 4-bit Net</text>
+<rect x="243.0" y="93.2" width="285.6" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="532.6" y="101.8" class="val-sm" fill="#2563EB">+0.879†</text>
+<rect x="243.0" y="105.7" width="266.9" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="513.9" y="114.3" class="val-sm" fill="#0D9488">+0.821 (***)</text>
+<text x="170.0" y="136.5" text-anchor="end" class="val" fill="#0F172A">BIO vs CRN (c12 0.81/0.70)</text>
+<text x="170.0" y="147.0" text-anchor="end" style="font-size:8.1px;fill:#64748B;">90 Real GRNs · Mass-Action ODE</text>
+<rect x="243.0" y="126.5" width="264.8" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="511.8" y="135.1" class="val-sm" fill="#2563EB">+0.815†</text>
+<rect x="243.0" y="139.0" width="245.1" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="492.1" y="147.6" class="val-sm" fill="#0D9488">+0.754 (***)</text>
+<text x="170.0" y="169.8" text-anchor="end" class="val" fill="#0F172A">KBN vs TM</text>
+<text x="170.0" y="180.3" text-anchor="end" style="font-size:8.1px;fill:#64748B;">Kauffman Net · Turing Machine</text>
+<rect x="243.0" y="159.8" width="261.4" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="508.4" y="168.4" class="val-sm" fill="#2563EB">+0.804†</text>
+<rect x="243.0" y="172.3" width="231.0" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="478.0" y="180.9" class="val-sm" fill="#0D9488">+0.711 (***)</text>
+<text x="170.0" y="203.2" text-anchor="end" class="val" fill="#0F172A">ECA vs TM</text>
+<text x="170.0" y="213.7" text-anchor="end" style="font-size:8.1px;fill:#64748B;">1D Automaton · Turing Machine</text>
+<rect x="243.0" y="193.2" width="262.5" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="509.5" y="201.8" class="val-sm" fill="#2563EB">+0.808†</text>
+<rect x="243.0" y="205.7" width="230.9" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="477.9" y="214.3" class="val-sm" fill="#0D9488">+0.710 (***)</text>
+<text x="170.0" y="236.5" text-anchor="end" class="val" fill="#0F172A">NEURAL vs KBN</text>
+<text x="170.0" y="247.0" text-anchor="end" style="font-size:8.1px;fill:#64748B;">4-bit Neural · Kauffman Net</text>
+<rect x="243.0" y="226.5" width="257.3" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="504.3" y="235.1" class="val-sm" fill="#2563EB">+0.792†</text>
+<rect x="243.0" y="239.0" width="228.1" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="475.1" y="247.6" class="val-sm" fill="#0D9488">+0.702 (***)</text>
+<text x="170.0" y="269.8" text-anchor="end" class="val" fill="#0F172A">SK vs NEURAL</text>
+<text x="170.0" y="280.3" text-anchor="end" style="font-size:8.1px;fill:#64748B;">Lambda Combinator · 4-bit Net</text>
+<rect x="243.0" y="259.8" width="251.0" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="498.0" y="268.4" class="val-sm" fill="#2563EB">+0.772†</text>
+<rect x="243.0" y="272.3" width="216.0" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="463.0" y="280.9" class="val-sm" fill="#0D9488">+0.664 (**)</text>
+<text x="170.0" y="303.2" text-anchor="end" class="val" fill="#0F172A">BIO vs NEURAL</text>
+<text x="170.0" y="313.7" text-anchor="end" style="font-size:8.1px;fill:#64748B;">90 Real GRNs · 4-bit Neural</text>
+<rect x="243.0" y="293.2" width="225.9" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="472.9" y="301.8" class="val-sm" fill="#2563EB">+0.695†</text>
+<rect x="243.0" y="305.7" width="191.7" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="438.7" y="314.3" class="val-sm" fill="#0D9488">+0.590 (**)</text>
+<text x="170.0" y="336.5" text-anchor="end" class="val" fill="#0F172A">BIO vs KBN</text>
+<text x="170.0" y="347.0" text-anchor="end" style="font-size:8.1px;fill:#64748B;">90 Real GRNs · Kauffman Net</text>
+<rect x="243.0" y="326.5" width="208.6" height="10.5" fill="#2563EB" rx="1.8"/>
+<text x="455.6" y="335.1" class="val-sm" fill="#2563EB">+0.642†</text>
+<rect x="243.0" y="339.0" width="168.3" height="10.5" fill="#0D9488" rx="1.8"/>
+<text x="415.3" y="347.6" class="val-sm" fill="#0D9488">+0.518 (**)</text>
+<line x1="26" y1="358.7" x2="594.0" y2="358.7" stroke="#CBD5E1" stroke-dasharray="4,3" stroke-width="1.1"/>
+<rect x="24" y="361.2" width="570.0" height="35.3" fill="#FEF2F2" rx="3"/>
+<text x="170.0" y="377.8" text-anchor="end" class="val" fill="#991B1B">NULL vs NEURAL</text>
+<text x="170.0" y="388.3" text-anchor="end" style="font-size:8.1px;fill:#64748B;">Deg+Bias-Matched Bio Null</text>
+<rect x="243.0" y="367.8" width="92.1" height="10.5" fill="#94A3B8" rx="1.8"/>
+<text x="339.1" y="376.4" class="val-sm" fill="#94A3B8">+0.283 ns</text>
+<rect x="216.5" y="380.3" width="26.5" height="10.5" fill="#DC2626" rx="1.8"/>
+<text x="247.0" y="388.9" class="val-sm" fill="#DC2626">-0.081 (FAIL, p=0.64)</text>
+<text x="386.0" y="427.0" text-anchor="middle" class="axis-l">Pearson Correlation r on Off-Diagonal 1-Edit Log-Lift Matrix</text>
+<rect x="34" y="440.0" width="11" height="9" fill="#2563EB" rx="1.5"/>
+<text x="49" y="448.0" class="leg">Raw off-diag 20 lift r († Mantel p&lt;0.05)</text>
+<rect x="275" y="440.0" width="11" height="9" fill="#0D9488" rx="1.5"/>
+<text x="290" y="448.0" class="leg">Beyond-1D-walk partial r (** p&lt;0.01, *** p&lt;0.001)</text>
+<rect x="34" y="456.0" width="11" height="9" fill="#DC2626" rx="1.5"/>
+<text x="49" y="464.0" class="leg">Failed degree/bias-matched bio null (partial r = -0.081, p = 0.636)</text>
+<text x="873.0" y="70.0" text-anchor="middle" class="panel-t">B. Real Bio GRNs (N=90) vs. Matched Random Nulls</text>
+<line x1="674.0" y1="396.0" x2="1072.0" y2="396.0" stroke="#E2E8F0"/>
+<text x="667.0" y="399.2" text-anchor="end" class="tick">0%</text>
+<line x1="674.0" y1="322.6" x2="1072.0" y2="322.6" stroke="#E2E8F0"/>
+<text x="667.0" y="325.8" text-anchor="end" class="tick">20%</text>
+<line x1="674.0" y1="249.2" x2="1072.0" y2="249.2" stroke="#E2E8F0"/>
+<text x="667.0" y="252.4" text-anchor="end" class="tick">40%</text>
+<line x1="674.0" y1="175.8" x2="1072.0" y2="175.8" stroke="#E2E8F0"/>
+<text x="667.0" y="179.0" text-anchor="end" class="tick">60%</text>
+<line x1="674.0" y1="102.4" x2="1072.0" y2="102.4" stroke="#E2E8F0"/>
+<text x="667.0" y="105.6" text-anchor="end" class="tick">80%</text>
+<line x1="674.0" y1="84.0" x2="674.0" y2="396.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="674.0" y1="396.0" x2="1072.0" y2="396.0" stroke="#334155" stroke-width="1.2"/>
+<text x="636.0" y="240.0" text-anchor="middle" transform="rotate(-90 636.0 240.0)" class="axis-l">Share of Networks (%)</text>
+<rect x="690.2" y="285.9" width="18.0" height="110.1" fill="#059669" rx="2"/>
+<text x="699.2" y="281.9" text-anchor="middle" class="val-sm" fill="#059669">30.0</text>
+<rect x="711.2" y="353.2" width="18.0" height="42.8" fill="#64748B" rx="2"/>
+<text x="720.2" y="349.2" text-anchor="middle" class="val-sm" fill="#475569">11.7</text>
+<rect x="732.2" y="322.6" width="18.0" height="73.4" fill="#D97706" rx="2"/>
+<text x="741.2" y="318.6" text-anchor="middle" class="val-sm" fill="#475569">20.0</text>
+<text x="720.2" y="410.0" text-anchor="middle" class="val" fill="#0F172A">P0</text>
+<text x="720.2" y="421.0" text-anchor="middle" class="tick">Trivial</text>
+<rect x="766.6" y="306.3" width="18.0" height="89.7" fill="#059669" rx="2"/>
+<text x="775.6" y="302.3" text-anchor="middle" class="val-sm" fill="#059669">24.4</text>
+<rect x="787.6" y="371.5" width="18.0" height="24.5" fill="#64748B" rx="2"/>
+<text x="796.6" y="367.5" text-anchor="middle" class="val-sm" fill="#475569">6.7</text>
+<rect x="808.6" y="371.5" width="18.0" height="24.5" fill="#D97706" rx="2"/>
+<text x="817.6" y="367.5" text-anchor="middle" class="val-sm" fill="#475569">6.7</text>
+<text x="796.6" y="410.0" text-anchor="middle" class="val" fill="#0F172A">P1</text>
+<text x="796.6" y="421.0" text-anchor="middle" class="tick">Fixed Mem</text>
+<rect x="843.0" y="241.0" width="18.0" height="155.0" fill="#059669" rx="2"/>
+<text x="852.0" y="237.0" text-anchor="middle" class="val-sm" fill="#059669">42.2</text>
+<rect x="864.0" y="135.0" width="18.0" height="261.0" fill="#64748B" rx="2"/>
+<text x="873.0" y="131.0" text-anchor="middle" class="val-sm" fill="#475569">71.1</text>
+<rect x="885.0" y="163.5" width="18.0" height="232.5" fill="#D97706" rx="2"/>
+<text x="894.0" y="159.5" text-anchor="middle" class="val-sm" fill="#475569">63.3</text>
+<text x="873.0" y="410.0" text-anchor="middle" class="val" fill="#0F172A">P2</text>
+<text x="873.0" y="421.0" text-anchor="middle" class="tick">Periodic</text>
+<rect x="919.4" y="383.8" width="18.0" height="12.2" fill="#059669" rx="2"/>
+<text x="928.4" y="379.8" text-anchor="middle" class="val-sm" fill="#059669">3.3</text>
+<rect x="940.4" y="363.4" width="18.0" height="32.6" fill="#64748B" rx="2"/>
+<text x="949.4" y="359.4" text-anchor="middle" class="val-sm" fill="#475569">8.9</text>
+<rect x="961.4" y="371.5" width="18.0" height="24.5" fill="#D97706" rx="2"/>
+<text x="970.4" y="367.5" text-anchor="middle" class="val-sm" fill="#475569">6.7</text>
+<text x="949.4" y="410.0" text-anchor="middle" class="val" fill="#0F172A">P3</text>
+<text x="949.4" y="421.0" text-anchor="middle" class="tick">Complex</text>
+<rect x="995.8" y="393.8" width="18.0" height="2.2" fill="#059669" rx="1"/>
+<text x="1004.8" y="380.0" text-anchor="middle" class="val" fill="#059669">0.0%</text>
+<line x1="1004.8" y1="383.0" x2="1004.8" y2="393.0" stroke="#059669" stroke-width="1.1"/>
+<rect x="1016.8" y="389.9" width="18.0" height="6.1" fill="#64748B" rx="2"/>
+<text x="1025.8" y="385.9" text-anchor="middle" class="val-sm" fill="#475569">1.7</text>
+<rect x="1037.8" y="383.8" width="18.0" height="12.2" fill="#D97706" rx="2"/>
+<text x="1046.8" y="379.8" text-anchor="middle" class="val-sm" fill="#475569">3.3</text>
+<text x="1025.8" y="410.0" text-anchor="middle" class="val" fill="#0F172A">P4</text>
+<text x="1025.8" y="421.0" text-anchor="middle" class="tick">Chaotic</text>
+<rect x="910.0" y="94.0" width="162.0" height="82.0" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1" rx="5"/>
+<text x="918.0" y="109.0" class="callout-h" fill="#065F46">Canalized Order</text>
+<text x="918.0" y="124.0" class="callout-b">P0+P1+P2: 96.7% (87/90)</text>
+<text x="918.0" y="138.0" class="callout-b">vs Null A 89.4% (p=0.030)</text>
+<text x="918.0" y="154.0" class="val" fill="#065F46">Bio P4_CHAOTIC: 0.0% (0/90)</text>
+<text x="918.0" y="167.0" style="font-size:8.3px;fill:#065F46;">vs Null A 1.7% · Null B 3.3%</text>
+<rect x="674" y="440.0" width="11" height="9" fill="#059669" rx="1.5"/>
+<text x="689" y="448.0" class="leg">Real Bio GRNs (N=90)</text>
+<rect x="820" y="440.0" width="11" height="9" fill="#64748B" rx="1.5"/>
+<text x="835" y="448.0" class="leg">Null A: Deg+Bias Rand (N=180)</text>
+<rect x="674" y="456.0" width="11" height="9" fill="#D97706" rx="1.5"/>
+<text x="689" y="464.0" class="leg">Null B: Exact Topo + Rand TT (N=90)</text>
+</svg>

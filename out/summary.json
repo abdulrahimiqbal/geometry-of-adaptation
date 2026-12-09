@@ -1,0 +1,1172 @@
+{
+  "meta": {
+    "n_random_per_substrate": 200,
+    "total_random": 600,
+    "total_mutations": 540,
+    "elapsed_sec": 17.98
+  },
+  "substrate_stats": {
+    "ODE": {
+      "n_random": 200,
+      "k_range": [
+        6.0,
+        65.0
+      ],
+      "tertile_k_bounds": {
+        "low_K": [
+          6.0,
+          16.0
+        ],
+        "mid_K": [
+          16.5,
+          33.2
+        ],
+        "high_K": [
+          34.0,
+          65.0
+        ]
+      },
+      "mean_c_total": 0.779,
+      "max_c_total": 6.625,
+      "frac_active_ge_1bit": 0.365,
+      "mean_leverage": 0.038,
+      "max_leverage": 0.374,
+      "spearman_total_with_K": -0.054,
+      "spearman_leverage_with_K": -0.183,
+      "probes": {
+        "c_step": {
+          "mean_bits": 0.267,
+          "max_bits": 2.931,
+          "frac_ge_1bit": 0.115,
+          "frac_ge_2bit": 0.045,
+          "spearman_with_K": 0.068,
+          "tertile_frac_ge_1bit": {
+            "low_K": 0.076,
+            "mid_K": 0.194,
+            "high_K": 0.075
+          },
+          "tertile_mean_bits": {
+            "low_K": 0.144,
+            "mid_K": 0.444,
+            "high_K": 0.209
+          }
+        },
+        "c_mem": {
+          "mean_bits": 0.204,
+          "max_bits": 2.25,
+          "frac_ge_1bit": 0.17,
+          "frac_ge_2bit": 0.005,
+          "spearman_with_K": 0.098,
+          "tertile_frac_ge_1bit": {
+            "low_K": 0.136,
+            "mid_K": 0.149,
+            "high_K": 0.224
+          },
+          "tertile_mean_bits": {
+            "low_K": 0.152,
+            "mid_K": 0.191,
+            "high_K": 0.266
+          }
+        },
+        "c_equi": {
+          "mean_bits": 0.119,
+          "max_bits": 2.026,
+          "frac_ge_1bit": 0.045,
+          "frac_ge_2bit": 0.005,
+          "spearman_with_K": 0.079,
+          "tertile_frac_ge_1bit": {
+            "low_K": 0.0,
+            "mid_K": 0.075,
+            "high_K": 0.06
+          },
+          "tertile_mean_bits": {
+            "low_K": 0.04,
+            "mid_K": 0.186,
+            "high_K": 0.129
+          }
+        },
+        "c_scale": {
+          "mean_bits": 0.19,
+          "max_bits": 3.0,
+          "frac_ge_1bit": 0.075,
+          "frac_ge_2bit": 0.04,
+          "spearman_with_K": -0.228,
+          "tertile_frac_ge_1bit": {
+            "low_K": 0.121,
+            "mid_K": 0.09,
+            "high_K": 0.015
+          },
+          "tertile_mean_bits": {
+            "low_K": 0.324,
+            "mid_K": 0.198,
+            "high_K": 0.05
+          }
+        }
+      }
+    },
+    "CELL_AGENT": {
+      "n_random": 200,
+      "k_range": [
+        6.0,
+        31.5
+      ],
+      "tertile_k_bounds": {
+        "low_K": [
+          6.0,
+          12.0
+        ],
+        "mid_K": [
+          12.5,
+          18.5
+        ],
+        "high_K": [
+          18.5,
+          31.5
+        ]
+      },
+      "mean_c_total": 3.004,
+      "max_c_total": 6.732,
+      "frac_active_ge_1bit": 0.815,
+      "mean_leverage": 0.201,
+      "max_leverage": 0.78,
+      "spearman_total_with_K": 0.171,
+      "spearman_leverage_with_K": -0.317,
+      "probes": {
+        "c_step": {
+          "mean_bits": 1.37,
+          "max_bits": 2.978,
+          "frac_ge_1bit": 0.505,
+          "frac_ge_2bit": 0.505,
+          "spearman_with_K": 0.165,
+          "tertile_frac_ge_1bit": {
+            "low_K": 0.394,
+            "mid_K": 0.522,
+            "high_K": 0.597
+          },
+          "tertile_mean_bits": {
+            "low_K": 1.072,
+            "mid_K": 1.421,
+            "high_K": 1.613
+          }
+        },
+        "c_mem": {
+          "mean_bits": 0.19,
+          "max_bits": 1.0,
+          "frac_ge_1bit": 0.19,
+          "frac_ge_2bit": 0.0,
+          "spearman_with_K": -0.101,
+          "tertile_frac_ge_1bit": {
+            "low_K": 0.227,
+            "mid_K": 0.209,
+            "high_K": 0.134
+          },
+          "tertile_mean_bits": {
+            "low_K": 0.227,
+            "mid_K": 0.209,
+            "high_K": 0.134
+          }
+        },
+        "c_equi": {
+          "mean_bits": 0.804,
+          "max_bits": 3.0,
+          "frac_ge_1bit": 0.325,
+          "frac_ge_2bit": 0.14,
+          "spearman_with_K": 0.049,
+          "tertile_frac_ge_1bit": {
+            "low_K": 0.348,
+            "mid_K": 0.343,
+            "high_K": 0.284
+          },
+          "tertile_mean_bits": {
+            "low_K": 0.802,
+            "mid_K": 0.789,
+            "high_K": 0.821
+          }
+        },
+        "c_scale": {
+          "mean_bits": 0.64,
+          "max_bits": 2.526,
+          "frac_ge_1bit": 0.27,
+          "frac_ge_2bit": 0.27,
+          "spearman_with_K": 0.142,
+          "tertile_frac_ge_1bit": {
+            "low_K": 0.288,
+            "mid_K": 0.224,
+            "high_K": 0.299
+          },
+          "tertile_mean_bits": {
+            "low_K": 0.66,
+            "mid_K": 0.54,
+            "high_K": 0.721
+          }
+        }
+      }
+    },
+    "PLASTIC_NET": {
+      "n_random": 200,
+      "k_range": [
+        7.0,
+        52.5
+      ],
+      "tertile_k_bounds": {
+        "low_K": [
+          7.0,
+          22.5
+        ],
+        "mid_K": [
+          23.5,
+          39.5
+        ],
+        "high_K": [
+          39.5,
+          52.5
+        ]
+      },
+      "mean_c_total": 1.527,
+      "max_c_total": 8.094,
+      "frac_active_ge_1bit": 0.595,
+      "mean_leverage": 0.052,
+      "max_leverage": 0.283,
+      "spearman_total_with_K": 0.351,
+      "spearman_leverage_with_K": 0.153,
+      "probes": {
+        "c_step": {
+          "mean_bits": 0.22,
+          "max_bits": 3.0,
+          "frac_ge_1bit": 0.065,
+          "frac_ge_2bit": 0.045,
+          "spearman_with_K": 0.318,
+          "tertile_frac_ge_1bit": {
+            "low_K": 0.0,
+            "mid_K": 0.119,
+            "high_K": 0.075
+          },
+          "tertile_mean_bits": {
+            "low_K": 0.003,
+            "mid_K": 0.375,
+            "high_K": 0.278
+          }
+        },
+        "c_mem": {
+          "mean_bits": 0.31,
+          "max_bits": 2.0,
+          "frac_ge_1bit": 0.225,
+          "frac_ge_2bit": 0.005,
+          "spearman_with_K": 0.377,
+          "tertile_frac_ge_1bit": {
+            "low_K": 0.091,
+            "mid_K": 0.224,
+            "high_K": 0.358
+          },
+          "tertile_mean_bits": {
+            "low_K": 0.091,
+            "mid_K": 0.351,
+            "high_K": 0.486
+          }
+        },
+        "c_equi": {
+          "mean_bits": 0.39,
+          "max_bits": 2.5,
+          "frac_ge_1bit": 0.2,
+          "frac_ge_2bit": 0.035,
+          "spearman_with_K": 0.262,
+          "tertile_frac_ge_1bit": {
+            "low_K": 0.076,
+            "mid_K": 0.194,
+            "high_K": 0.328
+          },
+          "tertile_mean_bits": {
+            "low_K": 0.144,
+            "mid_K": 0.402,
+            "high_K": 0.62
+          }
+        },
+        "c_scale": {
+          "mean_bits": 0.607,
+          "max_bits": 3.0,
+          "frac_ge_1bit": 0.24,
+          "frac_ge_2bit": 0.18,
+          "spearman_with_K": 0.041,
+          "tertile_frac_ge_1bit": {
+            "low_K": 0.182,
+            "mid_K": 0.284,
+            "high_K": 0.254
+          },
+          "tertile_mean_bits": {
+            "low_K": 0.515,
+            "mid_K": 0.746,
+            "high_K": 0.559
+          }
+        }
+      }
+    }
+  },
+  "jump_stats": {
+    "ODE": {
+      "n_edits": 180,
+      "mean_abs_max_axis_jump": 0.606,
+      "frac_silent_lt_015": 0.494,
+      "frac_gradual_015_to_1": 0.206,
+      "frac_leap_ge_1bit": 0.3,
+      "frac_leap_ge_15bit": 0.156,
+      "kurtosis_signed_d_total": 2.75,
+      "kurtosis_abs_max_jump": 0.89,
+      "top_leaps": [
+        {
+          "substrate": "ODE",
+          "parent_id": "ode_rand_046",
+          "edit": "flip_sign(0->2)",
+          "d_step": 3.0,
+          "d_mem": 0.0,
+          "d_equi": 0.0,
+          "d_scale": 0.0292,
+          "d_total": 3.0292,
+          "max_axis_jump": 3.0,
+          "parent_vec": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "child_vec": [
+            3.0,
+            0.0,
+            0.0,
+            0.0292
+          ]
+        },
+        {
+          "substrate": "ODE",
+          "parent_id": "ode_rand_032",
+          "edit": "toggle_divisive(0)",
+          "d_step": 0.0,
+          "d_mem": 0.0,
+          "d_equi": 0.0,
+          "d_scale": -2.9916,
+          "d_total": -2.9916,
+          "max_axis_jump": 2.9916,
+          "parent_vec": [
+            0.0,
+            0.0,
+            0.0,
+            2.9916
+          ],
+          "child_vec": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "substrate": "ODE",
+          "parent_id": "ode_rand_002",
+          "edit": "toggle_divisive(1)",
+          "d_step": 0.0,
+          "d_mem": 0.0,
+          "d_equi": 0.0,
+          "d_scale": 2.9913,
+          "d_total": 2.9913,
+          "max_axis_jump": 2.9913,
+          "parent_vec": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "child_vec": [
+            0.0,
+            0.0,
+            0.0,
+            2.9913
+          ]
+        },
+        {
+          "substrate": "ODE",
+          "parent_id": "ode_rand_019",
+          "edit": "toggle_divisive(1)",
+          "d_step": 0.0,
+          "d_mem": 0.0,
+          "d_equi": 0.0,
+          "d_scale": 2.9913,
+          "d_total": 2.9913,
+          "max_axis_jump": 2.9913,
+          "parent_vec": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "child_vec": [
+            0.0,
+            0.0,
+            0.0,
+            2.9913
+          ]
+        },
+        {
+          "substrate": "ODE",
+          "parent_id": "ode_rand_051",
+          "edit": "toggle_divisive(1)",
+          "d_step": 0.0,
+          "d_mem": 0.0,
+          "d_equi": 0.0,
+          "d_scale": 2.9913,
+          "d_total": 2.9913,
+          "max_axis_jump": 2.9913,
+          "parent_vec": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "child_vec": [
+            0.0,
+            0.0,
+            0.0,
+            2.9913
+          ]
+        },
+        {
+          "substrate": "ODE",
+          "parent_id": "ode_rand_016",
+          "edit": "toggle_divisive(1)",
+          "d_step": -2.4006,
+          "d_mem": 1.5613,
+          "d_equi": 0.0,
+          "d_scale": -0.0156,
+          "d_total": -0.8549,
+          "max_axis_jump": 2.4006,
+          "parent_vec": [
+            2.4919,
+            0.0,
+            0.0,
+            0.0156
+          ],
+          "child_vec": [
+            0.0913,
+            1.5613,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "CELL_AGENT": {
+      "n_edits": 180,
+      "mean_abs_max_axis_jump": 0.505,
+      "frac_silent_lt_015": 0.672,
+      "frac_gradual_015_to_1": 0.139,
+      "frac_leap_ge_1bit": 0.189,
+      "frac_leap_ge_15bit": 0.161,
+      "kurtosis_signed_d_total": 7.69,
+      "kurtosis_abs_max_jump": 1.14,
+      "top_leaps": [
+        {
+          "substrate": "CELL_AGENT",
+          "parent_id": "cell_rand_032",
+          "edit": "val_update(4->3)",
+          "d_step": 2.9728,
+          "d_mem": -1.0,
+          "d_equi": 0.0,
+          "d_scale": 0.0034,
+          "d_total": 1.9762,
+          "max_axis_jump": 2.9728,
+          "parent_vec": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "child_vec": [
+            2.9728,
+            0.0,
+            0.0,
+            0.0034
+          ]
+        },
+        {
+          "substrate": "CELL_AGENT",
+          "parent_id": "cell_rand_032",
+          "edit": "val_update(4->3)",
+          "d_step": 2.9728,
+          "d_mem": -1.0,
+          "d_equi": 0.0,
+          "d_scale": 0.0034,
+          "d_total": 1.9762,
+          "max_axis_jump": 2.9728,
+          "parent_vec": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "child_vec": [
+            2.9728,
+            0.0,
+            0.0,
+            0.0034
+          ]
+        },
+        {
+          "substrate": "CELL_AGENT",
+          "parent_id": "cell_rand_017",
+          "edit": "val_update(3->4)",
+          "d_step": -2.9536,
+          "d_mem": 1.0,
+          "d_equi": 1.0461,
+          "d_scale": -0.0034,
+          "d_total": -0.9109,
+          "max_axis_jump": 2.9536,
+          "parent_vec": [
+            2.9536,
+            0.0,
+            0.0591,
+            0.0034
+          ],
+          "child_vec": [
+            0.0,
+            1.0,
+            1.1052,
+            0.0
+          ]
+        },
+        {
+          "substrate": "CELL_AGENT",
+          "parent_id": "cell_rand_014",
+          "edit": "val_update(2->0)",
+          "d_step": -2.6958,
+          "d_mem": 0.0,
+          "d_equi": 1.9866,
+          "d_scale": 2.1904,
+          "d_total": 1.4812,
+          "max_axis_jump": 2.6958,
+          "parent_vec": [
+            2.6958,
+            0.0,
+            0.5488,
+            0.0034
+          ],
+          "child_vec": [
+            0.0,
+            0.0,
+            2.5354,
+            2.1938
+          ]
+        },
+        {
+          "substrate": "CELL_AGENT",
+          "parent_id": "cell_rand_031",
+          "edit": "val_update(2->4)",
+          "d_step": -2.6958,
+          "d_mem": 1.0,
+          "d_equi": 1.0506,
+          "d_scale": -0.0034,
+          "d_total": -0.6486,
+          "max_axis_jump": 2.6958,
+          "parent_vec": [
+            2.6958,
+            0.0,
+            0.6142,
+            0.0034
+          ],
+          "child_vec": [
+            0.0,
+            1.0,
+            1.6648,
+            0.0
+          ]
+        },
+        {
+          "substrate": "CELL_AGENT",
+          "parent_id": "cell_rand_043",
+          "edit": "val_update(1->2)",
+          "d_step": 2.6958,
+          "d_mem": 0.0,
+          "d_equi": 1.1052,
+          "d_scale": 0.0034,
+          "d_total": 3.8044,
+          "max_axis_jump": 2.6958,
+          "parent_vec": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "child_vec": [
+            2.6958,
+            0.0,
+            1.1052,
+            0.0034
+          ]
+        }
+      ]
+    },
+    "PLASTIC_NET": {
+      "n_edits": 180,
+      "mean_abs_max_axis_jump": 0.661,
+      "frac_silent_lt_015": 0.522,
+      "frac_gradual_015_to_1": 0.206,
+      "frac_leap_ge_1bit": 0.272,
+      "frac_leap_ge_15bit": 0.206,
+      "kurtosis_signed_d_total": 3.3,
+      "kurtosis_abs_max_jump": 0.55,
+      "top_leaps": [
+        {
+          "substrate": "PLASTIC_NET",
+          "parent_id": "pnet_rand_018",
+          "edit": "remove_w(3->0)",
+          "d_step": -3.0,
+          "d_mem": -0.1409,
+          "d_equi": -1.9527,
+          "d_scale": -0.1684,
+          "d_total": -5.262,
+          "max_axis_jump": 3.0,
+          "parent_vec": [
+            3.0,
+            0.1409,
+            1.9527,
+            3.0
+          ],
+          "child_vec": [
+            0.0,
+            0.0,
+            0.0,
+            2.8316
+          ]
+        },
+        {
+          "substrate": "PLASTIC_NET",
+          "parent_id": "pnet_rand_009",
+          "edit": "plasticity(0->4)",
+          "d_step": 2.9855,
+          "d_mem": -0.4564,
+          "d_equi": 1.9537,
+          "d_scale": 1.0059,
+          "d_total": 5.4887,
+          "max_axis_jump": 2.9855,
+          "parent_vec": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "child_vec": [
+            2.9855,
+            0.5436,
+            1.9537,
+            1.0059
+          ]
+        },
+        {
+          "substrate": "PLASTIC_NET",
+          "parent_id": "pnet_rand_010",
+          "edit": "activation(1->2)",
+          "d_step": 1.2385,
+          "d_mem": -1.3132,
+          "d_equi": 0.5156,
+          "d_scale": 2.9664,
+          "d_total": 3.4073,
+          "max_axis_jump": 2.9664,
+          "parent_vec": [
+            0.0,
+            1.3132,
+            0.2843,
+            0.0
+          ],
+          "child_vec": [
+            1.2385,
+            0.0,
+            0.7999,
+            2.9664
+          ]
+        },
+        {
+          "substrate": "PLASTIC_NET",
+          "parent_id": "pnet_rand_023",
+          "edit": "activation(1->2)",
+          "d_step": 0.201,
+          "d_mem": 0.0,
+          "d_equi": 0.0,
+          "d_scale": 2.945,
+          "d_total": 3.146,
+          "max_axis_jump": 2.945,
+          "parent_vec": [
+            0.0628,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "child_vec": [
+            0.2638,
+            0.0,
+            0.0,
+            2.945
+          ]
+        },
+        {
+          "substrate": "PLASTIC_NET",
+          "parent_id": "pnet_rand_040",
+          "edit": "activation(0->2)",
+          "d_step": -0.0148,
+          "d_mem": 0.0169,
+          "d_equi": 0.0,
+          "d_scale": 2.9414,
+          "d_total": 2.9435,
+          "max_axis_jump": 2.9414,
+          "parent_vec": [
+            0.5941,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "child_vec": [
+            0.5793,
+            0.0169,
+            0.0,
+            2.9414
+          ]
+        },
+        {
+          "substrate": "PLASTIC_NET",
+          "parent_id": "pnet_rand_039",
+          "edit": "activation(2->1)",
+          "d_step": -0.3308,
+          "d_mem": 0.0,
+          "d_equi": 0.1745,
+          "d_scale": -2.8694,
+          "d_total": -3.0257,
+          "max_axis_jump": 2.8694,
+          "parent_vec": [
+            0.4204,
+            0.0,
+            1.4065,
+            2.8694
+          ],
+          "child_vec": [
+            0.0896,
+            0.0,
+            1.581,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "unsupervised_clustering": {
+    "n_active_random": 371,
+    "inert_by_substrate": {
+      "ODE": 120,
+      "CELL_AGENT": 33,
+      "PLASTIC_NET": 76
+    },
+    "silhouette_by_k": {
+      "2": 0.4163,
+      "3": 0.5003,
+      "4": 0.5516,
+      "5": 0.5255,
+      "6": 0.5428,
+      "7": 0.5617,
+      "8": 0.5786
+    },
+    "best_k": 8,
+    "best_silhouette": 0.5786,
+    "permuted_null_silhouette": 0.4357,
+    "clusters_with_2plus_substrates": 8,
+    "clusters_with_all3_substrates": 3,
+    "clusters": [
+      {
+        "cluster_id": 0,
+        "size": 54,
+        "centroid": [
+          0.097,
+          0.489,
+          1.522,
+          0.0
+        ],
+        "substrate_counts": {
+          "ODE": 5,
+          "CELL_AGENT": 32,
+          "PLASTIC_NET": 17
+        },
+        "norm_substrate_mixing_entropy": 0.814,
+        "mean_k_struct": 23.39,
+        "mean_leverage": 0.12
+      },
+      {
+        "cluster_id": 1,
+        "size": 69,
+        "centroid": [
+          2.756,
+          0.0,
+          0.433,
+          0.009
+        ],
+        "substrate_counts": {
+          "ODE": 8,
+          "CELL_AGENT": 59,
+          "PLASTIC_NET": 2
+        },
+        "norm_substrate_mixing_entropy": 0.443,
+        "mean_k_struct": 19.13,
+        "mean_leverage": 0.197
+      },
+      {
+        "cluster_id": 2,
+        "size": 25,
+        "centroid": [
+          0.298,
+          0.089,
+          2.205,
+          2.199
+        ],
+        "substrate_counts": {
+          "ODE": 0,
+          "CELL_AGENT": 11,
+          "PLASTIC_NET": 14
+        },
+        "norm_substrate_mixing_entropy": 0.624,
+        "mean_k_struct": 30.8,
+        "mean_leverage": 0.232
+      },
+      {
+        "cluster_id": 3,
+        "size": 36,
+        "centroid": [
+          2.519,
+          0.039,
+          0.534,
+          2.499
+        ],
+        "substrate_counts": {
+          "ODE": 0,
+          "CELL_AGENT": 33,
+          "PLASTIC_NET": 3
+        },
+        "norm_substrate_mixing_entropy": 0.261,
+        "mean_k_struct": 19.61,
+        "mean_leverage": 0.332
+      },
+      {
+        "cluster_id": 4,
+        "size": 96,
+        "centroid": [
+          0.029,
+          1.087,
+          0.073,
+          0.055
+        ],
+        "substrate_counts": {
+          "ODE": 34,
+          "CELL_AGENT": 13,
+          "PLASTIC_NET": 49
+        },
+        "norm_substrate_mixing_entropy": 0.894,
+        "mean_k_struct": 31.09,
+        "mean_leverage": 0.055
+      },
+      {
+        "cluster_id": 5,
+        "size": 54,
+        "centroid": [
+          0.066,
+          0.027,
+          0.298,
+          2.453
+        ],
+        "substrate_counts": {
+          "ODE": 13,
+          "CELL_AGENT": 10,
+          "PLASTIC_NET": 31
+        },
+        "norm_substrate_mixing_entropy": 0.886,
+        "mean_k_struct": 22.3,
+        "mean_leverage": 0.173
+      },
+      {
+        "cluster_id": 6,
+        "size": 15,
+        "centroid": [
+          2.749,
+          0.086,
+          2.563,
+          0.186
+        ],
+        "substrate_counts": {
+          "ODE": 1,
+          "CELL_AGENT": 9,
+          "PLASTIC_NET": 5
+        },
+        "norm_substrate_mixing_entropy": 0.777,
+        "mean_k_struct": 26.26,
+        "mean_leverage": 0.246
+      },
+      {
+        "cluster_id": 7,
+        "size": 22,
+        "centroid": [
+          1.184,
+          0.132,
+          0.319,
+          0.04
+        ],
+        "substrate_counts": {
+          "ODE": 19,
+          "CELL_AGENT": 0,
+          "PLASTIC_NET": 3
+        },
+        "norm_substrate_mixing_entropy": 0.363,
+        "mean_k_struct": 32.32,
+        "mean_leverage": 0.065
+      }
+    ],
+    "pca_explained_var": [
+      0.415,
+      0.354
+    ],
+    "pca_components": [
+      [
+        0.964,
+        -0.254,
+        0.067,
+        0.024
+      ],
+      [
+        0.085,
+        0.206,
+        -0.095,
+        -0.97
+      ]
+    ],
+    "canonical_posthoc_clusters": [
+      {
+        "id": "ode_ref_dead_rock",
+        "substrate": "ODE",
+        "cluster_id": -1,
+        "vec": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "k_struct": 3.0
+      },
+      {
+        "id": "ode_ref_leaky_passive",
+        "substrate": "ODE",
+        "cluster_id": -1,
+        "vec": [
+          0.0,
+          0.0,
+          0.0,
+          0.0087
+        ],
+        "k_struct": 3.0
+      },
+      {
+        "id": "ode_ref_prop_feedback",
+        "substrate": "ODE",
+        "cluster_id": 7,
+        "vec": [
+          1.2442,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "k_struct": 11.0
+      },
+      {
+        "id": "ode_ref_integral_feedback",
+        "substrate": "ODE",
+        "cluster_id": 1,
+        "vec": [
+          3.0,
+          0.0,
+          0.0,
+          0.0409
+        ],
+        "k_struct": 11.0
+      },
+      {
+        "id": "ode_ref_bistable_switch",
+        "substrate": "ODE",
+        "cluster_id": 4,
+        "vec": [
+          0.0,
+          1.0,
+          0.0,
+          0.0174
+        ],
+        "k_struct": 14.0
+      },
+      {
+        "id": "ode_ref_iff_fcd",
+        "substrate": "ODE",
+        "cluster_id": 5,
+        "vec": [
+          0.0,
+          0.0,
+          0.0,
+          2.9917
+        ],
+        "k_struct": 5.0
+      },
+      {
+        "id": "ode_ref_redundant_integral",
+        "substrate": "ODE",
+        "cluster_id": 6,
+        "vec": [
+          3.0,
+          0.0,
+          1.5613,
+          0.0
+        ],
+        "k_struct": 24.85
+      },
+      {
+        "id": "cell_ref_dead_rock",
+        "substrate": "CELL_AGENT",
+        "cluster_id": -1,
+        "vec": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "k_struct": 2.0
+      },
+      {
+        "id": "cell_ref_bubble_sort",
+        "substrate": "CELL_AGENT",
+        "cluster_id": 5,
+        "vec": [
+          0.0,
+          0.0,
+          1.1052,
+          2.0938
+        ],
+        "k_struct": 5.0
+      },
+      {
+        "id": "cell_ref_bubble_detour_hop",
+        "substrate": "CELL_AGENT",
+        "cluster_id": 2,
+        "vec": [
+          0.0,
+          0.0,
+          3.0,
+          2.0938
+        ],
+        "k_struct": 9.0
+      },
+      {
+        "id": "cell_ref_local_integrator",
+        "substrate": "CELL_AGENT",
+        "cluster_id": 1,
+        "vec": [
+          2.9536,
+          0.0,
+          0.0,
+          0.0034
+        ],
+        "k_struct": 6.5
+      },
+      {
+        "id": "cell_ref_bistable_cells",
+        "substrate": "CELL_AGENT",
+        "cluster_id": 4,
+        "vec": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "k_struct": 5.0
+      },
+      {
+        "id": "cell_ref_fcd_cells",
+        "substrate": "CELL_AGENT",
+        "cluster_id": 3,
+        "vec": [
+          2.6069,
+          0.0,
+          0.0,
+          2.4617
+        ],
+        "k_struct": 5.0
+      },
+      {
+        "id": "pnet_ref_dead_rock",
+        "substrate": "PLASTIC_NET",
+        "cluster_id": -1,
+        "vec": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "k_struct": 2.0
+      },
+      {
+        "id": "pnet_ref_homeostatic_plastic",
+        "substrate": "PLASTIC_NET",
+        "cluster_id": 6,
+        "vec": [
+          2.2347,
+          0.0,
+          1.9056,
+          0.4112
+        ],
+        "k_struct": 16.0
+      },
+      {
+        "id": "pnet_ref_hebbian_memory",
+        "substrate": "PLASTIC_NET",
+        "cluster_id": 0,
+        "vec": [
+          0.0,
+          1.0,
+          1.75,
+          0.0
+        ],
+        "k_struct": 21.0
+      },
+      {
+        "id": "pnet_ref_oja_norm",
+        "substrate": "PLASTIC_NET",
+        "cluster_id": -1,
+        "vec": [
+          0.0,
+          0.0,
+          0.73,
+          0.0
+        ],
+        "k_struct": 19.5
+      },
+      {
+        "id": "pnet_ref_divisive_net",
+        "substrate": "PLASTIC_NET",
+        "cluster_id": 5,
+        "vec": [
+          0.6912,
+          0.0,
+          0.1665,
+          1.8213
+        ],
+        "k_struct": 13.5
+      },
+      {
+        "id": "pnet_ref_redundant_error_plastic",
+        "substrate": "PLASTIC_NET",
+        "cluster_id": 6,
+        "vec": [
+          3.0,
+          0.0,
+          1.723,
+          0.3433
+        ],
+        "k_struct": 26.0
+      }
+    ]
+  }
+}

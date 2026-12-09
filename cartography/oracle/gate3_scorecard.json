@@ -1,0 +1,1723 @@
+{
+  "scored_utc": "2026-12-05T14:06:09Z",
+  "division": "div5_blind_oracle",
+  "gate": 3,
+  "integrity_and_epistemic_audit": {
+    "commit_verification": {
+      "PRED_GATE3_EVO": {
+        "prereg_timestamp_utc": "2026-12-03T09:32:40Z",
+        "prediction_sha256": "2d65864900fe3503a983926a149a4e53cf337545dd2902dd48011a5115dd10e8",
+        "recomputed_matches_stored": true,
+        "disk_json_matches_stored": true,
+        "disk_commit_summary_matches_stored": true,
+        "theory_source_sha256": "aaf1b918f2c28382a84638fb74757a6d307941209a7ec7ad5b9ccada0d8a51ad",
+        "theory_source_sha256_match": true
+      },
+      "PRED_GATE3_NEURAL": {
+        "prereg_timestamp_utc": "2026-12-03T09:32:40Z",
+        "prediction_sha256": "b4a54a677e83eda196b0174eb3aaa8e5c1a8dfc6df4bdd5f702cdae554db6585",
+        "recomputed_matches_stored": true,
+        "disk_json_matches_stored": true,
+        "disk_commit_summary_matches_stored": true,
+        "theory_source_sha256": "aaf1b918f2c28382a84638fb74757a6d307941209a7ec7ad5b9ccada0d8a51ad",
+        "theory_source_sha256_match": true
+      }
+    },
+    "temporal_causality": {
+      "PRED_GATE3_EVO_prereg_utc": "2026-12-03T09:32:40Z",
+      "evo_results_mtime_utc": "2026-12-03T10:23:35Z",
+      "evo_delta_seconds_after_prereg": 3055,
+      "evo_strictly_after_prereg": true,
+      "PRED_GATE3_NEURAL_prereg_utc": "2026-12-03T09:32:40Z",
+      "neural_results_mtime_utc": "2026-12-04T00:03:10Z",
+      "neural_delta_seconds_after_prereg": 52230,
+      "neural_strictly_after_prereg": true,
+      "all_causal": true
+    },
+    "finiteness_audit": {
+      "evo_non_finite_count": 0,
+      "neural_non_finite_count": 0,
+      "zero_nan_or_inf_verified": true
+    }
+  },
+  "dead_rock_audits": {
+    "evo_memory_trap_results": {
+      "ok": true,
+      "dataset_path": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate3/evo_memory_trap_results.json",
+      "dataset_sha256": "22994cff00e608753049de4d734f0a05df993ce047e866587f5dcc98dd7bcb8b",
+      "tol": 1e-09,
+      "checked_count": 8,
+      "checked_controls": [
+        {
+          "control_id": "ECA:ECA_rule0_const0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "ECA:ECA_rule255_const1",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "KBN:KBN_all0_const",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "KBN:KBN_all1_const",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "TM:TM_write0_dead",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "TM:TM_write1_dead",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "THRESHOLD_NET:TH_zero_weights_dead",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "THRESHOLD_NET:TH_pos_bias_all1_dead",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        }
+      ],
+      "positive_controls_observed": [
+        "ECA:ECA_rule204_identity (kind=positive_control_identity)",
+        "ECA:ECA_rule51_period2_not_spoof (kind=adversarial_spoof)",
+        "KBN:KBN_identity (kind=positive_control_identity)",
+        "KBN:KBN_cheat1_mem_fanout_spoof (kind=adversarial_spoof)",
+        "TM:TM_identity (kind=positive_control_identity)",
+        "THRESHOLD_NET:TH_self_plus1_identity (kind=positive_control_identity)",
+        "THRESHOLD_NET:TH_mem_fanout_spoof (kind=adversarial_spoof)"
+      ],
+      "max_c_step": 0.0,
+      "max_c_mem": 0.0,
+      "max_c_equi": 0.0,
+      "max_leak_bits": 0.0,
+      "violation_count": 0,
+      "violations": []
+    },
+    "neural_gate3_results": {
+      "ok": true,
+      "dataset_path": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate3/neural_gate3_results.json",
+      "dataset_sha256": "8d49ff87db0057a305997bf3f21c638cd67fdae2fd7ce75d62ecc5d70bf58e12",
+      "tol": 1e-09,
+      "checked_count": 9,
+      "checked_controls": [
+        {
+          "control_id": "NEURAL_G3_B1:G3_B1_EXP_N1_dimZ4_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_G3_B2:G3_B2_Mod17_MLP_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_G3_C:G3_C_Elman_dimZ6_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_G3_B1:G3_B1_EXP_N1_dimZ4_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_G3_B2:G3_B2_Mod17_MLP_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_G3_C:G3_C_Elman_dimZ6_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_G3_B1:G3_B1_EXP_N1_dimZ4_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_G3_B2:G3_B2_Mod17_MLP_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        },
+        {
+          "control_id": "NEURAL_G3_C:G3_C_Elman_dimZ6_DeadRock_W0",
+          "c_step": 0.0,
+          "c_mem": 0.0,
+          "c_equi": 0.0,
+          "ok": true
+        }
+      ],
+      "positive_controls_observed": [
+        "NEURAL_G3_B1:G3_B1_Identity_PassThrough (kind=identity)",
+        "NEURAL_G3_B1:G3_B1_Identity_PassThrough (kind=identity)",
+        "NEURAL_G3_B1:G3_B1_Identity_PassThrough (kind=identity)"
+      ],
+      "max_c_step": 0.0,
+      "max_c_mem": 0.0,
+      "max_c_equi": 0.0,
+      "max_leak_bits": 0.0,
+      "violation_count": 0,
+      "violations": []
+    }
+  },
+  "overall_tally": {
+    "total": 62,
+    "pass": 40,
+    "partial": 6,
+    "fail": 16,
+    "strict_pass_rate": 0.6452,
+    "pass_or_partial_rate": 0.7419
+  },
+  "PRED_GATE3_EVO": {
+    "pred_id": "PRED_GATE3_EVO",
+    "prediction_sha256": "2d65864900fe3503a983926a149a4e53cf337545dd2902dd48011a5115dd10e8",
+    "tally": {
+      "total": 34,
+      "pass": 18,
+      "partial": 4,
+      "fail": 12,
+      "strict_pass_rate": 0.5294,
+      "pass_or_partial_rate": 0.6471
+    },
+    "group_tallies": {
+      "MANDATORY_CONTROLS": {
+        "total": 2,
+        "pass": 2,
+        "partial": 0,
+        "fail": 0,
+        "strict_pass_rate": 1.0,
+        "pass_or_partial_rate": 1.0
+      },
+      "CROSS_UNIVERSE_AGGREGATE": {
+        "total": 11,
+        "pass": 6,
+        "partial": 1,
+        "fail": 4,
+        "strict_pass_rate": 0.5455,
+        "pass_or_partial_rate": 0.6364
+      },
+      "UNIVERSE_ECA": {
+        "total": 6,
+        "pass": 4,
+        "partial": 1,
+        "fail": 1,
+        "strict_pass_rate": 0.6667,
+        "pass_or_partial_rate": 0.8333
+      },
+      "UNIVERSE_KBN": {
+        "total": 5,
+        "pass": 2,
+        "partial": 0,
+        "fail": 3,
+        "strict_pass_rate": 0.4,
+        "pass_or_partial_rate": 0.4
+      },
+      "UNIVERSE_TM": {
+        "total": 5,
+        "pass": 2,
+        "partial": 1,
+        "fail": 2,
+        "strict_pass_rate": 0.4,
+        "pass_or_partial_rate": 0.6
+      },
+      "UNIVERSE_THRESHOLD_NET (UNSEEN)": {
+        "total": 5,
+        "pass": 2,
+        "partial": 1,
+        "fail": 2,
+        "strict_pass_rate": 0.4,
+        "pass_or_partial_rate": 0.6
+      }
+    },
+    "checks": [
+      {
+        "check_id": "EVO_ctrl_dead_rock_all_4_universes",
+        "group": "MANDATORY_CONTROLS",
+        "category": "control",
+        "criterion": "All dead-rock controls across all 4 universes obey C_mem, C_step_cond, C_equi <= 1e-9",
+        "predicted": {
+          "C_equi_max": 1e-09,
+          "C_mem_max": 1e-09,
+          "C_step_cond_max": 1e-09,
+          "universes_required": [
+            "ECA",
+            "KBN",
+            "TM",
+            "THRESHOLD_NET"
+          ]
+        },
+        "observed": {
+          "audit_ok": true,
+          "checked_count": 8,
+          "universes_covered": [
+            "ECA",
+            "KBN",
+            "THRESHOLD_NET",
+            "TM"
+          ],
+          "max_c_mem": 0.0,
+          "max_c_step": 0.0,
+          "max_c_equi": 0.0,
+          "max_leak_bits": 0.0,
+          "adversarial_spoofs_max_C_step_cond": 0.0
+        },
+        "status": "PASS",
+        "note": "8 dead rocks (2 per universe) and 3 adversarial spoofs all scored exact 0.0000 bits on C_step_cond."
+      },
+      {
+        "check_id": "EVO_ctrl_identity_or_maximal_latch",
+        "group": "MANDATORY_CONTROLS",
+        "category": "control",
+        "criterion": "Identity / maximal latch positive controls across all 4 universes obey C_mem >= 2.0b and C_step_cond <= 1e-9",
+        "predicted": {
+          "C_mem_min_bits": 2.0,
+          "C_step_cond_max": 1e-09
+        },
+        "observed": [
+          {
+            "universe": "ECA",
+            "label": "ECA_rule204_identity",
+            "c_mem": 3.0,
+            "c_step_cond": 0.0
+          },
+          {
+            "universe": "KBN",
+            "label": "KBN_identity",
+            "c_mem": 3.0,
+            "c_step_cond": 0.0
+          },
+          {
+            "universe": "TM",
+            "label": "TM_identity",
+            "c_mem": 3.0,
+            "c_step_cond": 0.0
+          },
+          {
+            "universe": "THRESHOLD_NET",
+            "label": "TH_self_plus1_identity",
+            "c_mem": 3.0,
+            "c_step_cond": 0.0
+          }
+        ],
+        "status": "PASS",
+        "note": "All 4 identity positive controls scored exact C_mem=3.0000b and C_step_cond=0.0000b."
+      },
+      {
+        "check_id": "EVO_H1_aggregate_P0_gt_P1",
+        "group": "CROSS_UNIVERSE_AGGREGATE",
+        "category": "sub_prediction",
+        "criterion": "H1: hit_rate(P0) > hit_rate(P1) AND faster hitting in >= 3/4 universes on primary control target",
+        "predicted": {
+          "min_universes_pass_threshold": 3,
+          "point_forecast_universes": 4
+        },
+        "observed": {
+          "passed_count": "2/4",
+          "passed_universes": [
+            "ECA",
+            "THRESHOLD_NET"
+          ],
+          "failed_universes_P1_beat_P0": [
+            "KBN",
+            "TM"
+          ],
+          "canonical_3bit_identity_P0_gt_Id": "3/4 (['ECA', 'KBN', 'THRESHOLD_NET'])"
+        },
+        "status": "FAIL",
+        "note": "STRICT MISS ON NATURAL RANDOM P1: P0 > P1 held in only 2/4 universes (ECA +12.5%, p=0.0032; unseen THRESHOLD_NET +15.6%, p=0.0233), strictly below the 3/4 threshold. In KBN (mean init C_mem=0.98b) and TM (2.21b), natural P1 slightly beat P0 (KBN 53.1% vs 48.4%; TM 56.2% vs 48.4%). Caveat: against canonical 3.00b Identity latches, P0 > Identity holds in 3/4 universes (ECA, KBN p=0.0015, THRESHOLD_NET p=0.0107), revealing that KBN's memory trap is depth-gated rather than uniform across shallow natural P1."
+      },
+      {
+        "check_id": "EVO_H1_unseen_THRESHOLD_NET",
+        "group": "CROSS_UNIVERSE_AGGREGATE",
+        "category": "sub_prediction",
+        "criterion": "H1 prospective generalization to brand-new unseen 4th universe (THRESHOLD_NET): P0 > P1 on hit rate and speed",
+        "predicted": {
+          "specifically_predicted_on_unseen_THRESHOLD_NET": true
+        },
+        "observed": {
+          "P0_hit_rate": 0.2812,
+          "P1_hit_rate": 0.125,
+          "delta_hit_rate": 0.1562,
+          "fisher_p_1s": 0.02333,
+          "fisher_p_2s": 0.04666,
+          "P0_mean_steps": 52.219,
+          "P1_mean_steps": 57.109,
+          "steps_mwu_p_1s": 0.0097
+        },
+        "status": "PASS",
+        "note": "Prospective out-of-distribution prediction on unseen THRESHOLD_NET confirmed cleanly: P0 28.1% (18/64) vs P1 12.5% (8/64), +15.6% (Fisher 1s p=0.0233, 2s p=0.0467), and faster hitting (52.22 vs 57.11 steps, MWU 1s p=0.0097)."
+      },
+      {
+        "check_id": "EVO_H1_falsification_trigger",
+        "group": "CROSS_UNIVERSE_AGGREGATE",
+        "category": "falsification_criterion",
+        "criterion": "FALSIFIED if P0 > P1 holds in fewer than 3/4 universes on primary control target (or if P1 strictly beats P0 on BOTH hit_rate and mean/median steps in >= 2/4 universes).",
+        "predicted": "NOT_FALSIFIED (P0 > P1 in >= 3/4 universes AND P1 strictly beats P0 on both hit & steps in < 2/4)",
+        "observed": {
+          "P0_gt_P1_count": "2/4 (['ECA', 'THRESHOLD_NET'])",
+          "P1_strictly_beats_P0_both_count": "2/4 (['KBN', 'TM'])",
+          "falsification_triggered": true
+        },
+        "status": "FAIL",
+        "note": "FALSIFIED AS UNIVERSALLY STATED FOR NATURAL SHALLOW P1: BOTH clauses of the pre-registered falsification trigger fired (only 2/4 universes had P0 > P1, AND P1 strictly beat P0 on BOTH hit rate and mean/median steps in 2/4 universes: KBN and TM). Scope must be narrowed to homogeneously coupled / deep-latch regimes (ECA, THRESHOLD_NET, and 3.00b canonical latches)."
+      },
+      {
+        "check_id": "EVO_H2_aggregate_graph_dist_P0_lt_P1",
+        "group": "CROSS_UNIVERSE_AGGREGATE",
+        "category": "sub_prediction",
+        "criterion": "H2: Mean shortest 1-edit distance d_mean(P0 -> target) < d_mean(P1 -> target) in >= 3/4 universes",
+        "predicted": {
+          "min_universes_pass_threshold": 3
+        },
+        "observed": {
+          "primary_method_pass_count": "3/4",
+          "primary_method_passed": [
+            "ECA",
+            "KBN",
+            "TM"
+          ],
+          "local_1edit_bfs_pass_count": "4/4",
+          "local_1edit_bfs_passed": [
+            "ECA",
+            "KBN",
+            "TM",
+            "THRESHOLD_NET"
+          ],
+          "per_universe_primary_gaps": {
+            "ECA": 1.1111,
+            "KBN": 0.8,
+            "TM": 0.0781,
+            "THRESHOLD_NET": -0.2188
+          },
+          "per_universe_local_bfs_gaps": {
+            "ECA": 1.1111,
+            "KBN": 0.8,
+            "TM": 1.625,
+            "THRESHOLD_NET": 1.2
+          }
+        },
+        "status": "PASS",
+        "note": "Passes >= 3/4 under BOTH Div I's primary distance method (3/4: ECA +1.111, KBN +0.800, TM +0.078 n.s.; fails on THRESHOLD_NET sparse-pool L1 -0.219) and fitness-blind local 1-edit BFS (4/4: ECA +1.111, KBN +0.800, TM +1.625, THRESHOLD_NET +1.200 p=0.0217). Caveat: TM's primary exact-pool gap (+0.078, p=0.347) is negligible."
+      },
+      {
+        "check_id": "EVO_H2_falsification_trigger",
+        "group": "CROSS_UNIVERSE_AGGREGATE",
+        "category": "falsification_criterion",
+        "criterion": "FALSIFIED if d_mean(P0 -> target) >= d_mean(P1 -> target) in >= 2/4 universes.",
+        "predicted": "NOT_FALSIFIED (d_mean(P0 -> target) >= d_mean(P1 -> target) in < 2/4 universes)",
+        "observed": {
+          "primary_method_fail_count": "1/4",
+          "local_bfs_fail_count": "0/4",
+          "falsification_triggered": false
+        },
+        "status": "PASS",
+        "note": "Not falsified (1/4 failed on primary sparse-pool L1 [THRESHOLD_NET]; 0/4 failed on local 1-edit BFS)."
+      },
+      {
+        "check_id": "EVO_H3_aggregate_within_P1_depth_trap",
+        "group": "CROSS_UNIVERSE_AGGREGATE",
+        "category": "sub_prediction",
+        "criterion": "H3: Within P1, Spearman rho(C_mem, hit) <= -0.10 OR rho(C_mem, steps) >= +0.10 OR deep half strictly worse than shallow half in >= 3/4 universes",
+        "predicted": {
+          "spearman_rho_success_max": -0.1,
+          "spearman_rho_steps_min": 0.1,
+          "min_universes_pass_threshold": 3
+        },
+        "observed": {
+          "spearman_threshold_pass_count": "0/4",
+          "deep_worse_both_hit_and_steps_count": "1/4 (['ECA'])",
+          "deep_worse_hit_only_count": "2/4 (['ECA', 'TM'])",
+          "statistically_significant_p05_count": "0/4",
+          "per_universe_rho_hit": {
+            "ECA": -0.0122,
+            "KBN": 0.0103,
+            "TM": -0.0683,
+            "THRESHOLD_NET": 0.0538
+          },
+          "per_universe_rho_steps": {
+            "ECA": 0.0112,
+            "KBN": -0.0385,
+            "TM": -0.0366,
+            "THRESHOLD_NET": -0.0379
+          }
+        },
+        "status": "FAIL",
+        "note": "COMPLETE FALSIFICATION OF WITHIN-NATURAL-P1 LINEAR/RANK SLOPE: 0/4 universes met Spearman rho(C_mem, hit) <= -0.10 or rho(C_mem, steps) >= +0.10 (all |rho| <= 0.068, all two-sided p >= 0.58). Even under the raw non-significant median split, only 1/4 (ECA, p=0.177) had deep worse on both hit rate and steps (2/4 on hit rate alone: ECA & TM, both n.s.). The memory trap is a nonlinear extreme-latch boundary effect (3.00b Identity), NOT a continuous within-P1 slope."
+      },
+      {
+        "check_id": "EVO_H3_falsification_trigger",
+        "group": "CROSS_UNIVERSE_AGGREGATE",
+        "category": "falsification_criterion",
+        "criterion": "FALSIFIED if higher initial C_mem within P1 improves or leaves unaffected escape (fails both Spearman |rho|>=0.10 in predicted sign AND top-half-worse-than-bottom-half) in >= 2/4 universes.",
+        "predicted": "NOT_FALSIFIED (fails both Spearman |rho|>=0.10 and top-half-worse in < 2/4 universes)",
+        "observed": {
+          "fail_count_strict_both_hit_and_steps": "3/4",
+          "fail_count_loose_hit_only": "2/4",
+          "falsification_triggered": true
+        },
+        "status": "FAIL",
+        "note": "FALSIFIED under EVERY reading: 4/4 failed Spearman |rho| >= 0.10; 3/4 failed deep-worse-both; 2/4 (KBN, THRESHOLD_NET) failed even raw point-estimate deep-worse-hit-rate (and 4/4 were statistically null, p >= 0.177)."
+      },
+      {
+        "check_id": "EVO_H4_aggregate_detour_or_memory_erasure",
+        "group": "CROSS_UNIVERSE_AGGREGATE",
+        "category": "sub_prediction",
+        "criterion": "H4: >= 30% of successful P1 -> target trajectories drop C_mem by >= 50% OR visit P0_TRIVIAL BEFORE crossing 0.75b in >= 3/4 universes",
+        "predicted": {
+          "min_fraction_per_universe": 0.3,
+          "predicted_fraction_interval": [
+            0.35,
+            0.95
+          ],
+          "min_universes_pass_threshold": 3
+        },
+        "observed": {
+          "passed_count": "4/4",
+          "passed_universes": [
+            "ECA",
+            "KBN",
+            "TM",
+            "THRESHOLD_NET"
+          ],
+          "drop50_strictly_before_hit": {
+            "ECA": 0.9175,
+            "KBN": 0.8235,
+            "TM": 0.8333,
+            "THRESHOLD_NET": 0.75
+          },
+          "transient_P0_phase_strictly_before_hit": {
+            "ECA": 0.0619,
+            "KBN": 0.3529,
+            "TM": 0.5556,
+            "THRESHOLD_NET": 0.0
+          }
+        },
+        "status": "PASS",
+        "note": "CLEAN 4/4 SWEEP under the strictest 'strictly before hit' timing: 91.8% (ECA), 82.4% (KBN), 83.3% (TM), 75.0% (THRESHOLD_NET) dropped C_mem by >= 50% BEFORE crossing 0.75b (and 87.5%-100.0% by hit). Scientific nuance: memory erasure is universal (4/4), whereas literal P0_TRIVIAL phase passage strictly before hit is substrate-dependent (TM 55.6%, KBN 35.3%, ECA 6.2%, THRESHOLD_NET 0.0%) because trajectories often shed memory via low-C_mem P2 transients."
+      },
+      {
+        "check_id": "EVO_H4_falsification_trigger",
+        "group": "CROSS_UNIVERSE_AGGREGATE",
+        "category": "falsification_criterion",
+        "criterion": "FALSIFIED if < 30% of successful P1 -> target trajectories exhibit >= 50% C_mem drop or transient P0_TRIVIAL passage prior to reaching target in >= 2/4 universes.",
+        "predicted": "NOT_FALSIFIED (< 30% in < 2/4 universes)",
+        "observed": {
+          "below_30pct_count": "0/4",
+          "falsification_triggered": false
+        },
+        "status": "PASS",
+        "note": "Not falsified (0/4 universes below 30%; minimum is 75.0% strictly before hit)."
+      },
+      {
+        "check_id": "EVO_H5_aggregate_causal_rescue_P1_RESET",
+        "group": "CROSS_UNIVERSE_AGGREGATE",
+        "category": "sub_prediction",
+        "criterion": "H5: P1_RESET causally improves hit rate OR reduces hitting steps vs locked P1 in >= 3/4 universes (specifically predicted on unseen THRESHOLD_NET)",
+        "predicted": {
+          "min_universes_pass_threshold": 3,
+          "specifically_predicted_on_unseen_THRESHOLD_NET": true
+        },
+        "observed": {
+          "literal_directional_pass_count": "3/4 (['ECA', 'TM', 'THRESHOLD_NET'])",
+          "per_universe_min_gain_pass_count": "2/4 (['ECA', 'TM'])",
+          "statistically_significant_p05_count": "1/4 (['ECA'])",
+          "online_melt_pass_count": "2/4 (['ECA', 'TM'])",
+          "THRESHOLD_NET_P1_RESET_vs_P1": {
+            "hit_rate": "15.6% (10/64) vs 12.5% (8/64)",
+            "mcnemar_p_1s": 0.39526,
+            "online_melt_hit": "4.7% (3/64)"
+          }
+        },
+        "status": "PARTIAL",
+        "note": "PARTIAL / STATISTICALLY FRAGILE: Literally 3/4 universes satisfy raw directional P1_RESET > P1 (ECA +10.0%, TM +10.9%, THRESHOLD_NET +3.1%; KBN -14.1% FAILS), meeting the nominal 3/4 count. HOWEVER: (a) ONLY 1/4 (ECA, McNemar p=0.0145, steps p=0.0022) is statistically significant at p < 0.05; (b) ONLY 2/4 (ECA, TM) meet per-universe H5_min_gain; (c) on unseen THRESHOLD_NET, P1_RESET (+3.1%, 10/64 vs 8/64, p=0.395) is statistically indistinguishable from noise and P1_RESET_ONLINE_MELT collapses to 4.7% (3/64)."
+      },
+      {
+        "check_id": "EVO_H5_falsification_trigger",
+        "group": "CROSS_UNIVERSE_AGGREGATE",
+        "category": "falsification_criterion",
+        "criterion": "FALSIFIED if P1_RESET fails to improve hit rate and fails to reduce mean/median hitting steps relative to locked P1 in >= 2/4 universes.",
+        "predicted": "NOT_FALSIFIED (P1_RESET fails both hit_rate and mean/median steps in < 2/4 universes)",
+        "observed": {
+          "literal_fail_count": "1/4 (KBN only)",
+          "min_gain_fail_count": "2/4 (KBN, THRESHOLD_NET)",
+          "p05_non_sig_count": "3/4 (KBN, TM, THRESHOLD_NET)",
+          "falsification_triggered_verbatim": false
+        },
+        "status": "PASS",
+        "note": "Verbatim falsification trigger did NOT fire (only 1/4 [KBN] failed directionally on both hit rate and steps). However, causal rescue is ONLY statistically established in ECA (1/4 at p<0.05) and FAILS per-universe effect-size thresholds in 2/4 (KBN, THRESHOLD_NET)."
+      },
+      {
+        "check_id": "EVO_ECA_H1",
+        "group": "UNIVERSE_ECA",
+        "category": "sub_prediction",
+        "criterion": "ECA H1: hit_rate(P0) > hit_rate(P1) AND (delta_hit >= 0.05 OR mean_steps_ratio <= 0.85)",
+        "predicted": {
+          "H1_hit_rate_P0_gt_P1": true,
+          "delta_hit_rate_min": 0.05,
+          "mean_steps_ratio_P0_over_P1_max": 0.85
+        },
+        "observed": {
+          "P0_hit_rate": 0.9333,
+          "P1_hit_rate": 0.8083,
+          "delta_hit_rate": 0.125,
+          "mean_steps_ratio_P0_over_P1": 0.6273,
+          "fisher_p_1s": 0.00315,
+          "steps_mwu_p_1s": 0.0001
+        },
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "check_id": "EVO_ECA_H2",
+        "group": "UNIVERSE_ECA",
+        "category": "sub_prediction",
+        "criterion": "ECA H2: d_mean(P0 -> target) < d_mean(P1 -> target) with gap >= 0.3 edits",
+        "predicted": {
+          "H2_graph_dist_P0_lt_P1": true,
+          "H2_min_mean_distance_gap_edits": 0.3
+        },
+        "observed": {
+          "method": "exact_global_bfs_256_hypercube",
+          "primary_d_mean_P0": 1.3333,
+          "primary_d_mean_P1": 2.4444,
+          "primary_gap_P1_minus_P0": 1.1111,
+          "local_bfs_d_mean_P0": 1.3333,
+          "local_bfs_d_mean_P1": 2.4444,
+          "local_bfs_gap_P1_minus_P0": 1.1111
+        },
+        "status": "PASS",
+        "note": "Method=exact_global_bfs_256_hypercube; gap=+1.111 >= 0.30."
+      },
+      {
+        "check_id": "EVO_ECA_H2_canonical_Rule204_vs_Rule0",
+        "group": "UNIVERSE_ECA",
+        "category": "sub_prediction",
+        "criterion": "ECA H2 canonical anchor: d(Rule 204 -> target) - d(Rule 0 -> target) >= 1.0 edits",
+        "predicted": {
+          "H2_canonical_Rule204_minus_Rule0_gap_min_edits": 1.0
+        },
+        "observed": {
+          "per_rule_exact_gap_emitted_in_div1_json": false,
+          "aggregate_P1_minus_P0_exact_bfs_gap": 1.1111,
+          "Rule204_EA_mean_steps_vs_P0": {
+            "P0_mean_steps": 8.008,
+            "Rule204_mean_steps": 13.0,
+            "mwu_p_1s": 0.0001
+          }
+        },
+        "status": "PARTIAL",
+        "note": "Div I did not emit individual per-rule distances (Rule 204 vs Rule 0) in evo_memory_trap_results.json; aggregate exact BFS gap across all P1 vs P0 rules is +1.111 >= 1.0 (p=0.0001) and Rule 204 EA hitting time is +4.99 steps slower than P0 (13.00 vs 8.01, MWU p=0.0001)."
+      },
+      {
+        "check_id": "EVO_ECA_H3",
+        "group": "UNIVERSE_ECA",
+        "category": "sub_prediction",
+        "criterion": "ECA H3: Within-P1 Spearman rho(init_C_mem, hit_success) <= -0.1",
+        "predicted": {
+          "H3_within_P1_Cmem_trap_monotone": true,
+          "H3_spearman_rho_success_max": -0.1
+        },
+        "observed": {
+          "rho_hit": -0.0122,
+          "rho_hit_p_2s": 0.892,
+          "rho_steps": 0.0112,
+          "shallow_hit_rate": 0.85,
+          "deep_hit_rate": 0.7667,
+          "shallow_mean_steps": 12.333,
+          "deep_mean_steps": 13.2
+        },
+        "status": "FAIL",
+        "note": "GENUINE MISS: Flat/null within-natural-P1 rank correlation (rho_hit=-0.0122, p_2s=0.8920; rho_steps=+0.0112)."
+      },
+      {
+        "check_id": "EVO_ECA_H4",
+        "group": "UNIVERSE_ECA",
+        "category": "sub_prediction",
+        "criterion": "ECA H4: Memory-erasure detour fraction >= 0.3 and in [0.4, 0.95] strictly before hit",
+        "predicted": {
+          "H4_detour_erasure_fraction_min": 0.3,
+          "H4_predicted_detour_interval": [
+            0.4,
+            0.95
+          ]
+        },
+        "observed": {
+          "n_successful_p1_runs": 97,
+          "frac_drop50_strictly_before_hit": 0.9175,
+          "frac_drop50_at_or_before_hit": 1.0,
+          "frac_transient_P0_phase_strictly_before_hit": 0.0619,
+          "frac_transient_low_Cmem_le005_strictly_before_hit": 0.7835
+        },
+        "status": "PASS",
+        "note": "89/97 (91.8%) erased >=50% C_mem strictly before crossing 0.75b (formal P0_TRIVIAL passage: 6.2%)."
+      },
+      {
+        "check_id": "EVO_ECA_H5",
+        "group": "UNIVERSE_ECA",
+        "category": "sub_prediction",
+        "criterion": "ECA H5: P1_RESET beats P1 with delta_hit >= 0.05 OR mean_steps_ratio <= 0.9",
+        "predicted": {
+          "H5_P1_RESET_beats_P1": true,
+          "delta_hit_rate_min": 0.05,
+          "mean_steps_ratio_reset_over_P1_max": 0.9
+        },
+        "observed": {
+          "P1_hit_rate": 0.8083,
+          "P1_RESET_hit_rate": 0.9083,
+          "delta_hit_rate": 0.1,
+          "mean_steps_ratio_reset_over_P1": 0.7963,
+          "paired_mcnemar_p_1s": 0.01448,
+          "paired_steps_perm_p_1s": 0.0022,
+          "P1_RESET_ONLINE_MELT_hit_rate": 0.85
+        },
+        "status": "PASS",
+        "note": "Statistically significant causal rescue (McNemar 1s p=0.0145, paired steps p=0.0022)."
+      },
+      {
+        "check_id": "EVO_KBN_H1",
+        "group": "UNIVERSE_KBN",
+        "category": "sub_prediction",
+        "criterion": "KBN H1: hit_rate(P0) > hit_rate(P1) AND (delta_hit >= 0.05 OR mean_steps_ratio <= 0.85)",
+        "predicted": {
+          "H1_hit_rate_P0_gt_P1": true,
+          "delta_hit_rate_min": 0.05,
+          "mean_steps_ratio_P0_over_P1_max": 0.85
+        },
+        "observed": {
+          "P0_hit_rate": 0.4844,
+          "P1_hit_rate": 0.5312,
+          "delta_hit_rate": -0.0469,
+          "mean_steps_ratio_P0_over_P1": 1.0118,
+          "fisher_p_1s": 0.7602,
+          "steps_mwu_p_1s": 0.56784
+        },
+        "status": "FAIL",
+        "note": "GENUINE MISS: Natural shallow P1 (mean init C_mem=0.978b) beat P0 (53.1% vs 48.4%). Same-wiring paired control n=40 was +2.5% (55.0% vs 52.5%, p=0.50). Only canonical 3.00b Identity showed a strong trap (12.5% vs 48.4%, p=0.0015)."
+      },
+      {
+        "check_id": "EVO_KBN_H2",
+        "group": "UNIVERSE_KBN",
+        "category": "sub_prediction",
+        "criterion": "KBN H2: d_mean(P0 -> target) < d_mean(P1 -> target) with gap >= 0.3 edits",
+        "predicted": {
+          "H2_graph_dist_P0_lt_P1": true,
+          "H2_min_mean_distance_gap_edits": 0.3
+        },
+        "observed": {
+          "method": "fitness_blind_1edit_local_bfs_and_4x10_walks_40_per_arm",
+          "primary_d_mean_P0": 10.025,
+          "primary_d_mean_P1": 10.825,
+          "primary_gap_P1_minus_P0": 0.8,
+          "local_bfs_d_mean_P0": 10.025,
+          "local_bfs_d_mean_P1": 10.825,
+          "local_bfs_gap_P1_minus_P0": 0.8
+        },
+        "status": "PASS",
+        "note": "Method=fitness_blind_1edit_local_bfs_and_4x10_walks_40_per_arm; gap=+0.800 >= 0.30."
+      },
+      {
+        "check_id": "EVO_KBN_H3",
+        "group": "UNIVERSE_KBN",
+        "category": "sub_prediction",
+        "criterion": "KBN H3: Within-P1 Spearman rho(init_C_mem, hit_success) <= -0.1",
+        "predicted": {
+          "H3_within_P1_Cmem_trap_monotone": true,
+          "H3_spearman_rho_success_max": -0.1
+        },
+        "observed": {
+          "rho_hit": 0.0103,
+          "rho_hit_p_2s": 0.939,
+          "rho_steps": -0.0385,
+          "shallow_hit_rate": 0.5,
+          "deep_hit_rate": 0.5625,
+          "shallow_mean_steps": 47.812,
+          "deep_mean_steps": 42.406
+        },
+        "status": "FAIL",
+        "note": "GENUINE MISS: Flat/null within-natural-P1 rank correlation (rho_hit=+0.0103, p_2s=0.9390; rho_steps=-0.0385)."
+      },
+      {
+        "check_id": "EVO_KBN_H4",
+        "group": "UNIVERSE_KBN",
+        "category": "sub_prediction",
+        "criterion": "KBN H4: Memory-erasure detour fraction >= 0.3 and in [0.35, 0.9] strictly before hit",
+        "predicted": {
+          "H4_detour_erasure_fraction_min": 0.3,
+          "H4_predicted_detour_interval": [
+            0.35,
+            0.9
+          ]
+        },
+        "observed": {
+          "n_successful_p1_runs": 34,
+          "frac_drop50_strictly_before_hit": 0.8235,
+          "frac_drop50_at_or_before_hit": 0.9412,
+          "frac_transient_P0_phase_strictly_before_hit": 0.3529,
+          "frac_transient_low_Cmem_le005_strictly_before_hit": 0.7353
+        },
+        "status": "PASS",
+        "note": "28/34 (82.4%) erased >=50% C_mem strictly before crossing 0.75b (formal P0_TRIVIAL passage: 35.3%)."
+      },
+      {
+        "check_id": "EVO_KBN_H5",
+        "group": "UNIVERSE_KBN",
+        "category": "sub_prediction",
+        "criterion": "KBN H5: P1_RESET beats P1 with delta_hit >= 0.05 OR mean_steps_ratio <= 0.9",
+        "predicted": {
+          "H5_P1_RESET_beats_P1": true,
+          "delta_hit_rate_min": 0.05,
+          "mean_steps_ratio_reset_over_P1_max": 0.9
+        },
+        "observed": {
+          "P1_hit_rate": 0.5312,
+          "P1_RESET_hit_rate": 0.3906,
+          "delta_hit_rate": -0.1406,
+          "mean_steps_ratio_reset_over_P1": 1.0634,
+          "paired_mcnemar_p_1s": 0.97388,
+          "paired_steps_perm_p_1s": 0.83162,
+          "P1_RESET_ONLINE_MELT_hit_rate": 0.4531
+        },
+        "status": "FAIL",
+        "note": "GENUINE MISS: P1_RESET actively hurt performance (-14.1% hit rate, slower steps)."
+      },
+      {
+        "check_id": "EVO_TM_H1",
+        "group": "UNIVERSE_TM",
+        "category": "sub_prediction",
+        "criterion": "TM H1: hit_rate(P0) > hit_rate(P1) AND (delta_hit >= 0.05 OR mean_steps_ratio <= 0.85)",
+        "predicted": {
+          "H1_hit_rate_P0_gt_P1": true,
+          "delta_hit_rate_min": 0.05,
+          "mean_steps_ratio_P0_over_P1_max": 0.85
+        },
+        "observed": {
+          "P0_hit_rate": 0.4844,
+          "P1_hit_rate": 0.5625,
+          "delta_hit_rate": -0.0781,
+          "mean_steps_ratio_P0_over_P1": 1.1149,
+          "fisher_p_1s": 0.85585,
+          "steps_mwu_p_1s": 0.85851
+        },
+        "status": "FAIL",
+        "note": "GENUINE MISS: Natural P1 (mean init C_mem=2.215b) beat P0 (56.2% vs 48.4%, 36.30 vs 40.47 steps). Even canonical 3.00b Identity (50.0%) slightly exceeded P0 (48.4%)."
+      },
+      {
+        "check_id": "EVO_TM_H2",
+        "group": "UNIVERSE_TM",
+        "category": "sub_prediction",
+        "criterion": "TM H2: d_mean(P0 -> target) < d_mean(P1 -> target) with gap >= 0.3 edits",
+        "predicted": {
+          "H2_graph_dist_P0_lt_P1": true,
+          "H2_min_mean_distance_gap_edits": 0.3
+        },
+        "observed": {
+          "method": "exact_1field_hamming_to_target_pool_PLUS_fitness_blind_1edit_bfs_40_per_arm",
+          "primary_d_mean_P0": 4.1719,
+          "primary_d_mean_P1": 4.25,
+          "primary_gap_P1_minus_P0": 0.0781,
+          "local_bfs_d_mean_P0": 6.3,
+          "local_bfs_d_mean_P1": 7.925,
+          "local_bfs_gap_P1_minus_P0": 1.625
+        },
+        "status": "PARTIAL",
+        "note": "METRIC SPLIT: Fails on Div I's primary exact-pool distance (gap=+0.0781 < 0.30), but PASSES on fitness-blind local 1-edit BFS (gap=+1.625 >= 0.30)."
+      },
+      {
+        "check_id": "EVO_TM_H3",
+        "group": "UNIVERSE_TM",
+        "category": "sub_prediction",
+        "criterion": "TM H3: Within-P1 Spearman rho(init_C_mem, hit_success) <= -0.1",
+        "predicted": {
+          "H3_within_P1_Cmem_trap_monotone": true,
+          "H3_spearman_rho_success_max": -0.1
+        },
+        "observed": {
+          "rho_hit": -0.0683,
+          "rho_hit_p_2s": 0.5837,
+          "rho_steps": -0.0366,
+          "shallow_hit_rate": 0.5938,
+          "deep_hit_rate": 0.5312,
+          "shallow_mean_steps": 36.594,
+          "deep_mean_steps": 36.0
+        },
+        "status": "FAIL",
+        "note": "GENUINE MISS: Flat/null within-natural-P1 rank correlation (rho_hit=-0.0683, p_2s=0.5837; rho_steps=-0.0366)."
+      },
+      {
+        "check_id": "EVO_TM_H4",
+        "group": "UNIVERSE_TM",
+        "category": "sub_prediction",
+        "criterion": "TM H4: Memory-erasure detour fraction >= 0.3 and in [0.4, 0.95] strictly before hit",
+        "predicted": {
+          "H4_detour_erasure_fraction_min": 0.3,
+          "H4_predicted_detour_interval": [
+            0.4,
+            0.95
+          ]
+        },
+        "observed": {
+          "n_successful_p1_runs": 36,
+          "frac_drop50_strictly_before_hit": 0.8333,
+          "frac_drop50_at_or_before_hit": 1.0,
+          "frac_transient_P0_phase_strictly_before_hit": 0.5556,
+          "frac_transient_low_Cmem_le005_strictly_before_hit": 0.6944
+        },
+        "status": "PASS",
+        "note": "30/36 (83.3%) erased >=50% C_mem strictly before crossing 0.75b (formal P0_TRIVIAL passage: 55.6%)."
+      },
+      {
+        "check_id": "EVO_TM_H5",
+        "group": "UNIVERSE_TM",
+        "category": "sub_prediction",
+        "criterion": "TM H5: P1_RESET beats P1 with delta_hit >= 0.05 OR mean_steps_ratio <= 0.9",
+        "predicted": {
+          "H5_P1_RESET_beats_P1": true,
+          "delta_hit_rate_min": 0.05,
+          "mean_steps_ratio_reset_over_P1_max": 0.9
+        },
+        "observed": {
+          "P1_hit_rate": 0.5625,
+          "P1_RESET_hit_rate": 0.6719,
+          "delta_hit_rate": 0.1094,
+          "mean_steps_ratio_reset_over_P1": 0.9393,
+          "paired_mcnemar_p_1s": 0.1481,
+          "paired_steps_perm_p_1s": 0.30947,
+          "P1_RESET_ONLINE_MELT_hit_rate": 0.6406
+        },
+        "status": "PASS",
+        "note": "Meets delta_hit_rate >= +0.05 (+10.94%), though steps ratio 0.9393 > 0.90 and statistically non-significant (McNemar 1s p=0.1481, steps p=0.3095)."
+      },
+      {
+        "check_id": "EVO_THRESHOLD_NET_H1",
+        "group": "UNIVERSE_THRESHOLD_NET (UNSEEN)",
+        "category": "sub_prediction",
+        "criterion": "THRESHOLD_NET H1: hit_rate(P0) > hit_rate(P1) AND (delta_hit >= 0.1 OR mean_steps_ratio <= 0.8)",
+        "predicted": {
+          "H1_hit_rate_P0_gt_P1": true,
+          "delta_hit_rate_min": 0.1,
+          "mean_steps_ratio_P0_over_P1_max": 0.8
+        },
+        "observed": {
+          "P0_hit_rate": 0.2812,
+          "P1_hit_rate": 0.125,
+          "delta_hit_rate": 0.1562,
+          "mean_steps_ratio_P0_over_P1": 0.9144,
+          "fisher_p_1s": 0.02333,
+          "steps_mwu_p_1s": 0.0097
+        },
+        "status": "PASS",
+        "note": "Passes via delta_hit_rate (+15.62% >= +10.0%, Fisher 1s p=0.0233) and faster mean steps (52.22 vs 57.11, MWU 1s p=0.0097); note steps ratio 0.9144 > 0.80 due to B=60 censoring."
+      },
+      {
+        "check_id": "EVO_THRESHOLD_NET_H2",
+        "group": "UNIVERSE_THRESHOLD_NET (UNSEEN)",
+        "category": "sub_prediction",
+        "criterion": "THRESHOLD_NET H2: d_mean(P0 -> target) < d_mean(P1 -> target) with gap >= 1.0 edits",
+        "predicted": {
+          "H2_graph_dist_P0_lt_P1": true,
+          "H2_min_mean_distance_gap_edits": 1.0
+        },
+        "observed": {
+          "method": "exact_L1_edit_distance_to_target_pool_PLUS_fitness_blind_1edit_bfs_40_per_arm",
+          "primary_d_mean_P0": 29.6562,
+          "primary_d_mean_P1": 29.4375,
+          "primary_gap_P1_minus_P0": -0.2188,
+          "local_bfs_d_mean_P0": 9.625,
+          "local_bfs_d_mean_P1": 10.825,
+          "local_bfs_gap_P1_minus_P0": 1.2
+        },
+        "status": "PARTIAL",
+        "note": "METRIC SPLIT: Fails on Div I's primary exact-pool distance (gap=-0.2188 < 1.00), but PASSES on fitness-blind local 1-edit BFS (gap=+1.200 >= 1.00)."
+      },
+      {
+        "check_id": "EVO_THRESHOLD_NET_H3",
+        "group": "UNIVERSE_THRESHOLD_NET (UNSEEN)",
+        "category": "sub_prediction",
+        "criterion": "THRESHOLD_NET H3: Within-P1 Spearman rho(init_C_mem, hit_success) <= -0.15",
+        "predicted": {
+          "H3_within_P1_Cmem_trap_monotone": true,
+          "H3_spearman_rho_success_max": -0.15
+        },
+        "observed": {
+          "rho_hit": 0.0538,
+          "rho_hit_p_2s": 0.6762,
+          "rho_steps": -0.0379,
+          "shallow_hit_rate": 0.125,
+          "deep_hit_rate": 0.125,
+          "shallow_mean_steps": 56.125,
+          "deep_mean_steps": 58.094
+        },
+        "status": "FAIL",
+        "note": "GENUINE MISS: Flat/null within-natural-P1 rank correlation (rho_hit=+0.0538, p_2s=0.6762; rho_steps=-0.0379)."
+      },
+      {
+        "check_id": "EVO_THRESHOLD_NET_H4",
+        "group": "UNIVERSE_THRESHOLD_NET (UNSEEN)",
+        "category": "sub_prediction",
+        "criterion": "THRESHOLD_NET H4: Memory-erasure detour fraction >= 0.35 and in [0.45, 0.98] strictly before hit",
+        "predicted": {
+          "H4_detour_erasure_fraction_min": 0.35,
+          "H4_predicted_detour_interval": [
+            0.45,
+            0.98
+          ]
+        },
+        "observed": {
+          "n_successful_p1_runs": 8,
+          "frac_drop50_strictly_before_hit": 0.75,
+          "frac_drop50_at_or_before_hit": 0.875,
+          "frac_transient_P0_phase_strictly_before_hit": 0.0,
+          "frac_transient_low_Cmem_le005_strictly_before_hit": 0.5
+        },
+        "status": "PASS",
+        "note": "6/8 (75.0%) erased >=50% C_mem strictly before crossing 0.75b (formal P0_TRIVIAL passage: 0.0%)."
+      },
+      {
+        "check_id": "EVO_THRESHOLD_NET_H5",
+        "group": "UNIVERSE_THRESHOLD_NET (UNSEEN)",
+        "category": "sub_prediction",
+        "criterion": "THRESHOLD_NET H5: P1_RESET beats P1 with delta_hit >= 0.1 OR mean_steps_ratio <= 0.85",
+        "predicted": {
+          "H5_P1_RESET_beats_P1": true,
+          "delta_hit_rate_min": 0.1,
+          "mean_steps_ratio_reset_over_P1_max": 0.85
+        },
+        "observed": {
+          "P1_hit_rate": 0.125,
+          "P1_RESET_hit_rate": 0.1562,
+          "delta_hit_rate": 0.0312,
+          "mean_steps_ratio_reset_over_P1": 0.9789,
+          "paired_mcnemar_p_1s": 0.39526,
+          "paired_steps_perm_p_1s": 0.23048,
+          "P1_RESET_ONLINE_MELT_hit_rate": 0.0469
+        },
+        "status": "FAIL",
+        "note": "GENUINE MISS ON UNSEEN THRESHOLD_NET: +3.12% (10/64 vs 8/64) fails delta_hit >= +0.10, steps ratio 0.9789 fails <= 0.85, McNemar p=0.3953 (noise), and P1_RESET_ONLINE_MELT collapsed to 4.7% (3/64)."
+      }
+    ]
+  },
+  "PRED_GATE3_NEURAL": {
+    "pred_id": "PRED_GATE3_NEURAL",
+    "prediction_sha256": "b4a54a677e83eda196b0174eb3aaa8e5c1a8dfc6df4bdd5f702cdae554db6585",
+    "tally": {
+      "total": 28,
+      "pass": 22,
+      "partial": 2,
+      "fail": 4,
+      "strict_pass_rate": 0.7857,
+      "pass_or_partial_rate": 0.8571
+    },
+    "group_tallies": {
+      "MANDATORY_CONTROLS": {
+        "total": 2,
+        "pass": 2,
+        "partial": 0,
+        "fail": 0,
+        "strict_pass_rate": 1.0,
+        "pass_or_partial_rate": 1.0
+      },
+      "G3_B1": {
+        "total": 10,
+        "pass": 9,
+        "partial": 1,
+        "fail": 0,
+        "strict_pass_rate": 0.9,
+        "pass_or_partial_rate": 1.0
+      },
+      "G3_B2": {
+        "total": 9,
+        "pass": 8,
+        "partial": 0,
+        "fail": 1,
+        "strict_pass_rate": 0.8889,
+        "pass_or_partial_rate": 0.8889
+      },
+      "G3_C": {
+        "total": 7,
+        "pass": 3,
+        "partial": 1,
+        "fail": 3,
+        "strict_pass_rate": 0.4286,
+        "pass_or_partial_rate": 0.5714
+      }
+    },
+    "checks": [
+      {
+        "check_id": "NEU_ctrl_dead_rock_all_tests",
+        "group": "MANDATORY_CONTROLS",
+        "category": "control",
+        "criterion": "All zero-weight neural dead-rock controls across G3_B1, G3_B2, G3_C obey exact 0.000 bits (<= 1e-9)",
+        "predicted": {
+          "C_mem_max": 1e-09,
+          "C_step_cond_max": 1e-09,
+          "I_D_Z_given_Ydist_max": 1e-09,
+          "W_init": 0.0,
+          "all_per_neuron_I_D_Zj_given_Ydist_max": 1e-09,
+          "exact_zero_bits_required": true
+        },
+        "observed": {
+          "audit_ok": true,
+          "checked_count": 9,
+          "unique_dead_rocks": 3,
+          "max_c_mem": 0.0,
+          "max_c_step": 0.0,
+          "max_c_equi": 0.0,
+          "max_leak_bits": 0.0,
+          "G3_B1_identity_control": {
+            "C_mem": 3.0,
+            "C_step_cond": 0.0
+          }
+        },
+        "status": "PASS",
+        "note": "3 unique W=0 dead-rock controls (9 nested records audited by oracle_bus.audit_dead_rocks) all scored exact 0.000 bits; G3_B1 Identity PassThrough scored exact C_mem=3.000b, C_step_cond=0.000b."
+      },
+      {
+        "check_id": "NEU_C4_dead_rock_zero_weight_control",
+        "group": "MANDATORY_CONTROLS",
+        "category": "control",
+        "criterion": "G3_C C4: W=0 Elman dim_Z=6 dead-rock control scores exact 0.000b on C_mem, C_step_cond, I(D;Z|Y), and all 6 per-neuron s_j",
+        "predicted": {
+          "C_mem_exact": 0.0,
+          "C_step_cond_exact": 0.0,
+          "I_D_Z_given_Ydist_exact": 0.0,
+          "all_6_neuron_I_D_Zj_given_Ydist_exact": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tol_max": 1e-09
+        },
+        "observed": {
+          "C_mem": 0.0,
+          "C_step_cond": 0.0,
+          "I_D_Z_given_Ydist": 0.0,
+          "max_s_j_fixed_bin": 0.0,
+          "max_m_j_fixed_bin": 0.0,
+          "max_s_j_quantile_bin": 0.0,
+          "max_m_j_quantile_bin": 0.0
+        },
+        "status": "PASS",
+        "note": "Exact 0.000b across all aggregate and per-neuron conditional Ashby/memory scores."
+      },
+      {
+        "check_id": "G3_B1_protocol_pretrained_P1_C_mem_min",
+        "group": "G3_B1",
+        "category": "sub_prediction",
+        "criterion": "G3_B1 protocol check: Pretrained INIT_P1 checkpoints start with C_mem >= 2.50 bits",
+        "predicted": {
+          "pretrained_P1_C_mem_min_bits": 2.5
+        },
+        "observed": {
+          "mean_init_C_mem_same": 2.6613,
+          "mean_init_C_mem_kick": 2.3532,
+          "seeds_ge_2_5_bits": "13/15",
+          "min_init_C_mem_same": 0.5205,
+          "strict13_sensitivity_medians": {
+            "INIT_P0": 30,
+            "INIT_P1": 160,
+            "INIT_P1_WD": 110
+          }
+        },
+        "status": "PARTIAL",
+        "note": "Mean initial C_mem = 2.6613b >= 2.50b and 13/15 seeds met >= 2.50b (9 at exact 3.000b), but 2/15 seeds (seed 1=0.5205b, seed 12=1.0000b) under-converged during pretraining. Sensitivity check on strict 13/15 seeds yields identical medians (30 vs 160 vs 110 epochs)."
+      },
+      {
+        "check_id": "G3_B1_1_speed_and_hit_rate",
+        "group": "G3_B1",
+        "category": "sub_prediction",
+        "criterion": "B1.1: INIT_P0 beats INIT_P1 on median epochs (ratio <= 0.75) and hit rate (>=)",
+        "predicted": {
+          "median_epochs_INIT_P0_lt_INIT_P1": true,
+          "median_epochs_ratio_P0_over_P1_max": 0.75,
+          "hit_rate_INIT_P0_ge_INIT_P1": true
+        },
+        "observed": {
+          "INIT_P0_median_epochs": 30.0,
+          "INIT_P1_median_epochs": 160.0,
+          "median_ratio_P0_over_P1": 0.1875,
+          "mean_epochs_diff_P0_minus_P1": -126.0,
+          "epochs_perm_p_less": 0.0001,
+          "INIT_P0_hit_rate_1_5": 1.0,
+          "INIT_P1_hit_rate_1_5": 0.8
+        },
+        "status": "PASS",
+        "note": "5.3x faster median convergence (30 vs 160 epochs, p=0.0001) and 100% vs 80% hit rate."
+      },
+      {
+        "check_id": "G3_B1_1_early_epoch_control_gap",
+        "group": "G3_B1",
+        "category": "sub_prediction",
+        "criterion": "B1.1: Early-epoch C_step_cond(INIT_P0) - C_step_cond(INIT_P1) >= +0.30b with permutation p <= 0.05",
+        "predicted": {
+          "min_bits": 0.3,
+          "p_max": 0.05
+        },
+        "observed": {
+          "ep40_diff_bits": 2.0247,
+          "ep40_p_greater": 0.0001,
+          "ep80_diff_bits": 1.9061,
+          "ep80_p_greater": 0.0001,
+          "ep120_diff_bits": 1.6744
+        },
+        "status": "PASS",
+        "note": "Massive early-epoch gap (+2.025b at ep40, +1.906b at ep80, both p=0.0001)."
+      },
+      {
+        "check_id": "G3_B1_1_falsification_trigger",
+        "group": "G3_B1",
+        "category": "falsification_criterion",
+        "criterion": "FALSIFIED if INIT_P1 (wd=0) reaches C_step_cond >= 1.5b in fewer or equal median epochs than INIT_P0 AND achieves equal or higher hit rate.",
+        "predicted": "NOT_FALSIFIED",
+        "observed": {
+          "falsification_triggered": false,
+          "med_P1": 160.0,
+          "med_P0": 30.0
+        },
+        "status": "PASS",
+        "note": "Not falsified (INIT_P1 strictly slower 160 vs 30 and lower hit rate 80% vs 100%)."
+      },
+      {
+        "check_id": "G3_B1_2_same_schedule_simplex_ceiling",
+        "group": "G3_B1",
+        "category": "sub_prediction",
+        "criterion": "B1.2: Zero same-schedule simplex violations above 3.15 bits across all 45 RNN trajectories",
+        "predicted": {
+          "max_sum_bits": 3.15,
+          "zero_violations": true
+        },
+        "observed": {
+          "global_max_same_schedule_sum": 3.0,
+          "simplex_le_3_15_verified": true
+        },
+        "status": "PASS",
+        "note": "Exact global maximum C_mem + C_step_cond = 3.0000b <= 3.15b across all 45 runs and all epochs."
+      },
+      {
+        "check_id": "G3_B1_2_mandatory_C_mem_collapse_and_interval",
+        "group": "G3_B1",
+        "category": "sub_prediction",
+        "criterion": "B1.2: >= 70% of escaping INIT_P1 seeds drop C_mem by >= 50% before/at crossing 1.5b AND mean C_mem at crossing in [0.0, 1.25]",
+        "predicted": {
+          "min_fraction": 0.7,
+          "mean_C_mem_at_crossing_interval": [
+            0.0,
+            1.25
+          ]
+        },
+        "observed": {
+          "INIT_P1_collapsed_frac": "12/12 (1.0000)",
+          "INIT_P1_mean_C_mem_at_crossing": 0.6135,
+          "INIT_P1_WD_collapsed_frac": "13/15 (0.8667)",
+          "combined_collapsed_frac": "25/27 (0.9259)",
+          "combined_mean_C_mem_at_crossing": 0.6003
+        },
+        "status": "PASS",
+        "note": "100.0% (12/12) of escaping INIT_P1 seeds and 92.6% (25/27) combined collapsed C_mem >= 50% (mean 0.600b at crossing)."
+      },
+      {
+        "check_id": "G3_B1_2_falsification_trigger",
+        "group": "G3_B1",
+        "category": "falsification_criterion",
+        "criterion": "FALSIFIED if < 50% of escaping INIT_P1 seeds drop C_mem by >= 50% prior to or at crossing C_step_cond >= 1.5b, OR if any seed violates same-schedule C_mem + C_step_cond > 3.15b.",
+        "predicted": "NOT_FALSIFIED",
+        "observed": {
+          "INIT_P1_drop_frac": 1.0,
+          "global_max_sum": 3.0,
+          "falsification_triggered": false
+        },
+        "status": "PASS",
+        "note": "Not falsified (100% INIT_P1 collapse >= 50%, 0 simplex violations)."
+      },
+      {
+        "check_id": "G3_B1_3_causal_WD_rescue_speed_and_hit_rate",
+        "group": "G3_B1",
+        "category": "sub_prediction",
+        "criterion": "B1.3: INIT_P1_WD beats INIT_P1 with median/mean epochs ratio <= 0.85 OR hit-rate gain >= +0.10",
+        "predicted": {
+          "epochs_ratio_max": 0.85,
+          "or_hit_rate_gain_min": 0.1
+        },
+        "observed": {
+          "med_epochs_WD_vs_noWD": "110.0 vs 160.0 (ratio=0.6875)",
+          "mean_epochs_WD_vs_noWD": "96.0 vs 158.0 (ratio=0.6076)",
+          "epochs_perm_p_less": 0.0001,
+          "hit_rate_gain_1_5": 0.2,
+          "hit_rate_gain_2_0": 0.3333
+        },
+        "status": "PASS",
+        "note": "Passes ALL THREE criteria simultaneously: median ratio 0.6875 <= 0.85, mean ratio 0.6076 <= 0.85 (p=0.0001), and hit-rate gain +20.0% >= +10.0% (+33.3% at 2.0b)."
+      },
+      {
+        "check_id": "G3_B1_3_WD_mechanistic_signatures",
+        "group": "G3_B1",
+        "category": "sub_prediction",
+        "criterion": "B1.3 mechanistic: faster C_mem erasure under WD AND lower transition weight norm under WD",
+        "predicted": {
+          "faster_C_mem_erasure_under_WD": true,
+          "lower_transition_weight_norm_under_WD": true
+        },
+        "observed": {
+          "mean_weight_norm_at_crossing_WD_vs_noWD": [
+            3.171,
+            5.4955
+          ],
+          "mean_final_weight_norm_WD_vs_noWD": [
+            2.6334,
+            5.977
+          ],
+          "final_weight_norm_perm_p_less": 0.0001,
+          "mean_ep_to_Cmem_le_0_5b_WD_vs_noWD": [
+            98,
+            158
+          ],
+          "mean_Cmem_ep80_ep120_final_WD_vs_noWD": {
+            "WD": [
+              0.8928,
+              0.3864,
+              0.0139
+            ],
+            "noWD": [
+              1.0273,
+              0.8318,
+              0.3101
+            ]
+          },
+          "note_initial_ep_to_50pct_dip_WD_vs_noWD": [
+            64,
+            62
+          ]
+        },
+        "status": "PASS",
+        "note": "Transition weight norm is dramatically lower under WD (3.171 vs 5.496 at crossing; final 2.633 vs 5.977, p=0.0001), and deep C_mem erasure (<= 0.5b) is 60 epochs faster (98.0 vs 158.0 ep; ep120 C_mem 0.386 vs 0.832; final 0.014 vs 0.310). Subtle nuance: initial 50%-dip epoch is nearly tied (64.0 vs 62.0 ep; median both 50)."
+      },
+      {
+        "check_id": "G3_B1_3_falsification_trigger",
+        "group": "G3_B1",
+        "category": "falsification_criterion",
+        "criterion": "FALSIFIED if INIT_P1_WD is slower (higher/equal median AND mean epochs) AND has lower/equal hit rate than INIT_P1 (wd=0).",
+        "predicted": "NOT_FALSIFIED",
+        "observed": {
+          "falsification_triggered": false
+        },
+        "status": "PASS",
+        "note": "Not falsified (INIT_P1_WD strictly faster on both median and mean and higher hit rate)."
+      },
+      {
+        "check_id": "G3_B2_1_wd0_memorization_and_no_generalization",
+        "group": "G3_B2",
+        "category": "sub_prediction",
+        "criterion": "B2.1: wd=0 memorizes train in [0.95, 1.0] while locked out of test in [0.0, 0.35]",
+        "predicted": {
+          "final_train_acc_interval": [
+            0.95,
+            1.0
+          ],
+          "final_test_acc_interval": [
+            0.0,
+            0.35
+          ]
+        },
+        "observed": {
+          "primary_z2_train_acc": 1.0,
+          "primary_z2_test_acc": 0.054,
+          "companion_relu_train_acc": 1.0,
+          "companion_relu_test_acc": 0.0391
+        },
+        "status": "PASS",
+        "note": "WD_0 memorized 100.0% train and stayed trapped at 5.4% test (ReLU companion: 100.0% train, 3.9% test)."
+      },
+      {
+        "check_id": "G3_B2_1_wd0_no_norm_pullback_and_low_fourier",
+        "group": "G3_B2",
+        "category": "sub_prediction",
+        "criterion": "B2.1: wd=0 has norm_final/norm@tr95 >= 0.95 AND Fourier periodicity lower than wd>0 by >= 0.20",
+        "predicted": {
+          "norm_ratio_min": 0.95,
+          "fourier_gap_min": 0.2
+        },
+        "observed": {
+          "WD_0_mean_norm_final_over_tr95": 1.5376,
+          "WD_0_min_norm_final_over_tr95": 1.311,
+          "P2_fourier_gap_WD_POS_minus_WD_0": 0.6365,
+          "fourier_gap_exact_perm_p": 0.015625
+        },
+        "status": "PASS",
+        "note": "WD_0 norm grew monotonically (+53.8% after tr95) and P2 Fourier score trailed WD_POS by -0.637 (exact p=0.0156)."
+      },
+      {
+        "check_id": "G3_B2_1_falsification_trigger",
+        "group": "G3_B2",
+        "category": "falsification_criterion",
+        "criterion": "FALSIFIED if wd = 0 generalizes cleanly without weight decay (mean final test_acc >= 0.60) or fails to memorize training split (mean train_acc < 0.90).",
+        "predicted": "NOT_FALSIFIED",
+        "observed": {
+          "falsification_triggered": false
+        },
+        "status": "PASS",
+        "note": "Not falsified (WD_0 train=1.000, test=0.054)."
+      },
+      {
+        "check_id": "G3_B2_2_delayed_grokking_order",
+        "group": "G3_B2",
+        "category": "sub_prediction",
+        "criterion": "B2.2: wd>0 reaches train>=0.95 first with test_acc@tr95 <= 0.45, then delayed grokking t_test85 > t_train95",
+        "predicted": {
+          "reaches_train_acc_ge_0_95_first": true,
+          "test_acc_at_train95_max": 0.45,
+          "delayed_grokking_epoch_gap_t_test85_gt_t_train95": true
+        },
+        "observed": {
+          "mean_epoch_train95": 29.2,
+          "mean_epoch_norm_peak": 108.3,
+          "mean_epoch_test85": 495.8,
+          "mean_test_acc_at_train95": 0.0034,
+          "strict_tr95_lt_peak_lt_te85_seeds": "6/6",
+          "companion_relu_ep_tr95_to_te85": [
+            100.0,
+            1633.3
+          ]
+        },
+        "status": "PASS",
+        "note": "6/6 primary z^2 seeds follow strict tr95 (29.2) < norm_peak (108.3) < te85 (495.8) with test@tr95 = 0.34%."
+      },
+      {
+        "check_id": "G3_B2_2_weight_norm_contraction_bool_and_vs_wd0",
+        "group": "G3_B2",
+        "category": "sub_prediction",
+        "criterion": "B2.2: wd>0 contracts weight norm from peak (bool) AND final_norm(wd>0) / final_norm(wd=0) <= 0.75",
+        "predicted": {
+          "weight_norm_contracts_from_peak_bool": true,
+          "weight_norm_lower_than_wd0_ratio_max": 0.75
+        },
+        "observed": {
+          "primary_z2_contracts_from_peak_seeds": "6/6",
+          "primary_z2_norm_peak_to_final": [
+            12.5645,
+            11.0333
+          ],
+          "primary_z2_final_norm_ratio_vs_WD0": 0.6658,
+          "companion_relu_norm_contraction_ratio": 1.0,
+          "companion_relu_causal_order_strict_seeds": "0/3",
+          "companion_relu_final_norm_ratio_vs_WD0": 0.4659
+        },
+        "status": "PASS",
+        "note": "Passes cleanly on primary Gromov quadratic MLP (phi(z)=z^2, MSE+L2: 6/6 contract from peak 12.56 -> 11.03, p=0.0156; 0.6658 <= 0.75 vs WD_0). CRITICAL ACTIVATION CAVEAT (z^2 vs ReLU): Div IV's pilot showed ReLU+CE lies below alpha_c(17) at 50% train, and companion ReLU+MSE+AdamW (N=3) groks cleanly (96.3% test, norm ratio 0.4659 vs WD_0) WITHOUT an early norm overshoot-and-contraction dip (norm_contraction_ratio = 1.000, causal_order_strict = 0/3)."
+      },
+      {
+        "check_id": "G3_B2_2_weight_norm_contraction_ratio_le_0_85",
+        "group": "G3_B2",
+        "category": "sub_prediction",
+        "criterion": "B2.2 quantitative bound: mean weight norm contraction ratio (final / peak) <= 0.85",
+        "predicted": {
+          "weight_norm_contraction_ratio_final_over_peak_max": 0.85
+        },
+        "observed": {
+          "primary_z2_mean_final_over_peak": 0.8782,
+          "primary_z2_per_seed": [
+            0.8648,
+            0.8713,
+            0.8911,
+            0.8765,
+            0.881,
+            0.8847
+          ],
+          "primary_z2_seeds_le_0_85": "0/6",
+          "companion_relu_mean_final_over_peak": 1.0
+        },
+        "status": "FAIL",
+        "note": "STRICT QUANTITATIVE MISS: Primary z^2 achieved mean contraction 0.8782 (-12.2%, exact p=0.0156), missing the pre-registered <= 0.85 (-15%) bound by +0.0282 (0/6 primary seeds <= 0.85; range 0.8648-0.8911). Companion ReLU showed 1.0000 (0/3 early-peak contraction)."
+      },
+      {
+        "check_id": "G3_B2_2_final_test_acc_and_advantage",
+        "group": "G3_B2",
+        "category": "sub_prediction",
+        "criterion": "B2.2: wd>0 final test_acc in [0.85, 1.0] AND advantage over wd=0 >= +0.50",
+        "predicted": {
+          "final_test_acc_interval": [
+            0.85,
+            1.0
+          ],
+          "test_acc_advantage_min": 0.5
+        },
+        "observed": {
+          "primary_z2_final_test_acc": 0.9989,
+          "primary_z2_advantage": 0.9449,
+          "exact_perm_p": 0.015625,
+          "companion_relu_final_test_acc": 0.9632,
+          "companion_relu_advantage": 0.9241
+        },
+        "status": "PASS",
+        "note": "Primary z^2: 99.89% test acc (+94.48% over WD_0, exact p=0.0156); companion ReLU: 96.32% (+92.41%)."
+      },
+      {
+        "check_id": "G3_B2_2_fourier_P2_periodicity",
+        "group": "G3_B2",
+        "category": "sub_prediction",
+        "criterion": "B2.2: wd>0 final P2 Fourier periodicity >= 0.60 AND post-tr95 rise >= +0.25",
+        "predicted": {
+          "final_min": 0.6,
+          "rise_after_train95_min": 0.25
+        },
+        "observed": {
+          "primary_z2_final_P2_score": 0.9794,
+          "primary_z2_rise_after_tr95": 0.6553,
+          "primary_z2_shift_equivariance": 0.9988,
+          "primary_z2_dft_top1": 0.96,
+          "companion_relu_final_P2_score": 0.9226,
+          "companion_relu_rise_after_tr95": 0.5484
+        },
+        "status": "PASS",
+        "note": "Massive P2 Fourier emergence on both z^2 (0.9794, +0.6553) and ReLU companion (0.9226, +0.5484)."
+      },
+      {
+        "check_id": "G3_B2_2_falsification_trigger",
+        "group": "G3_B2",
+        "category": "falsification_criterion",
+        "criterion": "FALSIFIED if wd > 0 fails to achieve mean final test_acc >= 0.85, OR generalizes before memorizing (no delayed grokking gap), OR fails to contract weight norm (norm_final >= norm_peak) and fails to increase P2 Fourier periodicity (delta_fourier < +0.15).",
+        "predicted": "NOT_FALSIFIED",
+        "observed": {
+          "primary_z2_falsified": false,
+          "companion_relu_grokked_and_fourier_rose": true,
+          "companion_relu_norm_peak_contraction_absent": true
+        },
+        "status": "PASS",
+        "note": "Not falsified on primary z^2 (test=0.9989, delayed gap +466.7 ep, norm contracts 0.8782, Fourier +0.6553) or ReLU companion (test=0.9632, delayed gap +1533 ep, Fourier +0.5484), while logging that exact <=0.85 contraction failed and ReLU lacks an early norm overshoot."
+      },
+      {
+        "check_id": "G3_C1_intact_dual_schedule_and_specialization",
+        "group": "G3_C",
+        "category": "sub_prediction",
+        "criterion": "C1: Intact C_mem & C_step_cond in [2.2, 3.0], sum >= 4.5b, mean neuron Ashby spread >= 0.30b",
+        "predicted": {
+          "mean_intact_C_mem_interval": [
+            2.2,
+            3.0
+          ],
+          "mean_intact_C_step_cond_interval": [
+            2.2,
+            3.0
+          ],
+          "mean_intact_sum_min_bits": 4.5,
+          "mean_neuron_ashby_spread_max_minus_min_bits": 0.3
+        },
+        "observed": {
+          "strong_joint_pass": "20/20",
+          "mean_intact_C_mem": 2.9358,
+          "mean_intact_C_step_cond": 2.97,
+          "mean_intact_C_sum": 5.9058,
+          "mean_neuron_ashby_spread": 1.2013
+        },
+        "status": "PASS",
+        "note": "20/20 RNNs achieved near-ceiling dual-schedule performance (5.906b) with 1.201b neuron spread."
+      },
+      {
+        "check_id": "G3_C2_top2_vs_bottom2_collapse",
+        "group": "G3_C",
+        "category": "sub_prediction",
+        "criterion": "C2 (vs Bottom-2 control): delta_C_step(Top2 - Bot2) in [0.50, 2.50], p <= 0.01, per-net win rate >= 75%",
+        "predicted": {
+          "min_diff_bits": 0.5,
+          "p_max": 0.01,
+          "win_rate_min": 0.75
+        },
+        "observed": {
+          "mean_delta_C_step_TOP2": 1.6811,
+          "mean_delta_C_step_BOT2": 0.7284,
+          "mean_diff_bits": 0.9527,
+          "p_greater": 0.0006,
+          "p_two_sided": 0.0007,
+          "per_network_win_rate": "16/20 (80.00%)"
+        },
+        "status": "PASS",
+        "note": "Clean pass vs Bottom-2 (+0.953b, p=0.0006, 16/20 = 80%)."
+      },
+      {
+        "check_id": "G3_C2_top2_vs_random2_collapse",
+        "group": "G3_C",
+        "category": "sub_prediction",
+        "criterion": "C2 (vs Random-2 control; required by applies_to_both=true): delta_C_step(Top2 - Rand2) in [0.50, 2.50], p <= 0.01, win rate >= 75%",
+        "predicted": {
+          "min_diff_bits": 0.5,
+          "p_max": 0.01,
+          "win_rate_min": 0.75,
+          "applies_to_both_random2_and_bottom2_controls": true
+        },
+        "observed": {
+          "mean_delta_C_step_TOP2": 1.6811,
+          "mean_delta_C_step_RAND2": 1.3621,
+          "mean_diff_bits": 0.319,
+          "p_greater": 0.0037,
+          "p_two_sided": 0.006999,
+          "per_network_win_rate": "13/20 (65.00%)"
+        },
+        "status": "FAIL",
+        "note": "STRICT MISS vs RAND2_CTRL: Effect size is +0.3190b (misses >= +0.50b by -0.181b) and per-network win rate is 13/20 = 65.0% (misses >= 75% by -10%), even though the difference is statistically significant (p_greater=0.0037, p_2s=0.0070). Random pairs already lose +1.362b because active neurons operate in partial superposition."
+      },
+      {
+        "check_id": "G3_C2_falsification_trigger",
+        "group": "G3_C",
+        "category": "falsification_criterion",
+        "criterion": "FALSIFIED if mean(delta_C_step_top2) - mean(delta_C_step_ctrl) < 0.50 bits OR paired permutation p >= 0.01. [applies_to_both_random2_and_bottom2_controls=true]",
+        "predicted": "NOT_FALSIFIED against BOTH Bottom-2 and Random-2 controls",
+        "observed": {
+          "triggered_vs_BOT2_ASHBY": false,
+          "triggered_vs_RAND2_CTRL": true,
+          "BOT2_diff_and_p": [
+            0.9527,
+            0.0006
+          ],
+          "RAND2_diff_and_p": [
+            0.319,
+            0.0037
+          ],
+          "falsification_triggered_under_both_requirement": true
+        },
+        "status": "FAIL",
+        "note": "TRIGGERED ON RAND2_CTRL (+0.3190b < 0.50b, violating applies_to_both_random2_and_bottom2_controls=true), while NOT triggered on BOT2_ASHBY (+0.9527b >= 0.50b, p=0.0006) and statistically significant against RAND2_CTRL (p=0.0037)."
+      },
+      {
+        "check_id": "G3_C3_selectivity_top2_step_gt_mem",
+        "group": "G3_C",
+        "category": "sub_prediction",
+        "criterion": "C3 one-way selectivity (ABL_TOP2_ASHBY): delta_C_step - delta_C_mem in [0.50, 2.50] (or ratio >= 1.50) with p <= 0.01",
+        "predicted": {
+          "selectivity_diff_min_bits": 0.5,
+          "or_selectivity_ratio_min": 1.5,
+          "paired_permutation_p_max": 0.01
+        },
+        "observed": {
+          "ABL_TOP2_ASHBY_delta_C_step": 1.6811,
+          "ABL_TOP2_ASHBY_delta_C_mem": 1.0047,
+          "selectivity_diff_bits": 0.6764,
+          "aggregate_selectivity_ratio": 1.6733,
+          "median_per_net_ratio": 1.6273,
+          "p_greater": 0.0016,
+          "baseline_RAND2_asymmetry_dS_minus_dM": 0.3574
+        },
+        "status": "PASS",
+        "note": "Passes verbatim ABL_TOP2_ASHBY one-way selectivity (+0.6764b, 1.673x, p=0.0016). Critical caveat: even random 2-neuron ablations hurt C_step more than C_mem (+0.3574b), so TOP2_ASHBY's excess selectivity above RAND2 is +0.3190b."
+      },
+      {
+        "check_id": "G3_C3_crossover_interaction_and_double_dissociation",
+        "group": "G3_C",
+        "category": "sub_prediction",
+        "criterion": "C3 crossover interaction: (dS_top - dM_top) - (dS_bot - dM_bot) >= +0.50b with p <= 0.01 AND true double dissociation audit on ABL_TOP2_MEM",
+        "predicted": {
+          "crossover_interaction_top2_vs_bot2_min_bits": 0.5,
+          "crossover_interaction_p_max": 0.01
+        },
+        "observed": {
+          "crossover_TOP2_vs_BOT2_diff_bits": 0.4596,
+          "crossover_TOP2_vs_BOT2_p_greater": 0.026397,
+          "crossover_TOP2_vs_BOT2_p_two_sided": 0.049095,
+          "ABL_TOP2_MEM_delta_C_step": 1.7996,
+          "ABL_TOP2_MEM_delta_C_mem": 1.0357,
+          "ABL_TOP2_MEM_dS_minus_dM": 0.7639,
+          "ABL_TOP2_MEM_reverse_selective_nets_dM_gt_dS": "2/20 (10%)",
+          "ABL_TOP2_MEM_vs_RAND2_delta_C_mem_diff_and_p": [
+            0.031,
+            0.342366
+          ],
+          "neuron_score_corr_120_neurons": {
+            "n_neurons": 120,
+            "mean_s_j": 0.9744,
+            "mean_m_j": 0.5015,
+            "pearson_r_sj_vs_mj": 0.501,
+            "spearman_rho_sj_vs_mj": 0.55
+          },
+          "mean_index_overlap_TOP2_ASHBY_and_TOP2_MEM_out_of_2": 1,
+          "secondary_quantile_bin_ranking": {
+            "mean_delta_C_step_top": 1.2721,
+            "mean_delta_C_mem_top": 0.9895,
+            "mean_delta_C_step_bot": 1.7544,
+            "mean_delta_C_mem_bot": 1.0787
+          }
+        },
+        "status": "FAIL",
+        "note": "STRICT FAIL & TRUE DOUBLE DISSOCIATION REFUTED: (1) Pre-registered crossover interaction TOP2 vs BOT2 missed BOTH thresholds (+0.4596b < 0.50b; p_greater=0.0264 >= 0.01, p_2s=0.0491). (2) Reverse ablation ABL_TOP2_MEM hurt C_step_cond (+1.800b \u2014 EVEN MORE than ABL_TOP2_ASHBY +1.681b!) far more than C_mem (+1.036b; only 2/20 nets had dM > dS), and failed to beat RAND2 on delta_C_mem (+0.031b, p=0.342). (3) Across all 120 neurons, s_j and m_j correlate positively (r=+0.501, rho=+0.550; mean Top-2 overlap = 1.00/2). (4) Quantile-bin ranking inverts the effect (top=1.272b < bot=1.754b). BPTT learns active-vs-inactive sparsity with shared active-subspace superposition, NOT clean orthogonal Z_ashby _|_ Z_mem subspaces."
+      },
+      {
+        "check_id": "G3_C3_falsification_trigger",
+        "group": "G3_C",
+        "category": "falsification_criterion",
+        "criterion": "FALSIFIED if BOTH (mean(delta_C_step_top2) - mean(delta_C_mem_top2) < 0.50 bits) AND (selectivity_ratio < 1.50), OR paired permutation p >= 0.01 \u2014 which would instead confirm Theorem G3.2(c) dense superposition under BPTT.",
+        "predicted": "NOT_FALSIFIED (one-way selectivity >= 0.50b or ratio >= 1.50 with p < 0.01; plus double dissociation)",
+        "observed": {
+          "verbatim_ABL_TOP2_ASHBY_trigger_fired": false,
+          "ABL_TOP2_ASHBY_selectivity": [
+            0.6764,
+            1.6733,
+            0.0016
+          ],
+          "crossover_and_reverse_double_dissociation_held": false
+        },
+        "status": "PARTIAL",
+        "note": "PARTIAL: Verbatim ABL_TOP2_ASHBY trigger did NOT fire (+0.676b, 1.67x, p=0.0016), rejecting pure Theorem G3.2(c) uniform dense superposition (0.000b spread / 0.000b selectivity). HOWEVER, crossover interaction failed (>=0.50b & p<0.01) and ABL_TOP2_MEM refuted true orthogonal double dissociation, placing BPTT squarely in an intermediate partial-superposition + inactive-neuron pruning regime."
+      }
+    ]
+  },
+  "evaluation_bus_commits": {
+    "PRED_GATE3_EVO": {
+      "commit_verified": true,
+      "verified_sha256": "2d65864900fe3503a983926a149a4e53cf337545dd2902dd48011a5115dd10e8",
+      "observed_sha256": "f7561a8199f7a4d2fef639f114e0d2502c5343015261691c0af5f9b661b1dfb7",
+      "score_summary_sha256": "41654b03c408b52edd719b7677bb4b6b476690703a0251d81d83b8ae04e86ded",
+      "timestamp": "2026-12-05T14:06:09Z"
+    },
+    "PRED_GATE3_NEURAL": {
+      "commit_verified": true,
+      "verified_sha256": "b4a54a677e83eda196b0174eb3aaa8e5c1a8dfc6df4bdd5f702cdae554db6585",
+      "observed_sha256": "f6e510ad53e3fb1a768ed0a107d3e48e515654052887232152242c893609c32e",
+      "score_summary_sha256": "5e6672963bdaa8507beadbd6201506ffa2022e2deec20a605ce7b18773f531fb",
+      "timestamp": "2026-12-05T14:06:09Z"
+    }
+  }
+}

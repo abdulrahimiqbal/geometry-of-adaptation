@@ -1,0 +1,2061 @@
+{
+  "metadata": {
+    "project": "Project Cartography",
+    "gate": 2,
+    "division": "div6_red_team",
+    "master_seed": 20261203,
+    "python_version": "3.14.5",
+    "cpu_count": 8,
+    "total_elapsed_sec": 45.98,
+    "timestamp_utc": "2026-12-03T06:44:33Z"
+  },
+  "audit1_crypto_causality_blinding_numbers": {
+    "audit_id": "AUDIT_1_CRYPTO_CAUSALITY_BLINDING_NUMBERS",
+    "elapsed_sec": 0.081,
+    "passed": true,
+    "ledger_independent_check": {
+      "total_entries": 22,
+      "verified": 22,
+      "mismatches": [],
+      "oracle_bus_verify_ok": true
+    },
+    "commit_chain_checks": {
+      "PRED_GATE2_NEURAL": {
+        "prereg_timestamp": "2026-12-02T10:04:10Z",
+        "eval_timestamp": "2026-12-03T06:16:16Z",
+        "stored_prereg_sha256": "6ea8e38452710896513cbcabf876e90bc88f835330d1528eacfa97d25c765e40",
+        "recomputed_payload_sha256": "6ea8e38452710896513cbcabf876e90bc88f835330d1528eacfa97d25c765e40",
+        "disk_json_sha256": "6ea8e38452710896513cbcabf876e90bc88f835330d1528eacfa97d25c765e40",
+        "eval_prediction_sha256": "6ea8e38452710896513cbcabf876e90bc88f835330d1528eacfa97d25c765e40",
+        "eval_verified_sha256": "6ea8e38452710896513cbcabf876e90bc88f835330d1528eacfa97d25c765e40",
+        "eval_commit_verified": true,
+        "all_hashes_match": true
+      },
+      "PRED_GATE2_ANCHORS": {
+        "prereg_timestamp": "2026-12-02T10:04:10Z",
+        "eval_timestamp": "2026-12-03T06:16:16Z",
+        "stored_prereg_sha256": "ec99b09ec17d0605e9cc30109a209a9ec99d02f2c155476cf9ac613df2065caf",
+        "recomputed_payload_sha256": "ec99b09ec17d0605e9cc30109a209a9ec99d02f2c155476cf9ac613df2065caf",
+        "disk_json_sha256": "ec99b09ec17d0605e9cc30109a209a9ec99d02f2c155476cf9ac613df2065caf",
+        "eval_prediction_sha256": "ec99b09ec17d0605e9cc30109a209a9ec99d02f2c155476cf9ac613df2065caf",
+        "eval_verified_sha256": "ec99b09ec17d0605e9cc30109a209a9ec99d02f2c155476cf9ac613df2065caf",
+        "eval_commit_verified": true,
+        "all_hashes_match": true
+      }
+    },
+    "source_hash_matches": {
+      "neural_spec_sha256_match": true,
+      "blind_packet_sha256_match": true,
+      "redteam1_verdict_sha256_match_both": true
+    },
+    "timestamp_causality": {
+      "blind_packet_mtime_utc": "2026-12-02T09:53:58Z",
+      "neural_spec_mtime_utc": "2026-12-02T09:55:28Z",
+      "prereg_neural_utc": "2026-12-02T10:04:10Z",
+      "prereg_anchors_utc": "2026-12-02T10:04:10Z",
+      "prereg_disk_json_mtime_utc": "2026-12-02T10:04:10Z",
+      "anchor_results_mtime_utc": "2026-12-02T11:50:34Z",
+      "neural_results_mtime_utc": "2026-12-02T12:07:23Z",
+      "eval_neural_utc": "2026-12-03T06:16:16Z",
+      "eval_anchors_utc": "2026-12-03T06:16:16Z",
+      "ledger_prereg_json_registered_utc": "2026-12-02T12:11:54Z",
+      "ledger_neural_results_registered_utc": "2026-12-02T12:07:50Z",
+      "strict_prereg_lt_results_lt_eval": true,
+      "procedural_note": "gate2_prereg_script and gate2_prereg_json were batch-appended to ledger.jsonl at 12:11:54Z (4m after neural results), HOWEVER both predictions were irreversibly committed inside preregistrations.jsonl at 10:04:10Z (matching disk mtime 10:04:10Z), strictly 106-123 minutes before anchor_bench_results.json (11:50:34Z) and neural_gate2_results.json (12:07:23Z)."
+    },
+    "blinding_and_firewall": {
+      "keymap_is_zero_fixed_point_derangement": true,
+      "keymap_fixed_points": [],
+      "blind_packet_vs_51_banned": {
+        "tokens_checked": 51,
+        "word_boundary_hits": [],
+        "substring_hits_excluding_sha256": []
+      },
+      "pred_anchors_vs_51_banned": {
+        "tokens_checked": 51,
+        "word_boundary_hits": [],
+        "substring_hits_excluding_sha256": [
+          {
+            "token": "alon",
+            "context": "m > 0.5 bits on y alongside c_step_cond "
+          },
+          {
+            "token": "yi",
+            "context": "tion (order >= 2) yields net positive "
+          }
+        ]
+      },
+      "blind_packet_vs_expanded_35": {
+        "tokens_checked": 36,
+        "word_boundary_hits": [],
+        "substring_hits_excluding_sha256": []
+      },
+      "pred_anchors_vs_expanded_35": {
+        "tokens_checked": 36,
+        "word_boundary_hits": [],
+        "substring_hits_excluding_sha256": [
+          {
+            "token": "atc",
+            "context": " bistable memory latching (variant_a) a"
+          }
+        ]
+      }
+    },
+    "zero_invented_paper_numbers_check": {
+      "anchors_audited": 5,
+      "published_fields_audited": 40,
+      "total_diffs": 0,
+      "per_anchor_diffs": {
+        "ANCHOR_1": [],
+        "ANCHOR_2": [],
+        "ANCHOR_3": [],
+        "ANCHOR_4": [],
+        "ANCHOR_5": []
+      },
+      "anchor5_partB_comparison_checks": {
+        "gen0_exact_match": true,
+        "gen9_0pct_exact_match": true,
+        "gen9_10pct_exact_match": true,
+        "ratio_exact_match": true
+      },
+      "primary_paper_web_audit_status": "ALL 5 anchor empirical sets independently spot-checked against primary papers (Durant 2017; Alon 1999; Lazova 2011; Gardner 2000; Elowitz & Leibler 2000; Paulsen/Keim 2013-2014; Mordvintsev 2020; Shumailov 2024): ZERO invented or altered paper numbers."
+    }
+  },
+  "audit2_exp_n1_and_n2_attacks": {
+    "audit_id": "AUDIT_2_EXP_N1_AND_N2_ATTACKS",
+    "elapsed_sec": 41.29,
+    "EXP_N1_forensic_audit": {
+      "bptt_gradient_checks": [
+        {
+          "dim_Z": 0,
+          "params_checked": 123,
+          "max_abs_grad_err": 2e-10,
+          "passed": true
+        },
+        {
+          "dim_Z": 4,
+          "params_checked": 223,
+          "max_abs_grad_err": 3e-10,
+          "passed": true
+        }
+      ],
+      "zero_supervision_on_Z_verified": true,
+      "conditional_ashby_mi_spoof_tests": {
+        "spoof1_4d_gaussian_noise_Z": 0.0,
+        "spoof2_passive_constant_Z": 0.0,
+        "spoof3_kbn_cheat1_leaked_bit_fanout": 0.0,
+        "positive_control_true_3bit_sink": 3.0,
+        "all_spoofs_rejected": true
+      },
+      "independent_repro_dimZ4_dual_model": {
+        "dual_schedule_C_mem": 2.65934,
+        "dual_schedule_C_step_cond": 3.0,
+        "dual_schedule_C_sum": 5.65934,
+        "dual_schedule_kmeans_I_D_Z_given_Y": 3.0,
+        "dual_schedule_independent_sign_orthant_I_D_Z_given_Y": 2.634469,
+        "same_schedule_C_sum_same_weights": 3.0
+      },
+      "div4_all_180_runs_audit": {
+        "n_same_runs": 90,
+        "n_dual_runs": 90,
+        "same_global_max_C_sum_bitsum": 3.0,
+        "same_global_max_C_sum_int8": 3.0,
+        "dimZ0_global_max_C_step_cond_all90": 0.0,
+        "dual_dimZ4_max_C_sum_bitsum": 6.0,
+        "dual_dimZ4_max_C_sum_int8": 6.0
+      }
+    },
+    "EXP_N2_strict_same_schedule_resolution": {
+      "bptt_gradient_checks": [
+        {
+          "ch": 0,
+          "tiled": true,
+          "params_checked": 31,
+          "max_abs_grad_err": 4e-10,
+          "passed": true
+        },
+        {
+          "ch": 2,
+          "tiled": true,
+          "params_checked": 81,
+          "max_abs_grad_err": 3e-10,
+          "passed": true
+        },
+        {
+          "ch": 0,
+          "tiled": false,
+          "params_checked": 90,
+          "max_abs_grad_err": 2e-10,
+          "passed": true
+        }
+      ],
+      "protocol_mismatch_confirmed_in_div4_source": true,
+      "global_max_C_sum_strict_same_schedule_all_runs": 3.0,
+      "global_max_C_sum_strict_same_schedule_int8": 3.0,
+      "zero_simplex_violations_under_strict_same_schedule": true,
+      "dual_trained_evaluated_on_same_schedule": {
+        "N2_B_ch1": {
+          "n_seeds": 2,
+          "dual_eval_max_C_sum": 3.4395,
+          "same3_eval_max_C_sum": 1.5009,
+          "same1_eval_max_C_sum": 3.0,
+          "obeys_3bit_under_same_schedule": true
+        },
+        "N2_B_ch2": {
+          "n_seeds": 2,
+          "dual_eval_max_C_sum": 4.9944,
+          "same3_eval_max_C_sum": 1.9925,
+          "same1_eval_max_C_sum": 2.9779,
+          "obeys_3bit_under_same_schedule": true
+        },
+        "N2_B_ch4": {
+          "n_seeds": 2,
+          "dual_eval_max_C_sum": 6.0,
+          "same3_eval_max_C_sum": 3.0,
+          "same1_eval_max_C_sum": 3.0,
+          "obeys_3bit_under_same_schedule": true
+        }
+      },
+      "strict_same_schedule_trained_and_evaluated": {
+        "N2_A_1ch": {
+          "n_runs_lam05": 3,
+          "n_runs_all_lambdas": 3,
+          "same3_max_C_sum_all": 2.6187,
+          "same3_mean_C_mem_lam05": 2.2668,
+          "same3_mean_C_step_cond_lam05": 0.2373,
+          "same3_mean_min_coex_lam05": 0.2373,
+          "same3_max_min_coex_lam05": 0.3223,
+          "same3_ge05_frac_lam05": 0.0,
+          "same3_ge10_frac_lam05": 0.0,
+          "obeys_3bit_simplex_all": true
+        },
+        "N2_B_ch1": {
+          "n_runs_lam05": 3,
+          "n_runs_all_lambdas": 3,
+          "same3_max_C_sum_all": 1.9494,
+          "same3_mean_C_mem_lam05": 0.6706,
+          "same3_mean_C_step_cond_lam05": 1.2286,
+          "same3_mean_min_coex_lam05": 0.6706,
+          "same3_max_min_coex_lam05": 0.7992,
+          "same3_ge05_frac_lam05": 0.6667,
+          "same3_ge10_frac_lam05": 0.0,
+          "obeys_3bit_simplex_all": true
+        },
+        "N2_B_ch2": {
+          "n_runs_lam05": 3,
+          "n_runs_all_lambdas": 5,
+          "same3_max_C_sum_all": 1.9626,
+          "same3_mean_C_mem_lam05": 0.8071,
+          "same3_mean_C_step_cond_lam05": 1.0933,
+          "same3_mean_min_coex_lam05": 0.8071,
+          "same3_max_min_coex_lam05": 0.8497,
+          "same3_ge05_frac_lam05": 1.0,
+          "same3_ge10_frac_lam05": 0.0,
+          "obeys_3bit_simplex_all": true
+        },
+        "N2_B_ch4": {
+          "n_runs_lam05": 3,
+          "n_runs_all_lambdas": 5,
+          "same3_max_C_sum_all": 1.9431,
+          "same3_mean_C_mem_lam05": 0.8216,
+          "same3_mean_C_step_cond_lam05": 1.0715,
+          "same3_mean_min_coex_lam05": 0.8095,
+          "same3_max_min_coex_lam05": 0.8912,
+          "same3_ge05_frac_lam05": 1.0,
+          "same3_ge10_frac_lam05": 0.0,
+          "obeys_3bit_simplex_all": true
+        },
+        "N2_C_unsh": {
+          "n_runs_lam05": 3,
+          "n_runs_all_lambdas": 3,
+          "same3_max_C_sum_all": 2.3596,
+          "same3_mean_C_mem_lam05": 1.7816,
+          "same3_mean_C_step_cond_lam05": 0.2417,
+          "same3_mean_min_coex_lam05": 0.2417,
+          "same3_max_min_coex_lam05": 0.4994,
+          "same3_ge05_frac_lam05": 0.0,
+          "same3_ge10_frac_lam05": 0.0,
+          "obeys_3bit_simplex_all": true
+        }
+      },
+      "raw_runs": [
+        {
+          "arch_id": "N2_B_ch1",
+          "ch": 1,
+          "tiled": true,
+          "train_regime": "dual_schedule",
+          "lambda": 0.5,
+          "seed": 20262253,
+          "eval_dual_schedule": {
+            "C_mem": 2.51581,
+            "C_step_cond": 0.273545,
+            "C_sum": 2.789355,
+            "min_coex": 0.273545
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 1.223844,
+            "C_step_rej": 0.277027,
+            "I_D_Z_given_Ydist": 0.341215,
+            "C_step_cond": 0.277027,
+            "C_step_cond_int8": 0.173289,
+            "C_sum": 1.500871,
+            "C_sum_int8": 1.397133,
+            "min_coex": 0.277027
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 2.517008,
+            "C_step_rej": 0.094264,
+            "I_D_Z_given_Ydist": 0.343019,
+            "C_step_cond": 0.094264,
+            "C_step_cond_int8": 0.072195,
+            "C_sum": 2.611272,
+            "C_sum_int8": 2.589203,
+            "min_coex": 0.094264
+          }
+        },
+        {
+          "arch_id": "N2_B_ch1",
+          "ch": 1,
+          "tiled": true,
+          "train_regime": "dual_schedule",
+          "lambda": 0.5,
+          "seed": 20262254,
+          "eval_dual_schedule": {
+            "C_mem": 3.0,
+            "C_step_cond": 0.43952,
+            "C_sum": 3.43952,
+            "min_coex": 0.43952
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.789709,
+            "C_step_rej": 0.92681,
+            "I_D_Z_given_Ydist": 0.353806,
+            "C_step_cond": 0.353806,
+            "C_step_cond_int8": 0.353806,
+            "C_sum": 1.143516,
+            "C_sum_int8": 1.143516,
+            "min_coex": 0.353806
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 3.0,
+            "C_step_rej": 0.0,
+            "I_D_Z_given_Ydist": 0.0,
+            "C_step_cond": 0.0,
+            "C_step_cond_int8": 0.0,
+            "C_sum": 3.0,
+            "C_sum_int8": 3.0,
+            "min_coex": 0.0
+          }
+        },
+        {
+          "arch_id": "N2_B_ch2",
+          "ch": 2,
+          "tiled": true,
+          "train_regime": "dual_schedule",
+          "lambda": 0.5,
+          "seed": 20262303,
+          "eval_dual_schedule": {
+            "C_mem": 2.973408,
+            "C_step_cond": 2.02097,
+            "C_sum": 4.994378,
+            "min_coex": 2.02097
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 2.947832,
+            "I_D_Z_given_Ydist": 1.992461,
+            "C_step_cond": 1.992461,
+            "C_step_cond_int8": 1.810135,
+            "C_sum": 1.992461,
+            "C_sum_int8": 1.810135,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 2.973424,
+            "C_step_rej": 0.004523,
+            "I_D_Z_given_Ydist": 0.025254,
+            "C_step_cond": 0.004523,
+            "C_step_cond_int8": 0.0,
+            "C_sum": 2.977947,
+            "C_sum_int8": 2.973424,
+            "min_coex": 0.004523
+          }
+        },
+        {
+          "arch_id": "N2_B_ch2",
+          "ch": 2,
+          "tiled": true,
+          "train_regime": "dual_schedule",
+          "lambda": 0.5,
+          "seed": 20262304,
+          "eval_dual_schedule": {
+            "C_mem": 2.794382,
+            "C_step_cond": 1.14611,
+            "C_sum": 3.940492,
+            "min_coex": 1.14611
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.447463,
+            "C_step_rej": 1.14611,
+            "I_D_Z_given_Ydist": 2.410091,
+            "C_step_cond": 1.14611,
+            "C_step_cond_int8": 0.441165,
+            "C_sum": 1.593573,
+            "C_sum_int8": 0.888627,
+            "min_coex": 0.447463
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 2.793696,
+            "C_step_rej": 0.05138,
+            "I_D_Z_given_Ydist": 0.196216,
+            "C_step_cond": 0.05138,
+            "C_step_cond_int8": 0.000793,
+            "C_sum": 2.845076,
+            "C_sum_int8": 2.794489,
+            "min_coex": 0.05138
+          }
+        },
+        {
+          "arch_id": "N2_B_ch4",
+          "ch": 4,
+          "tiled": true,
+          "train_regime": "dual_schedule",
+          "lambda": 0.5,
+          "seed": 20262403,
+          "eval_dual_schedule": {
+            "C_mem": 3.0,
+            "C_step_cond": 3.0,
+            "C_sum": 6.0,
+            "min_coex": 3.0
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 3.0,
+            "C_step_cond": 3.0,
+            "C_step_cond_int8": 3.0,
+            "C_sum": 3.0,
+            "C_sum_int8": 3.0,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 3.0,
+            "C_step_rej": 0.0,
+            "I_D_Z_given_Ydist": 0.0,
+            "C_step_cond": 0.0,
+            "C_step_cond_int8": 0.0,
+            "C_sum": 3.0,
+            "C_sum_int8": 3.0,
+            "min_coex": 0.0
+          }
+        },
+        {
+          "arch_id": "N2_B_ch4",
+          "ch": 4,
+          "tiled": true,
+          "train_regime": "dual_schedule",
+          "lambda": 0.5,
+          "seed": 20262404,
+          "eval_dual_schedule": {
+            "C_mem": 3.0,
+            "C_step_cond": 2.841196,
+            "C_sum": 5.841196,
+            "min_coex": 2.841196
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 2.749876,
+            "C_step_cond": 2.749876,
+            "C_step_cond_int8": 2.749876,
+            "C_sum": 2.749876,
+            "C_sum_int8": 2.749876,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 3.0,
+            "C_step_rej": 0.0,
+            "I_D_Z_given_Ydist": 0.0,
+            "C_step_cond": 0.0,
+            "C_step_cond_int8": 0.0,
+            "C_sum": 3.0,
+            "C_sum_int8": 3.0,
+            "min_coex": 0.0
+          }
+        },
+        {
+          "arch_id": "N2_A_1ch",
+          "ch": 0,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263203,
+          "eval_dual_schedule": {
+            "C_mem": 0.796463,
+            "C_step_cond": 0.175044,
+            "C_sum": 0.971507,
+            "min_coex": 0.175044
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 2.443612,
+            "C_step_rej": 0.175044,
+            "I_D_Z_given_Ydist": 0.375849,
+            "C_step_cond": 0.175044,
+            "C_step_cond_int8": 0.056595,
+            "C_sum": 2.618656,
+            "C_sum_int8": 2.500206,
+            "min_coex": 0.175044
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.800326,
+            "C_step_rej": 0.727136,
+            "I_D_Z_given_Ydist": 0.106943,
+            "C_step_cond": 0.106943,
+            "C_step_cond_int8": 0.106943,
+            "C_sum": 0.907268,
+            "C_sum_int8": 0.907268,
+            "min_coex": 0.106943
+          }
+        },
+        {
+          "arch_id": "N2_A_1ch",
+          "ch": 0,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263204,
+          "eval_dual_schedule": {
+            "C_mem": 0.620742,
+            "C_step_cond": 0.322252,
+            "C_sum": 0.942994,
+            "min_coex": 0.322252
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 1.984371,
+            "C_step_rej": 0.322252,
+            "I_D_Z_given_Ydist": 0.525501,
+            "C_step_cond": 0.322252,
+            "C_step_cond_int8": 0.070736,
+            "C_sum": 2.306623,
+            "C_sum_int8": 2.055107,
+            "min_coex": 0.322252
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.608295,
+            "C_step_rej": 0.764366,
+            "I_D_Z_given_Ydist": 0.16417,
+            "C_step_cond": 0.16417,
+            "C_step_cond_int8": 0.16417,
+            "C_sum": 0.772464,
+            "C_sum_int8": 0.772464,
+            "min_coex": 0.16417
+          }
+        },
+        {
+          "arch_id": "N2_A_1ch",
+          "ch": 0,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263205,
+          "eval_dual_schedule": {
+            "C_mem": 0.733297,
+            "C_step_cond": 0.214647,
+            "C_sum": 0.947944,
+            "min_coex": 0.214647
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 2.372285,
+            "C_step_rej": 0.214647,
+            "I_D_Z_given_Ydist": 0.456849,
+            "C_step_cond": 0.214647,
+            "C_step_cond_int8": 0.05232,
+            "C_sum": 2.586932,
+            "C_sum_int8": 2.424605,
+            "min_coex": 0.214647
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.733903,
+            "C_step_rej": 0.679395,
+            "I_D_Z_given_Ydist": 0.209077,
+            "C_step_cond": 0.209077,
+            "C_step_cond_int8": 0.209077,
+            "C_sum": 0.94298,
+            "C_sum_int8": 0.94298,
+            "min_coex": 0.209077
+          }
+        },
+        {
+          "arch_id": "N2_B_ch1",
+          "ch": 1,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263253,
+          "eval_dual_schedule": {
+            "C_mem": 0.0,
+            "C_step_cond": 1.401815,
+            "C_sum": 1.401815,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.497182,
+            "C_step_rej": 1.401815,
+            "I_D_Z_given_Ydist": 1.920585,
+            "C_step_cond": 1.401815,
+            "C_step_cond_int8": 0.543005,
+            "C_sum": 1.898997,
+            "C_sum_int8": 1.040187,
+            "min_coex": 0.497182
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 1.228837,
+            "C_step_cond": 1.228837,
+            "C_step_cond_int8": 1.228837,
+            "C_sum": 1.228837,
+            "C_sum_int8": 1.228837,
+            "min_coex": 0.0
+          }
+        },
+        {
+          "arch_id": "N2_B_ch1",
+          "ch": 1,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263254,
+          "eval_dual_schedule": {
+            "C_mem": 0.0,
+            "C_step_cond": 0.975656,
+            "C_sum": 0.975656,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.799203,
+            "C_step_rej": 1.076534,
+            "I_D_Z_given_Ydist": 1.050098,
+            "C_step_cond": 1.050098,
+            "C_step_cond_int8": 0.507971,
+            "C_sum": 1.8493,
+            "C_sum_int8": 1.307173,
+            "min_coex": 0.799203
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 2.868483,
+            "I_D_Z_given_Ydist": 1.323481,
+            "C_step_cond": 1.323481,
+            "C_step_cond_int8": 1.323481,
+            "C_sum": 1.323481,
+            "C_sum_int8": 1.323481,
+            "min_coex": 0.0
+          }
+        },
+        {
+          "arch_id": "N2_B_ch1",
+          "ch": 1,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263255,
+          "eval_dual_schedule": {
+            "C_mem": 0.0,
+            "C_step_cond": 1.233803,
+            "C_sum": 1.233803,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.71556,
+            "C_step_rej": 1.233803,
+            "I_D_Z_given_Ydist": 1.893754,
+            "C_step_cond": 1.233803,
+            "C_step_cond_int8": 0.454437,
+            "C_sum": 1.949363,
+            "C_sum_int8": 1.169997,
+            "min_coex": 0.71556
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 1.199037,
+            "C_step_cond": 1.199037,
+            "C_step_cond_int8": 1.199037,
+            "C_sum": 1.199037,
+            "C_sum_int8": 1.199037,
+            "min_coex": 0.0
+          }
+        },
+        {
+          "arch_id": "N2_B_ch2",
+          "ch": 2,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263303,
+          "eval_dual_schedule": {
+            "C_mem": 0.539979,
+            "C_step_cond": 1.163151,
+            "C_sum": 1.70313,
+            "min_coex": 0.539979
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.799465,
+            "C_step_rej": 1.163151,
+            "I_D_Z_given_Ydist": 1.733483,
+            "C_step_cond": 1.163151,
+            "C_step_cond_int8": 0.592933,
+            "C_sum": 1.962616,
+            "C_sum_int8": 1.392398,
+            "min_coex": 0.799465
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.544881,
+            "C_step_rej": 1.791327,
+            "I_D_Z_given_Ydist": 1.556766,
+            "C_step_cond": 1.556766,
+            "C_step_cond_int8": 1.011184,
+            "C_sum": 2.101647,
+            "C_sum_int8": 1.556065,
+            "min_coex": 0.544881
+          }
+        },
+        {
+          "arch_id": "N2_B_ch2",
+          "ch": 2,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263304,
+          "eval_dual_schedule": {
+            "C_mem": 0.0,
+            "C_step_cond": 1.13011,
+            "C_sum": 1.13011,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.77225,
+            "C_step_rej": 1.13011,
+            "I_D_Z_given_Ydist": 1.824474,
+            "C_step_cond": 1.13011,
+            "C_step_cond_int8": 0.536305,
+            "C_sum": 1.902359,
+            "C_sum_int8": 1.308555,
+            "min_coex": 0.77225
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 1.228242,
+            "C_step_cond": 1.228242,
+            "C_step_cond_int8": 1.228242,
+            "C_sum": 1.228242,
+            "C_sum_int8": 1.228242,
+            "min_coex": 0.0
+          }
+        },
+        {
+          "arch_id": "N2_B_ch2",
+          "ch": 2,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263305,
+          "eval_dual_schedule": {
+            "C_mem": 0.0,
+            "C_step_cond": 0.986511,
+            "C_sum": 0.986511,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.849662,
+            "C_step_rej": 0.986511,
+            "I_D_Z_given_Ydist": 1.395119,
+            "C_step_cond": 0.986511,
+            "C_step_cond_int8": 0.393576,
+            "C_sum": 1.836174,
+            "C_sum_int8": 1.243238,
+            "min_coex": 0.849662
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 1.516451,
+            "C_step_cond": 1.516451,
+            "C_step_cond_int8": 1.516451,
+            "C_sum": 1.516451,
+            "C_sum_int8": 1.516451,
+            "min_coex": 0.0
+          }
+        },
+        {
+          "arch_id": "N2_B_ch4",
+          "ch": 4,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263403,
+          "eval_dual_schedule": {
+            "C_mem": 0.0,
+            "C_step_cond": 0.891159,
+            "C_sum": 0.891159,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.927566,
+            "C_step_rej": 0.891159,
+            "I_D_Z_given_Ydist": 1.691102,
+            "C_step_cond": 0.891159,
+            "C_step_cond_int8": 0.53575,
+            "C_sum": 1.818725,
+            "C_sum_int8": 1.463315,
+            "min_coex": 0.891159
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 1.239015,
+            "C_step_cond": 1.239015,
+            "C_step_cond_int8": 1.239015,
+            "C_sum": 1.239015,
+            "C_sum_int8": 1.239015,
+            "min_coex": 0.0
+          }
+        },
+        {
+          "arch_id": "N2_B_ch4",
+          "ch": 4,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263404,
+          "eval_dual_schedule": {
+            "C_mem": 0.115648,
+            "C_step_cond": 1.181642,
+            "C_sum": 1.297291,
+            "min_coex": 0.115648
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.761452,
+            "C_step_rej": 1.181642,
+            "I_D_Z_given_Ydist": 1.625122,
+            "C_step_cond": 1.181642,
+            "C_step_cond_int8": 0.687198,
+            "C_sum": 1.943095,
+            "C_sum_int8": 1.44865,
+            "min_coex": 0.761452
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.105061,
+            "C_step_rej": 2.660964,
+            "I_D_Z_given_Ydist": 1.320709,
+            "C_step_cond": 1.320709,
+            "C_step_cond_int8": 1.320709,
+            "C_sum": 1.425769,
+            "C_sum_int8": 1.425769,
+            "min_coex": 0.105061
+          }
+        },
+        {
+          "arch_id": "N2_B_ch4",
+          "ch": 4,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263405,
+          "eval_dual_schedule": {
+            "C_mem": 0.0,
+            "C_step_cond": 1.141582,
+            "C_sum": 1.141582,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.775915,
+            "C_step_rej": 1.141582,
+            "I_D_Z_given_Ydist": 1.470967,
+            "C_step_cond": 1.141582,
+            "C_step_cond_int8": 0.566378,
+            "C_sum": 1.917497,
+            "C_sum_int8": 1.342293,
+            "min_coex": 0.775915
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 1.251393,
+            "C_step_cond": 1.251393,
+            "C_step_cond_int8": 1.251393,
+            "C_sum": 1.251393,
+            "C_sum_int8": 1.251393,
+            "min_coex": 0.0
+          }
+        },
+        {
+          "arch_id": "N2_C_unsh",
+          "ch": 0,
+          "tiled": false,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263603,
+          "eval_dual_schedule": {
+            "C_mem": 1.080375,
+            "C_step_cond": 0.243988,
+            "C_sum": 1.324363,
+            "min_coex": 0.243988
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 2.133843,
+            "C_step_rej": 0.333288,
+            "I_D_Z_given_Ydist": 0.225751,
+            "C_step_cond": 0.225751,
+            "C_step_cond_int8": 0.039647,
+            "C_sum": 2.359594,
+            "C_sum_int8": 2.173491,
+            "min_coex": 0.225751
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 1.090371,
+            "C_step_rej": 1.005794,
+            "I_D_Z_given_Ydist": 0.653328,
+            "C_step_cond": 0.653328,
+            "C_step_cond_int8": 0.653328,
+            "C_sum": 1.743699,
+            "C_sum_int8": 1.743699,
+            "min_coex": 0.653328
+          }
+        },
+        {
+          "arch_id": "N2_C_unsh",
+          "ch": 0,
+          "tiled": false,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263604,
+          "eval_dual_schedule": {
+            "C_mem": 0.827557,
+            "C_step_cond": 0.0,
+            "C_sum": 0.827557,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 2.148299,
+            "C_step_rej": 0.321928,
+            "I_D_Z_given_Ydist": 0.0,
+            "C_step_cond": 0.0,
+            "C_step_cond_int8": 0.0,
+            "C_sum": 2.148299,
+            "C_sum_int8": 2.148299,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.830172,
+            "C_step_rej": 1.302709,
+            "I_D_Z_given_Ydist": 0.499757,
+            "C_step_cond": 0.499757,
+            "C_step_cond_int8": 0.327399,
+            "C_sum": 1.329929,
+            "C_sum_int8": 1.157571,
+            "min_coex": 0.499757
+          }
+        },
+        {
+          "arch_id": "N2_C_unsh",
+          "ch": 0,
+          "tiled": false,
+          "train_regime": "same_schedule",
+          "lambda": 0.5,
+          "seed": 20263605,
+          "eval_dual_schedule": {
+            "C_mem": 1.094886,
+            "C_step_cond": 0.465343,
+            "C_sum": 1.560228,
+            "min_coex": 0.465343
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 1.062738,
+            "C_step_rej": 1.292662,
+            "I_D_Z_given_Ydist": 0.499354,
+            "C_step_cond": 0.499354,
+            "C_step_cond_int8": 0.252021,
+            "C_sum": 1.562092,
+            "C_sum_int8": 1.31476,
+            "min_coex": 0.499354
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 1.097411,
+            "C_step_rej": 1.321928,
+            "I_D_Z_given_Ydist": 0.613817,
+            "C_step_cond": 0.613817,
+            "C_step_cond_int8": 0.238288,
+            "C_sum": 1.711228,
+            "C_sum_int8": 1.335699,
+            "min_coex": 0.613817
+          }
+        },
+        {
+          "arch_id": "N2_B_ch2",
+          "ch": 2,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.35,
+          "seed": 20264303,
+          "eval_dual_schedule": {
+            "C_mem": 0.0,
+            "C_step_cond": 1.230808,
+            "C_sum": 1.230808,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 1.2077,
+            "C_step_cond": 1.2077,
+            "C_step_cond_int8": 1.2077,
+            "C_sum": 1.2077,
+            "C_sum_int8": 1.2077,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 1.205046,
+            "C_step_cond": 1.205046,
+            "C_step_cond_int8": 1.205046,
+            "C_sum": 1.205046,
+            "C_sum_int8": 1.205046,
+            "min_coex": 0.0
+          }
+        },
+        {
+          "arch_id": "N2_B_ch2",
+          "ch": 2,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.35,
+          "seed": 20264304,
+          "eval_dual_schedule": {
+            "C_mem": 0.079404,
+            "C_step_cond": 0.991646,
+            "C_sum": 1.07105,
+            "min_coex": 0.079404
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 2.881371,
+            "I_D_Z_given_Ydist": 0.940236,
+            "C_step_cond": 0.940236,
+            "C_step_cond_int8": 0.940236,
+            "C_sum": 0.940236,
+            "C_sum_int8": 0.940236,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.085856,
+            "C_step_rej": 2.417446,
+            "I_D_Z_given_Ydist": 1.154186,
+            "C_step_cond": 1.154186,
+            "C_step_cond_int8": 1.154186,
+            "C_sum": 1.240043,
+            "C_sum_int8": 1.240043,
+            "min_coex": 0.085856
+          }
+        },
+        {
+          "arch_id": "N2_B_ch4",
+          "ch": 4,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.35,
+          "seed": 20264403,
+          "eval_dual_schedule": {
+            "C_mem": 0.0,
+            "C_step_cond": 1.19742,
+            "C_sum": 1.19742,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 1.204687,
+            "C_step_cond": 1.204687,
+            "C_step_cond_int8": 1.204687,
+            "C_sum": 1.204687,
+            "C_sum_int8": 1.204687,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 1.183383,
+            "C_step_cond": 1.183383,
+            "C_step_cond_int8": 1.183383,
+            "C_sum": 1.183383,
+            "C_sum_int8": 1.183383,
+            "min_coex": 0.0
+          }
+        },
+        {
+          "arch_id": "N2_B_ch4",
+          "ch": 4,
+          "tiled": true,
+          "train_regime": "same_schedule",
+          "lambda": 0.35,
+          "seed": 20264404,
+          "eval_dual_schedule": {
+            "C_mem": 0.0,
+            "C_step_cond": 1.018793,
+            "C_sum": 1.018793,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_3shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 0.994544,
+            "C_step_cond": 0.994544,
+            "C_step_cond_int8": 0.994544,
+            "C_sum": 0.994544,
+            "C_sum_int8": 0.994544,
+            "min_coex": 0.0
+          },
+          "eval_same_schedule_1shot": {
+            "C_mem": 0.0,
+            "C_step_rej": 3.0,
+            "I_D_Z_given_Ydist": 1.010871,
+            "C_step_cond": 1.010871,
+            "C_step_cond_int8": 1.010871,
+            "C_sum": 1.010871,
+            "C_sum_int8": 1.010871,
+            "min_coex": 0.0
+          }
+        }
+      ],
+      "resolution_verdict": "RESOLVED: Div IV's N2_B 4.47-5.97b values were 100% caused by evaluating EXP_N2 under dual_schedule (1-shot K vs 3-shot D). Under STRICT same_schedule (d_kick === d_step), ALL 25 runs (both dual-trained and same-schedule-trained, ch=0..4 & unshared) strictly obey C_mem + C_step_cond <= 3.0000 <= 3.0000 bits (0 violations). LAW-1 same-schedule conservation is UNSCATHED; furthermore, at balanced lam=0.5 under strict same_schedule, N2_B_ch2 (mean min_coex=0.8071b, 3/3 >=0.5b) and N2_B_ch4 (mean min_coex=0.8095b, 3/3 >=0.5b) snap squarely inside Div II's pre-registered [0.55, 1.50] / [0.80, 1.50] intervals, N2_A stays excluded (mean min_coex=0.2373b, 0/3 >=0.5b, inside [0.0, 0.45]), and N2_C STILL misses Div II's [0.60, 1.50] target (mean min_coex=0.2417b, 0/3 >=0.5b)."
+    },
+    "EXP_N2_eigen_metric_dependence_audit": {
+      "full_ring_min_win_bits_N2B_wins": "18/18",
+      "mean_window_C_sum_bits_N2B_wins": "2/18",
+      "retain_full_ring_frac_N2B_wins": "7/18",
+      "retain_mean_window_frac_N2B_wins": "2/18",
+      "mu_c_comparisons": {
+        "eigen_mu_c_50pct_full_ring": {
+          "N2_C": 0.00268,
+          "N2_B": {
+            "N2_B_tiled_ch1_nca": 0.00636,
+            "N2_B_tiled_ch2_nca": 0.00159,
+            "N2_B_tiled_ch4_nca": 0.00174
+          },
+          "N2_B_wins_out_of_3": 1
+        },
+        "eigen_mu_c_50pct_mean_window": {
+          "N2_C": 0.00472,
+          "N2_B": {
+            "N2_B_tiled_ch1_nca": 0.00636,
+            "N2_B_tiled_ch2_nca": 0.00159,
+            "N2_B_tiled_ch4_nca": 0.00174
+          },
+          "N2_B_wins_out_of_3": 1
+        },
+        "eigen_mu_c_intact_all_ring": {
+          "N2_C": 0.00167,
+          "N2_B": {
+            "N2_B_tiled_ch1_nca": 0.00367,
+            "N2_B_tiled_ch2_nca": 0.00154,
+            "N2_B_tiled_ch4_nca": 0.00154
+          },
+          "N2_B_wins_out_of_3": 1
+        }
+      },
+      "n2_c_genuine_miss_audit": {
+        "n_seeds": 5,
+        "mean_window_min_coex_per_seed": [
+          0.226808,
+          0.092121,
+          0.643564,
+          0.474662,
+          0.034692
+        ],
+        "worst_window_min_coex_per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ge05_mean_window_count": 1,
+        "ge10_mean_window_count": 0,
+        "ge05_worst_window_count": 0
+      },
+      "comparison_matrix": [
+        {
+          "arch": "N2_B_tiled_ch1_nca",
+          "mu": 0.002,
+          "N2B_full_ring_bits": 0.9746,
+          "N2C_full_ring_bits": 0.3683,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.9746,
+          "N2C_mean_win_bits": 1.2392,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch1_nca",
+          "mu": 0.005,
+          "N2B_full_ring_bits": 0.6734,
+          "N2C_full_ring_bits": 0.1197,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.6734,
+          "N2C_mean_win_bits": 0.7873,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch1_nca",
+          "mu": 0.01,
+          "N2B_full_ring_bits": 0.2837,
+          "N2C_full_ring_bits": 0.0428,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.2837,
+          "N2C_mean_win_bits": 0.5048,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch1_nca",
+          "mu": 0.02,
+          "N2B_full_ring_bits": 0.1494,
+          "N2C_full_ring_bits": 0.0659,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.1494,
+          "N2C_mean_win_bits": 0.3859,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch1_nca",
+          "mu": 0.04,
+          "N2B_full_ring_bits": 0.0749,
+          "N2C_full_ring_bits": 0.0482,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.0749,
+          "N2C_mean_win_bits": 0.3668,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch1_nca",
+          "mu": 0.06,
+          "N2B_full_ring_bits": 0.0719,
+          "N2C_full_ring_bits": 0.0291,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.0719,
+          "N2C_mean_win_bits": 0.3203,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch2_nca",
+          "mu": 0.002,
+          "N2B_full_ring_bits": 1.3479,
+          "N2C_full_ring_bits": 0.3683,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 1.3479,
+          "N2C_mean_win_bits": 1.2392,
+          "N2B_wins_mean_win": true
+        },
+        {
+          "arch": "N2_B_tiled_ch2_nca",
+          "mu": 0.005,
+          "N2B_full_ring_bits": 0.6705,
+          "N2C_full_ring_bits": 0.1197,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.6705,
+          "N2C_mean_win_bits": 0.7873,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch2_nca",
+          "mu": 0.01,
+          "N2B_full_ring_bits": 0.4053,
+          "N2C_full_ring_bits": 0.0428,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.4053,
+          "N2C_mean_win_bits": 0.5048,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch2_nca",
+          "mu": 0.02,
+          "N2B_full_ring_bits": 0.2,
+          "N2C_full_ring_bits": 0.0659,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.2,
+          "N2C_mean_win_bits": 0.3859,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch2_nca",
+          "mu": 0.04,
+          "N2B_full_ring_bits": 0.137,
+          "N2C_full_ring_bits": 0.0482,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.137,
+          "N2C_mean_win_bits": 0.3668,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch2_nca",
+          "mu": 0.06,
+          "N2B_full_ring_bits": 0.0849,
+          "N2C_full_ring_bits": 0.0291,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.0849,
+          "N2C_mean_win_bits": 0.3203,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch4_nca",
+          "mu": 0.002,
+          "N2B_full_ring_bits": 1.25,
+          "N2C_full_ring_bits": 0.3683,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 1.25,
+          "N2C_mean_win_bits": 1.2392,
+          "N2B_wins_mean_win": true
+        },
+        {
+          "arch": "N2_B_tiled_ch4_nca",
+          "mu": 0.005,
+          "N2B_full_ring_bits": 0.4653,
+          "N2C_full_ring_bits": 0.1197,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.4653,
+          "N2C_mean_win_bits": 0.7873,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch4_nca",
+          "mu": 0.01,
+          "N2B_full_ring_bits": 0.1272,
+          "N2C_full_ring_bits": 0.0428,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.1272,
+          "N2C_mean_win_bits": 0.5048,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch4_nca",
+          "mu": 0.02,
+          "N2B_full_ring_bits": 0.1192,
+          "N2C_full_ring_bits": 0.0659,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.1192,
+          "N2C_mean_win_bits": 0.3859,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch4_nca",
+          "mu": 0.04,
+          "N2B_full_ring_bits": 0.0622,
+          "N2C_full_ring_bits": 0.0482,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.0622,
+          "N2C_mean_win_bits": 0.3668,
+          "N2B_wins_mean_win": false
+        },
+        {
+          "arch": "N2_B_tiled_ch4_nca",
+          "mu": 0.06,
+          "N2B_full_ring_bits": 0.0536,
+          "N2C_full_ring_bits": 0.0291,
+          "N2B_wins_full_ring": true,
+          "N2B_mean_win_bits": 0.0536,
+          "N2C_mean_win_bits": 0.3203,
+          "N2B_wins_mean_win": false
+        }
+      ],
+      "verdict": "KILL overbroad unconditional tiled-dominance claim (N2_B wins only 2/18 on mean-window bits and 1/3 on 50%-retention mu_c due to global pleiotropy vs localized spatial error buffering and multi-channel feedback fragility). SURVIVE sharpened Corollary 1.1: tiled weight-sharing dominates global whole-organism worst-window viability (18/18 across mu=0.002..0.06) and minimal-channel mu_c (N2_B_ch1 = 0.00636 vs N2_C = 0.00268 full-ring / 0.00472 mean-window)."
+    }
+  },
+  "audit3_exp_n3_law3_and_bptt": {
+    "audit_id": "AUDIT_3_EXP_N3_LAW3_AND_BPTT",
+    "elapsed_sec": 0.807,
+    "recomputed_NEURAL_V5_vs_Gate1_V0": {
+      "ECA": {
+        "reported_r": 0.4154,
+        "recomputed_r": 0.4154,
+        "reported_partial_r": 0.1654,
+        "recomputed_partial_r": 0.1654,
+        "recomputed_p_perm_greater": 0.036393,
+        "recomputed_p_perm_twosided": 0.075585,
+        "recomputed_exact_mantel_p": 0.083333,
+        "recomputed_partial_p_perm": 0.244551,
+        "exact_match_r_and_partial": true
+      },
+      "KBN": {
+        "reported_r": 0.7917,
+        "recomputed_r": 0.7917,
+        "reported_partial_r": 0.7018,
+        "recomputed_partial_r": 0.7018,
+        "recomputed_p_perm_greater": 0.0002,
+        "recomputed_p_perm_twosided": 0.0002,
+        "recomputed_exact_mantel_p": 0.008333,
+        "recomputed_partial_p_perm": 0.0004,
+        "exact_match_r_and_partial": true
+      },
+      "TM": {
+        "reported_r": 0.7321,
+        "recomputed_r": 0.7321,
+        "reported_partial_r": 0.587,
+        "recomputed_partial_r": 0.587,
+        "recomputed_p_perm_greater": 0.0002,
+        "recomputed_p_perm_twosided": 0.0004,
+        "recomputed_exact_mantel_p": 0.033333,
+        "recomputed_partial_p_perm": 0.004999,
+        "exact_match_r_and_partial": true
+      }
+    },
+    "matched_NEURAL_V5_vs_ECA_V5": {
+      "ECA_V5_phase_counts": {
+        "P0_TRIVIAL": 30,
+        "P1_FIXED_MEM": 43,
+        "P2_PERIODIC": 108,
+        "P3_COMPLEX": 47,
+        "P4_CHAOTIC": 28
+      },
+      "comparison": {
+        "off_diag_20": {
+          "pearson_r": 0.4079,
+          "spearman_rho": 0.1549,
+          "p_perm_pearson_greater": 0.035793,
+          "p_perm_pearson_twosided": 0.072585,
+          "p_perm_spearman_greater": 0.24975
+        },
+        "full_5x5": {
+          "pearson_r": 0.7103,
+          "spearman_rho": 0.5277
+        },
+        "exact_mantel_120": {
+          "p_mantel_off_diag_r": 0.1,
+          "p_mantel_off_diag_rho": 0.325,
+          "p_mantel_full_5x5_r": 0.075
+        },
+        "beyond_1d_clipped_gaussian_walk": {
+          "best_fit_sigma": 0.58,
+          "r_neural_vs_walk": 0.5426,
+          "r_ref_vs_walk": 0.5896,
+          "partial_r_off_diag_20": 0.1297,
+          "p_perm_partial_greater": 0.30174
+        }
+      },
+      "verdict": "Matching V5 scale-free quantiles on ECA does NOT rescue the 5x5 beyond-1D-walk residual: partial r drops slightly from +0.1654 (p=0.2484) to +0.1297 (p=0.3017, exact Mantel p=0.1000)."
+    },
+    "root_cause_P0_isolation_vs_P1P4_core": {
+      "top_8_largest_disagreements_all_involve_P0": true,
+      "top_10_edge_disagreements": [
+        {
+          "edge": "P4->P0",
+          "involves_P0": true,
+          "NEURAL_V5": -3.1583,
+          "ECA_V0": -0.2789,
+          "ECA_V5": -0.2331,
+          "KBN_V0": -2.1559,
+          "TM_V0": -1.693,
+          "abs_diff_vs_ECA_V0": 2.8793,
+          "abs_diff_vs_ECA_V5": 2.9252
+        },
+        {
+          "edge": "P1->P0",
+          "involves_P0": true,
+          "NEURAL_V5": -2.6935,
+          "ECA_V0": 0.1763,
+          "ECA_V5": 0.1763,
+          "KBN_V0": -1.2934,
+          "TM_V0": -1.0793,
+          "abs_diff_vs_ECA_V0": 2.8698,
+          "abs_diff_vs_ECA_V5": 2.8698
+        },
+        {
+          "edge": "P3->P0",
+          "involves_P0": true,
+          "NEURAL_V5": -3.1116,
+          "ECA_V0": -0.5293,
+          "ECA_V5": -0.4603,
+          "KBN_V0": -2.0848,
+          "TM_V0": -1.543,
+          "abs_diff_vs_ECA_V0": 2.5823,
+          "abs_diff_vs_ECA_V5": 2.6513
+        },
+        {
+          "edge": "P0->P3",
+          "involves_P0": true,
+          "NEURAL_V5": -2.7663,
+          "ECA_V0": -0.4887,
+          "ECA_V5": -0.4762,
+          "KBN_V0": -2.7802,
+          "TM_V0": -2.2042,
+          "abs_diff_vs_ECA_V0": 2.2775,
+          "abs_diff_vs_ECA_V5": 2.29
+        },
+        {
+          "edge": "P0->P4",
+          "involves_P0": true,
+          "NEURAL_V5": -2.4551,
+          "ECA_V0": -0.2781,
+          "ECA_V5": -0.2317,
+          "KBN_V0": -0.9045,
+          "TM_V0": -1.3844,
+          "abs_diff_vs_ECA_V0": 2.177,
+          "abs_diff_vs_ECA_V5": 2.2235
+        },
+        {
+          "edge": "P2->P0",
+          "involves_P0": true,
+          "NEURAL_V5": -2.2907,
+          "ECA_V0": -0.5938,
+          "ECA_V5": -0.6581,
+          "KBN_V0": -1.4426,
+          "TM_V0": -1.4711,
+          "abs_diff_vs_ECA_V0": 1.697,
+          "abs_diff_vs_ECA_V5": 1.6327
+        },
+        {
+          "edge": "P0->P1",
+          "involves_P0": true,
+          "NEURAL_V5": -1.4402,
+          "ECA_V0": 0.1803,
+          "ECA_V5": 0.1803,
+          "KBN_V0": -0.8178,
+          "TM_V0": -1.1213,
+          "abs_diff_vs_ECA_V0": 1.6205,
+          "abs_diff_vs_ECA_V5": 1.6205
+        },
+        {
+          "edge": "P0->P2",
+          "involves_P0": true,
+          "NEURAL_V5": -1.7375,
+          "ECA_V0": -0.6428,
+          "ECA_V5": -0.7092,
+          "KBN_V0": -1.7913,
+          "TM_V0": -1.3898,
+          "abs_diff_vs_ECA_V0": 1.0948,
+          "abs_diff_vs_ECA_V5": 1.0284
+        },
+        {
+          "edge": "P4->P2",
+          "involves_P0": false,
+          "NEURAL_V5": -1.2563,
+          "ECA_V0": -0.2206,
+          "ECA_V5": -0.6133,
+          "KBN_V0": -1.4106,
+          "TM_V0": -0.0786,
+          "abs_diff_vs_ECA_V0": 1.0357,
+          "abs_diff_vs_ECA_V5": 0.6431
+        },
+        {
+          "edge": "P1->P4",
+          "involves_P0": false,
+          "NEURAL_V5": -0.271,
+          "ECA_V0": -1.1253,
+          "ECA_V5": -1.0789,
+          "KBN_V0": -1.2726,
+          "TM_V0": -2.091,
+          "abs_diff_vs_ECA_V0": 0.8544,
+          "abs_diff_vs_ECA_V5": 0.8079
+        }
+      ],
+      "nontrivial_P1_to_P4_12edge_core_r": {
+        "NEURAL_V5_vs_ECA_V0_r": 0.86,
+        "NEURAL_V5_vs_ECA_V5_r": 0.8758,
+        "NEURAL_V5_vs_KBN_V0_r": 0.8756,
+        "NEURAL_V5_vs_TM_V0_r": 0.7863,
+        "NEURAL_V5_vs_ECA_V5_exact_24perm_mantel_p": 0.041667
+      },
+      "diagnosis": "100% of the top 8/20 NEURAL-vs-ECA disagreements are P0 <-> {P1..P4} edges: high-dimensional 116-bit NEURAL (43.4% P0) deeply isolates P0 (-1.44 to -3.16b), matching KBN (-0.82..-2.78b) and TM (-1.08..-2.20b), whereas 8-bit ECA places P0 adjacent to P1 (+0.18b). Excluding P0, the non-trivial {P1..P4} 12-edge core aligns tightly across ALL pairs (NEURAL_V5 vs ECA_V5 r=+0.8758, exact 24-perm Mantel p=0.0417)."
+    },
+    "N3_B_bptt_stepping_stone_audit": {
+      "n_trajectories": 30,
+      "n_started_frozen": 25,
+      "n_frozen_reached_active": 25,
+      "first_active_via_P2": 19,
+      "first_active_direct_P3": 4,
+      "first_active_direct_P4": 2,
+      "P2_stepping_stone_rate_frozen_to_active": 0.76,
+      "direct_P0P1_to_P3P4_rate_frozen_to_active": 0.24,
+      "checkpoint_edges_frozen_to_P2": 54,
+      "checkpoint_edges_frozen_to_P3P4": 6,
+      "checkpoint_edge_P2_share": 0.9,
+      "converged_ge05_count": 15,
+      "converged_ever_visited_P3_or_P4": 0,
+      "converged_end_phase_counts": {
+        "P0_TRIVIAL": 4,
+        "P1_FIXED_MEM": 1,
+        "P2_PERIODIC": 10,
+        "P3_COMPLEX": 0,
+        "P4_CHAOTIC": 0
+      },
+      "subset_ever_touched_P3_or_P4": {
+        "total": 7,
+        "entered_via_P2": 1,
+        "entered_directly_from_P0": 6,
+        "converged_count": 0,
+        "trajectories": [
+          {
+            "traj_id": 10,
+            "init_regime": "low_activity_init",
+            "converged_ge05": false,
+            "final_C_step_cond": 0.39733,
+            "first_p3p4_phase": "P3_COMPLEX",
+            "immediate_predecessor_phase": "P2_PERIODIC",
+            "entered_via_prior_P2": true,
+            "phase_sequence": [
+              0,
+              2,
+              0,
+              0,
+              2,
+              0,
+              2,
+              2,
+              2,
+              3,
+              2
+            ]
+          },
+          {
+            "traj_id": 15,
+            "init_regime": "random_init",
+            "converged_ge05": false,
+            "final_C_step_cond": 0.0,
+            "first_p3p4_phase": "P3_COMPLEX",
+            "immediate_predecessor_phase": "P0_TRIVIAL",
+            "entered_via_prior_P2": false,
+            "phase_sequence": [
+              0,
+              0,
+              0,
+              0,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "traj_id": 17,
+            "init_regime": "random_init",
+            "converged_ge05": false,
+            "final_C_step_cond": 0.273996,
+            "first_p3p4_phase": "P3_COMPLEX",
+            "immediate_predecessor_phase": "P0_TRIVIAL",
+            "entered_via_prior_P2": false,
+            "phase_sequence": [
+              0,
+              3,
+              0,
+              2,
+              0,
+              0,
+              2,
+              2,
+              2,
+              2,
+              3
+            ]
+          },
+          {
+            "traj_id": 18,
+            "init_regime": "random_init",
+            "converged_ge05": false,
+            "final_C_step_cond": 0.341588,
+            "first_p3p4_phase": "P4_CHAOTIC",
+            "immediate_predecessor_phase": "P0_TRIVIAL",
+            "entered_via_prior_P2": false,
+            "phase_sequence": [
+              0,
+              0,
+              0,
+              0,
+              4,
+              2,
+              2,
+              2,
+              0,
+              2,
+              2
+            ]
+          },
+          {
+            "traj_id": 24,
+            "init_regime": "random_init",
+            "converged_ge05": false,
+            "final_C_step_cond": 0.070771,
+            "first_p3p4_phase": "P3_COMPLEX",
+            "immediate_predecessor_phase": "P0_TRIVIAL",
+            "entered_via_prior_P2": false,
+            "phase_sequence": [
+              0,
+              3,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              0
+            ]
+          },
+          {
+            "traj_id": 27,
+            "init_regime": "random_init",
+            "converged_ge05": false,
+            "final_C_step_cond": 0.0,
+            "first_p3p4_phase": "P4_CHAOTIC",
+            "immediate_predecessor_phase": "P0_TRIVIAL",
+            "entered_via_prior_P2": false,
+            "phase_sequence": [
+              0,
+              0,
+              0,
+              4,
+              2,
+              2,
+              2,
+              3,
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "traj_id": 28,
+            "init_regime": "random_init",
+            "converged_ge05": false,
+            "final_C_step_cond": 0.0,
+            "first_p3p4_phase": "P3_COMPLEX",
+            "immediate_predecessor_phase": "P0_TRIVIAL",
+            "entered_via_prior_P2": false,
+            "phase_sequence": [
+              0,
+              3,
+              2,
+              2,
+              3,
+              2,
+              2,
+              3,
+              2,
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      "guardrail_verdict": "CONFIRMED CAVEAT: 76.0% (19/25) of frozen->active entries and 90.0% (54/60) of cross-chasm checkpoint transitions pass via P2, and 100% (15/15) of converged active controllers stay in {P0, P1, P2} (0% visit P3/P4; 4/15 end in homeostatic P0). HOWEVER, among the 7 unconverged trajectories touching P3/P4, 6/7 (85.7%) entered directly from P0 rather than via P2 (only 1/7 via P2). Any overclaim that 'all chaotic/complex BPTT excursions pass through P2' is KILLED."
+    }
+  },
+  "audit4_anchor_circularity_and_tautology": {
+    "audit_id": "AUDIT_4_ANCHOR_CIRCULARITY_AND_TAUTOLOGY",
+    "elapsed_sec": 3.673,
+    "programmatic_static_flags": {
+      "ANCHOR_1_defect_3pct_explicit_coinflip": true,
+      "ANCHOR_1_recut_branches_on_octanol_flag": true,
+      "ANCHOR_1_law1_simplex_skips_2d_lattice_is_coinflip_stub": true,
+      "ANCHOR_2_lazova_transition_cv_tighter_than_fcd1_and_fcd2": true,
+      "ANCHOR_4_hardcodes_h_ic_and_d4_in_phase_classifier": true,
+      "ANCHOR_4_small_noise_sets_noise_on_a1_False": true,
+      "ANCHOR_4_protocol1_vs_protocol2_different_probe_gamma": true,
+      "ANCHOR_5_eval_nca_law1_is_0d_scalar_not_2d_lattice": true
+    },
+    "live_test_4A_anchor4_symmetric_noise": [
+      {
+        "noise_amp_both_cycles": 0.0,
+        "f_0.2": 0.0,
+        "f_A1_0.7": 0.0,
+        "f_1.3": 0.0,
+        "f_A2_1.6": 0.0,
+        "f_2.0": 0.2896,
+        "A1_jump": 0.0,
+        "A2_jump": 0.2896,
+        "slope_below_A1": 0.0,
+        "slope_A1_to_1.3": 0.0,
+        "slope_above_A2": 0.724,
+        "dual_kink_present": false
+      },
+      {
+        "noise_amp_both_cycles": 0.04,
+        "f_0.2": 0.0083,
+        "f_A1_0.7": 0.0417,
+        "f_1.3": 0.1396,
+        "f_A2_1.6": 0.1604,
+        "f_2.0": 0.3687,
+        "A1_jump": 0.0979,
+        "A2_jump": 0.2083,
+        "slope_below_A1": 0.067,
+        "slope_A1_to_1.3": 0.163,
+        "slope_above_A2": 0.521,
+        "dual_kink_present": true
+      },
+      {
+        "noise_amp_both_cycles": 0.08,
+        "f_0.2": 0.0875,
+        "f_A1_0.7": 0.1375,
+        "f_1.3": 0.2667,
+        "f_A2_1.6": 0.3167,
+        "f_2.0": 0.5042,
+        "A1_jump": 0.1292,
+        "A2_jump": 0.1875,
+        "slope_below_A1": 0.1,
+        "slope_A1_to_1.3": 0.215,
+        "slope_above_A2": 0.469,
+        "dual_kink_present": true
+      },
+      {
+        "noise_amp_both_cycles": 0.32,
+        "f_0.2": 0.5271,
+        "f_A1_0.7": 0.6312,
+        "f_1.3": 0.7333,
+        "f_A2_1.6": 0.7937,
+        "f_2.0": 0.8458,
+        "A1_jump": 0.1021,
+        "A2_jump": 0.0521,
+        "slope_below_A1": 0.208,
+        "slope_A1_to_1.3": 0.17,
+        "slope_above_A2": 0.13,
+        "dual_kink_present": false
+      }
+    ],
+    "live_test_4B_anchor4_non_hardcoded_phase_check": [
+      {
+        "strain_gamma": 0.8,
+        "mean_steady_f_act": 0.0,
+        "div3_d2_divergence": 0.0008,
+        "measured_unrepeated_2400bit_2d_D4_lz": 0.0,
+        "div3_hardcoded_phase": "P1_FIXED_MEM",
+        "phase_with_real_2d_D4_lz": "P1_FIXED_MEM"
+      },
+      {
+        "strain_gamma": 2.0,
+        "mean_steady_f_act": 0.0,
+        "div3_d2_divergence": 0.0008,
+        "measured_unrepeated_2400bit_2d_D4_lz": 0.0,
+        "div3_hardcoded_phase": "P1_FIXED_MEM",
+        "phase_with_real_2d_D4_lz": "P1_FIXED_MEM"
+      },
+      {
+        "strain_gamma": 2.5,
+        "mean_steady_f_act": 0.5196,
+        "div3_d2_divergence": 0.0017,
+        "measured_unrepeated_2400bit_2d_D4_lz": 0.9645,
+        "div3_hardcoded_phase": "P4_CHAOTIC",
+        "phase_with_real_2d_D4_lz": "P4_CHAOTIC"
+      },
+      {
+        "strain_gamma": 3.0,
+        "mean_steady_f_act": 0.5954,
+        "div3_d2_divergence": 0.2833,
+        "measured_unrepeated_2400bit_2d_D4_lz": 0.9551,
+        "div3_hardcoded_phase": "P4_CHAOTIC",
+        "phase_with_real_2d_D4_lz": "P4_CHAOTIC"
+      },
+      {
+        "strain_gamma": 3.5,
+        "mean_steady_f_act": 0.6333,
+        "div3_d2_divergence": 0.3771,
+        "measured_unrepeated_2400bit_2d_D4_lz": 0.9481,
+        "div3_hardcoded_phase": "P4_CHAOTIC",
+        "phase_with_real_2d_D4_lz": "P4_CHAOTIC"
+      }
+    ],
+    "per_anchor_circularity_audit": {
+      "ANCHOR_1_Planaria": {
+        "A_directly_constrained_by_published_data": [
+          "Durant et al. (2017): 127 uM 1-octanol for 72h -> 25% 2H, 72% cryptic 1H, 3% other anomaly; cryptic-1H worms persist in yielding 2H upon plain-water recuts without genetic mutation.",
+          "DATA-LEVEL LAW-1 TEST (NON-CIRCULAR): Identical pre-recut gross morphology Y_pre=1H yielding distinct plain-water recut distributions (cryptic-1H vs WT-1H) mathematically proves I(History; Y_recut | Y_pre=1H) > 0, falsifying any memoryless dim_Z=0 model purely from published data."
+        ],
+        "B_genuine_noncircular_mechanistic_twin_tests": [
+          "test_b_percolation_sweep_2d: Real 12x12 active excitable gap-junction relay vs passive leaky diffusion on random site-diluted lattices hugs exact 2D spanning probability P_span(f,2D)*H(S) with R^2=0.9977, MAE=0.0125b across f in [0..0.8] (f_c=0.4073), and permanent 4x4 central hole detour preserves C_equi=1.000b."
+        ],
+        "C_circular_tuned_or_tautological_features": [
+          "TAUTOLOGICAL TOY STUB (test_c_law1_simplex_1bit_Y, lines 442-520): eval_anchor1_law1_simplex NEVER simulates the 12x12 bioelectric lattice! It is a 10-line Bernoulli coin-flip channel (p=w_clamp -> clamp+store Z; 1-w_clamp -> pass K/D) that obeys C_mem + C_step_cond <= 1.0 by algebraic construction.",
+          "HAND-TUNED & FLAG-INJECTED RECUT PERSISTENCE (test_a, lines 337-350, 424-428): 3% anomaly rate is an explicit `rng.random() < 0.03` coin flip; 25%/72% is tuned via threshold `0.160`; cryptic-1H trunk Z is manually overwritten post-washout (`+0.50`) and manually restored on recut via `elif octanol_treated and prev_outcome == 0: Z_work = Z_in` rather than purely autonomous PDE metastability. dim_Z=0 recut MI=0.000 is true by construction (faithful illustration of the data-level impossibility theorem)."
+        ],
+        "overall_audit_grade": "MIXED_GENUINE_DATA_AND_PERCOLATION_BUT_TOY_SIMPLEX_STUB"
+      },
+      "ANCHOR_2_Ecoli_Chemotaxis": {
+        "A_directly_constrained_by_published_data": [
+          "Alon et al. (1999): WT adaptation precision 0.98 +/- 0.05 to 1.0 mM L-aspartate across 0.4-6.0x CheR (100x plasmid induction), while adaptation time scales >20x (23 +/- 2 min -> ~1 min) and steady tumbling varies ~3x.",
+          "Lazova et al. (2011): MeAsp FCD holds in [0.018, 0.23] mM (FCD_1) and [0.82, 10.3] mM (FCD_2), failing below 0.018 mM.",
+          "DATA-LEVEL LAW-1 TEST (NON-CIRCULAR): Robust exact adaptation across orders of magnitude of attractant requires an internal sink (methylation Z) absorbing D while erasing steady-state D from output Y."
+        ],
+        "B_genuine_noncircular_mechanistic_twin_tests": [
+          "Real Barkai-Leibler / Yi-Doyle integral feedback ODE + two-band MWC receptor model integrated dynamically under transient kick K, sustained step D, 1-edit knockout (C_step_cond 3.000 -> 0.000b), leaky proportional mutation (0.072b), and 2-decade CheR sweep (P in [0.9927, 0.9999], tau ratio 87.8x)."
+        ],
+        "C_circular_tuned_or_tautological_features": [
+          "MECHANISTIC-TWIN CONSISTENCY (NOT INDEPENDENT SURPRISE): Adopting Yi-Doyle zero-leak dm/dt = k_R(1-a) - k_B*a algebraically forces steady-state a* = k_R/(k_R+k_B) independent of L and a(0), so C_mem=0 and P=1.0 follow analytically from the ODE class; MWC affinities (0.015/0.40/0.75/30.0 mM) and k_r_phys=0.24 are pre-calibrated to Lazova/Alon scales.",
+          "UNMODELED FCD TRANSITION GAP EXPOSED: In test_d_lazova_fcd_regimes, the twin's transition band [0.23, 0.82] mM actually had peak_cv = 0.0019 \u2014 tighter than FCD_1 (0.0447) and FCD_2 (0.0383)! The two log-sensing bands overlapped smoothly instead of reproducing Lazova's empirical transition breakdown."
+        ],
+        "overall_audit_grade": "STRONG_MECHANISTIC_CONSISTENCY_WITH_MINOR_FCD_TRANSITION_CAVEAT"
+      },
+      "ANCHOR_3_Toggle_vs_Repressilator": {
+        "A_directly_constrained_by_published_data": [
+          "Gardner et al. (2000): Even N=2 genetic toggle switch exhibits bistable molecular memory with hysteresis (2.0 mM IPTG induction) -> P1_FIXED_MEM.",
+          "Elowitz & Leibler (2000): Odd N=3 repressilator exhibits sustained periodic oscillations (160 +/- 40 min in >=40% of cells) -> P2_PERIODIC."
+        ],
+        "B_genuine_noncircular_mechanistic_twin_tests": [
+          "STRONGEST NON-CIRCULAR MECHANISTIC TWIN OF ALL 5 ANCHORS: Uses a SINGLE unified 2-stage mRNA+protein Hill ODE for both N=2 and N=3, runs the actual Gate 1 objective 5-phase classifier (H_ic, activity, D2, D4_lz), runs real transient 80-min IPTG/aTc pulses vs sustained steps (non-trivial enough to cause a genuine Div II interval miss on Repressilator m=3 C_mem = 1.129b > 1.000b!), and executes 50 real +/-20% 1-parameter local edits (50/50 phase preserved, 0 P1<->P2 crossings) vs real global edge-sign parity flips."
+        ],
+        "C_circular_tuned_or_tautological_features": [
+          "Standard kinetic calibration: parameters (alpha=2.4, dm=0.32, dp=0.047, bp=0.22, K=1.6, n=3.0, sigma=0.33) tuned to reproduce ~160 +/- 40 min period and <2.0 mM IPTG switching.",
+          "Minor caveats: stochastic twin oscillates in 100% of cells (published: >=40%), N=2 odd sign-flip [+1,-1] has weak activity = 0.0463 (barely above 0.01 threshold), and K (80-min pulse) vs D (560-min step) is a dual-schedule continuous ODE probe (though both variants STILL stay strictly inside the m=1 and m=3 simplexes!)."
+        ],
+        "overall_audit_grade": "STRONGEST_NONCIRCULAR_TWIN"
+      },
+      "ANCHOR_4_Sheared_Suspensions": {
+        "A_directly_constrained_by_published_data": [
+          "Keim et al. (2013) & Paulsen et al. (2014): Inert non-Brownian particle suspensions (phi in [0.35, 0.40], zero genes, zero learning) self-organize under cyclic shear into reversible steady states encoding largest strain amplitude; larger sustained strain erases smaller prior memories; alternating strains yield transient dual memory erased in noiseless steady state; controlled noise restores indefinite multi-memory coexistence."
+        ],
+        "B_genuine_noncircular_mechanistic_twin_tests": [
+          "GENUINE NON-CIRCULAR SOFT-MATTER PHYSICS SIMULATOR: Exact 2D analytical closest-approach colliding hard-disk shear dynamics (N=80, phi=0.38, zero genes/learning) reproduces emergent absorbing-to-diffusive transition (f_act=0.000 for gamma<=2.0 -> 0.6225 at gamma=2.5), emergent LAW-1 cross-substrate isomorphism (C_mem=1.543b; after overdrive D, C_mem_after_D=0.000b, I(D;Z|Y)=0.793b, C_step_cond=0.793b <= 2.0b), and emergent transient->erased->noise-restored dual memory.",
+          "RED-TEAM SYMMETRIC NOISE VERIFICATION PASSED: Even when Div III's asymmetric `noise_on_a1=False` shortcut is REMOVED and symmetric noise is applied on BOTH A2 and A1 cycles, small noise (0.04 and 0.08) STILL restores the dual-memory slope kink!"
+        ],
+        "C_circular_tuned_or_tautological_features": [
+          "HARD-CODED PHASE CLASSIFIER INPUTS (lines 1684-1685): `h_ic_est = 0.85 if (mean_late_f < 0.01 ...)` and `d4_est = 0.80 if mean_late_f >= 0.10 else 0.0` forced `P1_FIXED_MEM` and `P4_CHAOTIC` without measuring LZ complexity (real D2 at gamma=2.5 was 0.0017 and 0.28-0.38 at gamma=3.0-3.5, ALL < 0.55). HOWEVER, our independent unrepeated 2,400-bit 2D spatiotemporal per-particle LZ check confirms real D4_lz jumps from 0.0000 (gamma<=2.0) to 0.948-0.960 (gamma>=2.5), genuinely validating the underlying P1_FIXED_MEM -> P4_CHAOTIC physics once the shortcut is removed!",
+          "ASYMMETRIC NOISE SHORTCUT (line 1818): Div III ran small noise with `noise_on_a1=False` (noise only on A2, zero on A1) vs large noise with `noise_on_a1=True`, though our live symmetric-noise test confirms the physical effect survives symmetrically.",
+          "PROBE SCALE MISMATCH: Evaluated on m=2.0 bits (not blind packet's m=3.0) with different probe strains in Protocol 1 (gamma_probe=1.65) vs Protocol 2 (gamma_probe=1.20)."
+        ],
+        "overall_audit_grade": "GENUINE_EMERGENT_PHYSICS_WITH_HARDCODED_PHASE_WRAPPER"
+      },
+      "ANCHOR_5_NCA_and_LLM_Collapse": {
+        "A_directly_constrained_by_published_data": [
+          "Part A (Mordvintsev et al. 2020): 2D weight-shared NCA uses 16 channels/cell (4 visible + 12 hidden), ~8,000 shared local params, 3x3 Sobel + identity filters, regenerating complex morphologies after large permanent hole damage.",
+          "Part B (Shumailov et al. 2024): OPT-125m on WikiText-2 degrades from Gen-0 PPL=34.0 to Gen-9 0%-anchor PPL~53.0 (1.559x), whereas 10% real-data anchoring holds Gen-9 PPL~37.0 (1.088x; 0%/10% ratio = 1.432x). Directly supports unanchored drift > anchored stabilization without any twin assumptions."
+        ],
+        "B_genuine_noncircular_mechanistic_twin_tests": [
+          "Part A 2D Hole-Regeneration Test (_sim_nca_hole_repair): Genuine prime 11x11 2D Sobel+identity lattice with permanent 3x3 hole shows asymmetric morphology recovery collapsing from 91.1% (dim_Z>0) to 46.4% (dim_Z=0).",
+          "Part A LAW-2 64-Rule 2D Ensemble (lines 2078-2142): Genuine 64 random strictly weight-shared 1-channel 2D rules on prime 11x11 lattice given a real neighboring site as candidate external sink Z -> 0/64 reach interior coexistence (max min = 0.2954b), non-tautologically confirming Sharpened LAW-2.",
+          "Part B Out-of-Sample 10%-Anchor Prediction: After calibrating multinomial+tail-sharpening parameters to Gen-0 (34.0) and Gen-9 0% (53.24 vs ~53.0), the 10% real-anchor curve predicts Gen-9 PPL=38.84 (published ~37.0; ratio 1.371x vs 1.432x)."
+        ],
+        "C_circular_tuned_or_tautological_features": [
+          "TAUTOLOGICAL 0D SCALAR STUB IN Part A (_eval_nca_law1, lines 2006-2072): _eval_nca_law1 NEVER runs the 11x11 2D Sobel NCA! For dim_Z>0 it runs a 0D 2-variable scalar integral loop (forcing C_mem=0, C_step_cond=2.0 by construction), and for dim_Z=0 it literally appends `z_vals.append(0.0)` (line 2056), making I(D;Z|Y)=0.000 and C_step_cond=0.000 a pure definitional tautology!",
+          "Part B TUNING & SIMULATED INTERMEDIATE POINTS: zipf s=1.242124 is bisected to exact PPL_0=34.0, and tail_pow=1.046/M=120000/floor=0.0002 are tuned to match Gen-9 0%=53.24; intermediate G1..G8 points (and Eigen R^2=0.8492) are purely simulated twin outputs, NOT empirical measurements from Shumailov et al. (2024)."
+        ],
+        "overall_audit_grade": "MIXED_GENUINE_HOLE_AND_64RULE_LAW2_AND_PUBLISHED_LLM_DATA_BUT_0D_TAUTOLOGICAL_LAW1_STUB"
+      }
+    },
+    "summary_verdict": "ZERO invented paper numbers, and all 5 anchors contain genuine raw-data constraints or genuine non-circular mechanistic tests (strongest: ANCHOR_3 unified ODE, ANCHOR_4 disk physics, ANCHOR_1 2D percolation & data-level cryptic-1H state tax, ANCHOR_5 2D hole-repair & 64-rule LAW-2 ensemble & raw Shumailov Gen-0/Gen-9 PPL). HOWEVER, Division VI EXPOSES three critical twin shortcuts that MUST be stripped from any overstated empirical claims: (1) ANCHOR_1 test_c_law1_simplex is a 0D Bernoulli coin-flip stub that never runs the 2D lattice; (2) ANCHOR_5 Part A _eval_nca_law1 is a 0D scalar integrator with hard-coded z=0.0 for dim_Z=0; (3) ANCHOR_4 test_b hard-coded h_ic_est=0.85 and d4_est=0.80 inside classify_phase (and used asymmetric noise_on_a1=False, though symmetric noise passes our independent stress test)."
+  },
+  "audit5_final_master_verdict_table": [
+    {
+      "target": "LAW-1 (Shared-Port Capacity Simplex, Conditional Ashby Sink & Dual-Schedule State Tax)",
+      "gate1_verdict": "SURVIVE_SHARPENED",
+      "gate2_verdict": "SURVIVE_CONFIRMED",
+      "final_authoritative_verdict": "SURVIVE_SHARPENED",
+      "evidence_summary": "EXP_N1: 15/15 PASS (same_schedule global max = 3.0000b across 90 runs on bit_sum & int8; Pareto rho = -0.9998; dim_Z=0 C_step_cond = 0.0000b across 90 runs; dual_schedule dim_Z=4 reaches 6.0000b with zero Z supervision, independently confirmed via non-kmeans orthant CMI = 2.6345b). EXP_N2 protocol mismatch RESOLVED: under strict same_schedule (d_kick===d_step), 0 violations (global max = 3.0000 <= 3.0000b across all 25 runs). Real-data anchors: 5/5 obey LAW-1 (strongest non-circular support: Durant 2017 cryptic-1H state tax, E. coli chemotaxis integral sink, Gardner/Elowitz ODE, Keim/Paulsen sheared disks; stripping ANCHOR_1/5 0D stubs).",
+      "caveats_and_killed_subclaims": "Gate 1 killed universal |Z|_min=3 (1.585b) -> sharpened to |Z|>=2 (1.000b) and killed unconditional I(D;Z). Gate 2 flags ANCHOR_1 test_c and ANCHOR_5 _eval_nca_law1 as 0D illustrative stubs rather than 2D lattice tests."
+    },
+    {
+      "target": "LAW-2 + Algorithmic Channel Sandwich (Full-Symmetry Interior Exclusion, Channel Tax & Eigen Noisy-Copy Ceiling)",
+      "gate1_verdict": "SURVIVE_SHARPENED",
+      "gate2_verdict": "SURVIVE_SHARPENED_WITH_EIGEN_COROLLARY_1_1",
+      "final_authoritative_verdict": "SURVIVE_SHARPENED",
+      "evidence_summary": "Full-symmetry exclusion strongly confirmed on trained neural networks: N2_A (strict tiled 1-ch NCA) gets 0.000b C_step_cond & 0/5 coexistence in Div IV dual_schedule AND 0/3 >=0.5b under strict same_schedule (lam=0.5 mean_min=0.2373b, inside [0, 0.45]), while orthogonal hidden channels N2_B unlock interior coexistence under BOTH dual-schedule (100% >=1.0b at ch=2,4) AND strict same_schedule (lam=0.5: N2_B_ch2 mean_min=0.8071b 3/3 >=0.5b; N2_B_ch4 mean_min=0.8095b 3/3 >=0.5b, all strictly inside C_sum<=3.000b!). ANCHOR_5 Part A confirms 0/64 1-channel 2D rules break interior void and 3x3 hole fidelity drops 91.1% -> 46.4%.",
+      "caveats_and_killed_subclaims": "TWO Gate 2 sub-claims KILLED & logged to DEAD_ENDS.jsonl: (1) Overbroad unconditional Eigen tiled-dominance across ALL metrics (N2_B loses 16/18 on mean single-window retained bits for mu>=0.005 and 2/3 on 50%-retention mu_c due to global pleiotropy vs spatial error buffering; survives strictly as Corollary 1.1: tiled dominates whole-organism worst-window viability 18/18 & minimal-channel ch1 mu_c). (2) Div II's prediction of easy dim_Z=0 spatial-heterogeneity coexistence in N2_C (3/3 FAILs: 1/5 >=0.5b, 0/5 >=1.0b, mean_min=0.294b)."
+    },
+    {
+      "target": "LAW-3 (Scale-Free 1-Edit Behavioral Adjacency, Bifurcation Topology & BPTT Stepping Stones)",
+      "gate1_verdict": "SURVIVE_SHARPENED",
+      "gate2_verdict": "SURVIVE_SHARPENED_WITH_P0_AND_BPTT_CAVEATS",
+      "final_authoritative_verdict": "SURVIVE_SHARPENED",
+      "evidence_summary": "Scale-free V5 1-bit-flip neural adjacency strongly replicates Gate 1 KBN (r=+0.7917, partial +0.7018 p=0.0008, Mantel 0.0083) and TM (r=+0.7321, partial +0.5870 p=0.0052, Mantel 0.0333), with exact universal 2-feature bifurcation signs (P3<->P4 = +0.950/+1.189 > 0; 6/6 P1-chasm edges negative, mean -1.286; 5/5 positive diagonal lifts). Excluding genome-size-dependent P0 isolation, the non-trivial {P1..P4} core aligns across ALL pairs including NEURAL_V5 vs ECA_V5 (r=+0.8758, exact 24-perm Mantel p=0.0417). N3_B BPTT: 76.0% (19/25) of frozen->active entries & 90.0% (54/60) of transitions go via P2; 15/15 converged controllers avoid P3/P4 (0%). ANCHOR_3 confirms 50/50 local edits preserve phase (0 P1<->P2 crossings) while parity flips jump the chasm.",
+      "caveats_and_killed_subclaims": "TWO Gate 2 sub-claims KILLED & logged to DEAD_ENDS.jsonl: (1) Universal 5x5 beyond-1D-walk partial r significance (p<0.05) across all pairs including 116-bit NEURAL vs 8-bit ECA (fails vs ECA_V0 partial r=+0.1654 p=0.2484 AND matched ECA_V5 partial r=+0.1297 p=0.3017 due to P0 isolation). (2) Any overclaim that all P3/P4 BPTT excursions pass through P2 (6/7 = 85.7% of unconverged P3/P4 touches jumped directly P0->P3/P4)."
+    },
+    {
+      "target": "Target 3 / LAW-4 (Continuous Logical Depth vs. Unencoded Agency Critical Law)",
+      "gate1_verdict": "KILL",
+      "gate2_verdict": "CONFIRMED_KILL_REINFORCED",
+      "final_authoritative_verdict": "KILL",
+      "evidence_summary": "Killed in Gate 1 across 6 estimators (D1..D4 + D5/D6, 0/6 pass 3/3 formalisms; raw agency peaks in P2_PERIODIC advection). Independently reinforced in Gate 2 EXP_N3_B: 100% (15/15) of BPTT-converged active controllers operate in low-complexity periodic/fixed regimes (10 P2_PERIODIC, 4 homeostatic P0_TRIVIAL, 1 P1_FIXED_MEM; 0 P3_COMPLEX, 0 P4_CHAOTIC), and 0/7 trajectories touching P3/P4 converged.",
+      "caveats_and_killed_subclaims": "Remains permanently in DEAD_ENDS.jsonl (H_GATE1_TARGET3_CONTINUOUS_DEPTH_AGENCY_SCALING)."
+    },
+    {
+      "target": "Target 4 (Real-Data Bell Test & Blind Empirical Prediction across 5 Real-World Anchors)",
+      "gate1_verdict": "NOT_APPLICABLE_GATE2_TARGET",
+      "gate2_verdict": "SURVIVE_WITH_METHODOLOGICAL_CAVEATS",
+      "final_authoritative_verdict": "SURVIVE_SHARPENED",
+      "evidence_summary": "Cryptographically verified zero-leak blind pre-registration (22/22 ledger verified, 0/51+35 banned-token leaks, 0 invented paper numbers across 5 anchors, strict UTC causality 10:04:10Z < 11:50:34Z/12:07:23Z < 06:16:16Z). Blind scoring: 42/47 strict PASS (89.4%), 44/47 PASS+PARTIAL (93.6%), 3 honest quantitative interval misses (Repressilator m=3 C_mem 1.129 vs [0,1], NCA fixed-morphology C_mem 0.0 vs [0.5,1.5], planaria cryptic-1H MI 0.103 vs [0.25,1.0]), and 0/5 empirical Bell-test violations of LAW-1, Sharpened LAW-2, LAW-3, or Percolation/Eigen bounds.",
+      "caveats_and_killed_subclaims": "Red Team strips 3 circular/shortcut twin components from evidential weight: ANCHOR_1 test_c 0D coin-flip simplex stub, ANCHOR_5 _eval_nca_law1 0D scalar stub with hard-coded z=0, and ANCHOR_4 hard-coded h_ic_est/d4_est phase inputs (noting also ANCHOR_2's over-tight MWC transition CV=0.0019). The 0/5 Bell-test survival stands strictly on the verified raw published empirical facts + non-circular physical/ODE/2D-lattice twin results."
+    }
+  ],
+  "audit5_new_gate2_dead_ends": [
+    {
+      "hypothesis_id": "H_GATE2_EIGEN_UNCONDITIONAL_TILED_DOMINANCE_ALL_METRICS",
+      "target": "Gate 2 EXP_N2 / Algorithmic Channel Sandwich (Unconditional Tiled vs Unshared Eigen Dominance)",
+      "killed_by": "div6_redteam",
+      "reason": "Falsified in EXP_N2 Part B across 5-generation 4-bit noisy parameter copying (mu in [0.002..0.06]): low-K weight-shared tiled NCAs (N2_B, K_4bit=224-524b) LOSE 16/18 comparisons (win only 2/18, both at mu=0.002) against high-K unshared per-site MLPs (N2_C, K_4bit=1984b) on mean single-window retained bits (N2_C beats ALL three N2_B variants for every mu >= 0.005) because unshared weights localize bit-flip damage to single windows while shared-weight mutations inflict global pleiotropy across all 4 windows. Furthermore, 2/3 N2_B variants (C_hidden=2: mu_c=0.00159; C_hidden=4: mu_c=0.00174) have LOWER 50%-retention mu_c than N2_C (0.00268 full-ring, 0.00472 mean-window) due to multi-channel feedback fragility. Survives ONLY as sharpened Corollary 1.1: tiled weight-sharing dominates whole-organism worst-window viability (18/18) and minimal-channel ch1 mu_c (0.00636).",
+      "metrics": {
+        "N2B_wins_full_ring_min_win_bits": "18/18",
+        "N2B_wins_mean_single_window_bits": "2/18",
+        "N2B_wins_mu_c_50pct_full_ring": "1/3",
+        "N2B_wins_mu_c_50pct_mean_window": "1/3",
+        "mu_c_full_ring": {
+          "N2_B_ch1": 0.00636,
+          "N2_B_ch2": 0.00159,
+          "N2_B_ch4": 0.00174,
+          "N2_C": 0.00268
+        },
+        "mu_c_mean_window": {
+          "N2_B_ch1": 0.00636,
+          "N2_B_ch2": 0.00159,
+          "N2_B_ch4": 0.00174,
+          "N2_C": 0.00472
+        }
+      }
+    },
+    {
+      "hypothesis_id": "H_GATE2_LAW3_UNIVERSAL_5X5_NON1D_PARTIAL_R_NEURAL_VS_ECA",
+      "target": "Gate 2 EXP_N3 / LAW-3 (Universal p<0.05 Full 5x5 Beyond-1D-Walk Partial Correlation Including NEURAL vs ECA)",
+      "killed_by": "div6_redteam",
+      "reason": "Falsified on high-dimensional 116-bit 4-bit quantized neural networks (N3_A) vs 8-bit ECA even under primary scale-free quantile V5 calibration: NEURAL_V5 vs ECA_V0 yields beyond-1D-walk partial r = +0.1654 (p = 0.2484, exact Mantel p = 0.0833), and matching V5 quantiles on ECA (NEURAL_V5 vs ECA_V5) yields an even weaker partial r = +0.1297 (p = 0.3017, exact Mantel p = 0.1000, Spearman rho = +0.1549). Root cause: 8/8 largest edge disagreements involve P0_TRIVIAL isolation (116-bit NEURAL isolates P0 at -1.44..-3.16b like KBN/TM, whereas 8-bit ECA places P0 adjacent to P1 at +0.18b). Excluding P0, the non-trivial {P1..P4} core aligns strongly (NEURAL_V5 vs ECA_V5 r = +0.8758, exact 24-perm Mantel p = 0.0417).",
+      "metrics": {
+        "NEURAL_V5_vs_ECA_V0_partial_r": 0.1654,
+        "NEURAL_V5_vs_ECA_V0_partial_p": 0.24835,
+        "NEURAL_V5_vs_ECA_V5_partial_r": 0.1297,
+        "NEURAL_V5_vs_ECA_V5_partial_p": 0.30174,
+        "NEURAL_V5_vs_ECA_V5_mantel_p": 0.1,
+        "P1_to_P4_core_r_vs_ECA_V5": 0.8758,
+        "top8_disagreements_all_P0": true
+      }
+    },
+    {
+      "hypothesis_id": "H_GATE2_N3B_ALL_P3P4_BPTT_EXCURSIONS_VIA_P2",
+      "target": "Gate 2 EXP_N3_B / LAW-3 (Universal P2 Stepping-Stone Prerequisite for All P3/P4 BPTT Excursions)",
+      "killed_by": "div6_redteam",
+      "reason": "Falsified on the subset of N3_B QAT-STE BPTT trajectories touching P3_COMPLEX or P4_CHAOTIC: while 76.0% (19/25) of frozen->active cross-chasm entries and 90.0% (54/60) of checkpoint edges enter active regimes via P2_PERIODIC and 100% (15/15) of converged active controllers never visit P3/P4, 6/7 (85.7%) of the unconverged random-init trajectories that transiently touched P3/P4 jumped directly P0 -> P3/P4 at checkpoint resolution (only 1/7 = 14.3% entered P3/P4 via P2). Thus P2 is the dominant bridge for successful active-control training, NOT a universal prerequisite for unconverged chaotic excursions.",
+      "metrics": {
+        "frozen_to_active_via_P2_frac": 0.76,
+        "converged_visiting_P3P4": "0/15",
+        "P3P4_excursions_via_P2": "1/7",
+        "P3P4_excursions_direct_from_P0": "6/7",
+        "P3P4_excursions_converged": "0/7"
+      }
+    },
+    {
+      "hypothesis_id": "H_GATE2_N2C_EASY_ZERO_HIDDEN_SPATIAL_COEXISTENCE",
+      "target": "Gate 2 EXP_N2 / Div II Prediction (High BPTT Interior Coexistence via dim_Z=0 Spatial Heterogeneity Alone)",
+      "killed_by": "div6_redteam",
+      "reason": "Falsified by 3/3 strict FAILs in EXP_N2: Div II predicted unshared per-site MLPs without hidden channels (N2_C, Delta_K_hetero=1860b, Delta_K_chan=0) would reach ge05>=60%, ge10>=20%, mean_min in [0.60, 1.50] under BPTT. Observed: only 1/5 seeds (20%) reached >=0.5b on mean-window coexistence, 0/5 (0%) reached >=1.0b, mean_min = 0.2944b, and 0/5 achieved >=0.5b on worst-window whole-ring coexistence (min_win_coex = 0.000b across all 5 seeds). Local orthogonal hidden channels (Delta_K_chan > 0) are vastly more learnable than spatial heterogeneity alone.",
+      "metrics": {
+        "predicted_ge05_min": 0.6,
+        "observed_ge05_frac": 0.2,
+        "predicted_ge10_min": 0.2,
+        "observed_ge10_frac": 0.0,
+        "predicted_mean_min_interval": [
+          0.6,
+          1.5
+        ],
+        "observed_mean_min": 0.2944,
+        "observed_worst_window_coex_all5": 0.0
+      }
+    }
+  ]
+}

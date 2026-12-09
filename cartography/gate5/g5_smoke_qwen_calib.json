@@ -1,0 +1,250 @@
+{
+  "dead_rock_1b": {
+    "c_equi": 0.0,
+    "c_mem": 0.0,
+    "c_step_cond": 0.0,
+    "expected_p1_chance": 0.0625,
+    "expected_p2_chance": 0.0625,
+    "is_dead_rock": true,
+    "kind": "dead_rock",
+    "label": "G5_1B_QWEN05B_INCONTEXT_VARBIND_DeadRock_ZeroHead",
+    "model": "Qwen/Qwen2.5-0.5B",
+    "p1_full_vocab_acc": 0.0,
+    "p1_restricted_16way_acc": 0.0625,
+    "p2_full_vocab_acc": 0.0,
+    "p2_restricted_acc": 0.0625,
+    "passed": true,
+    "suite": "G5_1B_QWEN05B_INCONTEXT_VARBIND",
+    "task": "INCONTEXT_VARBIND"
+  },
+  "estimated_usd": 0.11556458221233334,
+  "lr_curves": {
+    "G5_1B_QWEN05B_INCONTEXT_VARBIND": {
+      "1.5e-05": {
+        "curve": [
+          [
+            0,
+            0.0
+          ],
+          [
+            20,
+            0.6113
+          ],
+          [
+            40,
+            0.709
+          ],
+          [
+            60,
+            0.8105
+          ],
+          [
+            80,
+            0.9961
+          ],
+          [
+            100,
+            0.9805
+          ],
+          [
+            120,
+            1.0
+          ],
+          [
+            140,
+            1.0
+          ],
+          [
+            160,
+            1.0
+          ],
+          [
+            180,
+            0.998
+          ],
+          [
+            200,
+            0.9336
+          ]
+        ],
+        "elapsed_sec": 63.799056832999995,
+        "summary": {
+          "best_p2_acc": 1.0,
+          "c_equi_final": 3.6082115804425245,
+          "c_mem_final": 0.0,
+          "c_mem_init": 0.04244600747588871,
+          "c_step_cond_final": 3.573142822576169,
+          "delta_w_fro_final": 3.3643393840269327,
+          "delta_w_fro_step0": 0.0,
+          "early_auc_50pct": 0.7234375,
+          "final_p2_acc": 0.93359375,
+          "final_p2_acc_alt": 0.94140625,
+          "final_p2_acc_restricted": 0.93359375,
+          "full_auc": 0.8572265625,
+          "hit_80": true,
+          "joint_p1_plus_p2_final": 0.93359375,
+          "p1_recall_16way_final": 0.0859375,
+          "p1_recall_16way_init": 0.0703125,
+          "p1_recall_at_p2_80": 0.0,
+          "p1_recall_final": 0.0,
+          "p1_recall_init": 0.0,
+          "p1_recall_step0": 0.0,
+          "p2_acc_restricted_step0": 0.080078125,
+          "p2_acc_step0": 0.0,
+          "steps_to_80": 60.0
+        }
+      },
+      "3e-05": {
+        "curve": [
+          [
+            0,
+            0.0
+          ],
+          [
+            20,
+            0.5957
+          ],
+          [
+            40,
+            0.6602
+          ],
+          [
+            60,
+            0.623
+          ],
+          [
+            80,
+            0.6172
+          ],
+          [
+            100,
+            0.5859
+          ],
+          [
+            120,
+            0.6602
+          ],
+          [
+            140,
+            0.6426
+          ],
+          [
+            160,
+            0.5938
+          ],
+          [
+            180,
+            0.877
+          ],
+          [
+            200,
+            0.9727
+          ]
+        ],
+        "elapsed_sec": 57.924271116,
+        "summary": {
+          "best_p2_acc": 0.97265625,
+          "c_equi_final": 3.828619686214592,
+          "c_mem_final": 0.0,
+          "c_mem_init": 0.028562459595965987,
+          "c_step_cond_final": 3.805037800690729,
+          "delta_w_fro_final": 7.2071394391476105,
+          "delta_w_fro_step0": 0.0,
+          "early_auc_50pct": 0.5578125,
+          "final_p2_acc": 0.97265625,
+          "final_p2_acc_alt": 0.978515625,
+          "final_p2_acc_restricted": 0.97265625,
+          "full_auc": 0.6341796875,
+          "hit_80": true,
+          "joint_p1_plus_p2_final": 0.97265625,
+          "p1_recall_16way_final": 0.0859375,
+          "p1_recall_16way_init": 0.0703125,
+          "p1_recall_at_p2_80": 0.0,
+          "p1_recall_final": 0.0,
+          "p1_recall_init": 0.0,
+          "p1_recall_step0": 0.0,
+          "p2_acc_restricted_step0": 0.083984375,
+          "p2_acc_step0": 0.0,
+          "steps_to_80": 180.0
+        }
+      },
+      "5e-05": {
+        "curve": [
+          [
+            0,
+            0.0
+          ],
+          [
+            20,
+            0.625
+          ],
+          [
+            40,
+            0.6621
+          ],
+          [
+            60,
+            0.6113
+          ],
+          [
+            80,
+            0.6426
+          ],
+          [
+            100,
+            0.5742
+          ],
+          [
+            120,
+            0.6855
+          ],
+          [
+            140,
+            0.627
+          ],
+          [
+            160,
+            0.5996
+          ],
+          [
+            180,
+            0.6133
+          ],
+          [
+            200,
+            0.6523
+          ]
+        ],
+        "elapsed_sec": 57.93169980099998,
+        "summary": {
+          "best_p2_acc": 0.685546875,
+          "c_equi_final": 1.9553755440513148,
+          "c_mem_final": 0.04298971828555422,
+          "c_mem_init": 0.028562459595965987,
+          "c_step_cond_final": 1.9703806412038989,
+          "delta_w_fro_final": 12.5699967201504,
+          "delta_w_fro_step0": 0.0,
+          "early_auc_50pct": 0.565625,
+          "final_p2_acc": 0.65234375,
+          "final_p2_acc_alt": 0.6484375,
+          "final_p2_acc_restricted": 0.65234375,
+          "full_auc": 0.5966796875,
+          "hit_80": false,
+          "joint_p1_plus_p2_final": 0.65234375,
+          "p1_recall_16way_final": 0.0625,
+          "p1_recall_16way_init": 0.0703125,
+          "p1_recall_at_p2_80": null,
+          "p1_recall_final": 0.0,
+          "p1_recall_init": 0.0,
+          "p1_recall_step0": 0.0,
+          "p2_acc_restricted_step0": 0.083984375,
+          "p2_acc_step0": 0.0,
+          "steps_to_80": 200.0
+        }
+      }
+    }
+  },
+  "mode": "smoke_qwen",
+  "smoke_seed": 999,
+  "wall_clock_sec": 198.110712364
+}

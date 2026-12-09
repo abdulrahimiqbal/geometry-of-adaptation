@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "The Geometry of Behavioral Adaptation: Universal 1-Edit Topology, the Local-Latch Memory Trap, and Channel-Regime Fault Tolerance Across Formal, Biological, and Billion-Parameter Neural Substrates"
+message: "If you use this research, code, proofs, or datasets, please cite this work."
+type: software
+authors:
+  - family-names: Iqbal
+    given-names: Rahim
+repository-code: "https://github.com/abdulrahimiqbal/geometry-of-adaptation"
+url: "https://abdulrahimiqbal.github.io/geometry-of-adaptation/"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT
+keywords:
+  - pattern-space geometry
+  - continual learning
+  - plasticity loss
+  - local-latch memory trap
+  - shrink-and-perturb
+  - boolean gene regulatory networks
+  - neural cellular automata
+  - fault-tolerant transformers
+  - algorithmic information theory
+  - z3 formal verification

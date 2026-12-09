@@ -1,0 +1,256 @@
+{
+  "commit_summary": {
+    "preregistrations_jsonl": "/Users/rahim/Downloads/control-leverage-probe/cartography/oracle/preregistrations.jsonl",
+    "theory_source_sha256": "e8ce2840a307e8b2be3a755f5debae4022d4b7eb95e1be212ff5fddb365a6d3a",
+    "PRED_GATE4_BIO_ALIEN": {
+      "timestamp": "2026-12-05T18:24:11Z",
+      "division": "div2_theory",
+      "prediction_sha256": "f41bac97f5f7c0631ef73cb0c8465288ac23c1c7d8b2bf1aa8ca89fd156b9b4e",
+      "status": "PREREGISTERED"
+    },
+    "PRED_GATE4_LLM_GPU": {
+      "timestamp": "2026-12-05T18:24:11Z",
+      "division": "div2_theory",
+      "prediction_sha256": "da4a18b631b73b20542e2017d491d7eae1fbd053e46a2eddc77b83741ff0cb19",
+      "status": "PREREGISTERED"
+    }
+  },
+  "PRED_GATE4_BIO_ALIEN": {
+    "pred_id": "PRED_GATE4_BIO_ALIEN",
+    "gate": 4,
+    "division": "div2_theory",
+    "test_suite": "Gate4_G4_1_Real_Biological_Networks_And_G4_2_Alien_NonLattice_Formalisms",
+    "theory_source_artifact": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate4/theory/gate4_theory_results.json",
+    "theory_source_sha256": "e8ce2840a307e8b2be3a755f5debae4022d4b7eb95e1be212ff5fddb365a6d3a",
+    "derived_from_laws": [
+      "LAW-1_Sharpened (Shared-Port Capacity Simplex C_mem + C_step_cond <= m, exact m=3 MSE-surrogate ceiling 3.082408b)",
+      "LAW-3_Sharpened (Scale-Free 1-Edit Behavioral Adjacency, universal 2-feature bifurcation signs: P3<->P4 > 0 and P1-chasm < 0, anti-edge-of-chaos ordering)",
+      "Theorem_G4.1A (General Local-Latch Persistence Lower Bound d_edit(f_P1, F_zero_FP) >= ceil(m_latch / c_port) vs d_edit(f_P0) = 1)",
+      "Theorem_G4.1B (Global-Controller / Master-Regulator Bypass Boundary: c_port = m_latch collapses barrier identically to O(1); predicts trap strictly on locally-latched switches with min 1-edit C_mem > 0)"
+    ],
+    "mandatory_controls": {
+      "dead_rock_all_substrates": {
+        "substrates_required": [
+          "BIODIVINE_BNET",
+          "SK_COMBINATORS",
+          "MASS_ACTION_CRN"
+        ],
+        "C_mem_max": 1e-09,
+        "C_step_cond_max": 1e-09,
+        "C_equi_max": 1e-09,
+        "exact_zero_bits_required": true
+      }
+    },
+    "experiments": {
+      "G4_1_real_biological_regulatory_networks": {
+        "corpus": "sybila/biodivine-boolean-models (.bnet real published biological regulatory networks)",
+        "node_count_range_N": [
+          5,
+          24
+        ],
+        "shared_port_m_bits": 3,
+        "predictions": {
+          "G4_1a_real_bio_LAW3_topology": {
+            "offdiag_lift_corr_with_gate12_V5_references_min_r": 0.4,
+            "reference_universes": [
+              "KBN_V5",
+              "TM_V5",
+              "NEURAL_V5"
+            ],
+            "min_references_passing_r_and_p": 2,
+            "permutation_p_max": 0.05,
+            "bifurcation_sign_P3_P4_lift_gt_0": true,
+            "bifurcation_sign_P1_to_P2P3P4_mean_lift_lt_0": true,
+            "low_complexity_enrichment_P0_plus_P1_plus_P2_frac_min": 0.65,
+            "chaotic_fraction_P4_max": 0.15,
+            "falsification_trigger": "FALSIFIED if real biological .bnet networks fail positive off-diagonal lift alignment (r < 0.40 or perm p >= 0.05 against >=2 of {KBN, TM, NEURAL} V5), OR invert either universal bifurcation sign (P3<->P4 <= 0 or P1<->{P2,P3,P4} >= 0), OR sit predominantly at edge-of-chaos (P0+P1+P2 < 65% or P4_CHAOTIC > 15%)."
+          },
+          "G4_1b_real_bio_LAW1_simplex": {
+            "same_schedule_max_C_mem_plus_C_step_cond_bits": 3.0824,
+            "zero_violations_above_3_0824b": true,
+            "falsification_trigger": "FALSIFIED if ANY real biological regulatory network violates same-schedule LAW-1 with C_mem + C_step_cond > 3.0824 bits on m = 3."
+          },
+          "G4_1c_real_bio_local_latch_trap_G3A": {
+            "active_control_target_metric": "C_step_cond",
+            "active_control_target_threshold_bits": 0.75,
+            "comparison": "Real bio P0 starters vs. locally-latched / multi-attractor bio P1 cell-fate switches (min 1-edit C_mem > 0)",
+            "boundary_condition_G4_1B": "By Theorem G4.1(B), bio P1 networks containing a single master-repressor global bypass (min 1-edit C_mem == 0) are predicted NOT to trap; the trap applies specifically to locally-latched multi-attractor bio P1 switches (min 1-edit C_mem > 0).",
+            "P0_shorter_distance_or_higher_hit_or_faster_steps_than_P1_locked": true,
+            "non_circular_init_C_mem_le_1_50b_pre_hit_erasure_50pct_frac_min": 0.6,
+            "falsification_trigger": "FALSIFIED if real evolved locally-latched biological P1 switches (min 1-edit C_mem > 0) strictly beat biological P0 starters on BOTH hit rate AND mean/median steps to C_step_cond >= 0.75b, OR if non-circular (init_C_mem <= 1.50b) pre-hit >=50% memory erasure falls below 60%."
+          }
+        }
+      },
+      "G4_2_alien_non_lattice_formalisms": {
+        "formalisms": [
+          "SK_COMBINATORS",
+          "MASS_ACTION_CRN"
+        ],
+        "predictions": {
+          "G4_2a_SK_COMBINATORS": {
+            "substrate_spec": "Non-lattice symbolic term-rewriting combinatory logic (S, K combinators) under 1-edit AST mutations",
+            "dead_rock_zero_bits_max": 1e-09,
+            "core_P1_to_P4_offdiag_lift_corr_with_gate12_min_r": 0.35,
+            "core_P1_to_P4_permutation_p_max": 0.05,
+            "bifurcation_sign_P1_isolation_mean_lift_lt_0": true,
+            "bifurcation_sign_P3_P4_lift_gt_0": true,
+            "honest_falsification_trigger": "FALSIFIED (honest alien-formalism boundary!) if symbolic SK combinators fail positive {P1..P4} core 1-edit adjacency correlation (r < 0.35 or perm p >= 0.05) with Gate 1/2 core universes, OR invert P1-isolation (< 0) or P3<->P4 (> 0)."
+          },
+          "G4_2b_MASS_ACTION_CRN": {
+            "substrate_spec": "Continuous-time deterministic mass-action chemical reaction networks (ODE kinetics) under 1-reaction edits",
+            "dead_rock_zero_bits_max": 1e-09,
+            "same_schedule_LAW1_max_sum_bits": 3.0824,
+            "zero_LAW1_violations": true,
+            "core_P1_to_P4_offdiag_lift_corr_with_gate12_min_r": 0.35,
+            "core_P1_to_P4_permutation_p_max": 0.05,
+            "bifurcation_sign_P1_chasm_lt_0": true,
+            "bifurcation_sign_P3_P4_lift_gt_0": true,
+            "full_latch_bistable_CRN_P1_locked_slower_or_lower_hit_than_P0": true,
+            "falsification_trigger": "FALSIFIED if MASS_ACTION_CRN violates same-schedule LAW-1 (> 3.0824b), OR fails {P1..P4} adjacency alignment (r < 0.35 or p >= 0.05) / bifurcation signs (P1 < 0, P3<->P4 > 0), OR if full-latch bistable CRN P1_locked beats neutral P0 on BOTH hit rate and adaptation steps/distance."
+          }
+        }
+      }
+    }
+  },
+  "PRED_GATE4_LLM_GPU": {
+    "pred_id": "PRED_GATE4_LLM_GPU",
+    "gate": 4,
+    "division": "div2_theory",
+    "test_suite": "Gate4_G4_3_OpenWeight_LLM_Trap_G4_4_LoopedTrans_NCA_G4_5_RecursiveCollapse",
+    "theory_source_artifact": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate4/theory/gate4_theory_results.json",
+    "theory_source_sha256": "e8ce2840a307e8b2be3a755f5debae4022d4b7eb95e1be212ff5fddb365a6d3a",
+    "derived_from_laws": [
+      "Theorem_G4.1C (Continuous Gradient-Flow Escape-Action Barrier: structured P1 subspace antagonism vs O(1/sqrt(d)) isotropic Frobenius-norm-matched dispersion; exact positive selective WD/S&P rescue interaction excess > 0; LoRA orthogonal subspace bypass with zero P1 forgetting)",
+      "Theorem_G4.2A_B (Strict d_Z=0 Symmetry Exclusion vs d_Z>=1 Orthogonal Residual-Channel Unlocking & conditional Ashby absorption I(D; Z | Y_dist) > 0)",
+      "Theorem_G4.2C (Corollary 1.1 Simultaneous Split: weight-shared Looped Transformer wins whole-sequence viability whenever L > L*, while Unshared Transformer narrows gap or wins localized mean per-token accuracy at high bit-flip noise mu)",
+      "Theorem_G4.2D (Eigen Exponential Recursive Collapse F(G) = exp(-mu_eff * G) & Geometric Anchoring Bound: 10% real anchor yields exact 18.10% log-PPL / >=18.1% linear-PPL drift reduction at G=5)"
+    ],
+    "mandatory_controls": {
+      "dead_rock_zero_weight_controls": {
+        "substrates": [
+          "G4_4A_TRANSFORMER",
+          "G4_4B_GROWING_NCA"
+        ],
+        "C_mem_max": 1e-09,
+        "C_step_cond_max": 1e-09,
+        "I_D_Z_given_Ydist_max": 1e-09,
+        "exact_zero_bits_required": true
+      },
+      "exact_layerwise_frobenius_norm_matching_G4_3": {
+        "arms_matched_to_MEMORIZED_P1": [
+          "NORM_MATCHED_DELTA_RAND",
+          "PERM_DELTA_P1"
+        ],
+        "max_relative_layerwise_frob_error": 1e-05
+      }
+    },
+    "experiments": {
+      "G4_3_open_weight_LLM_memory_trap": {
+        "models": [
+          "EleutherAI/pythia-160m",
+          "gpt2"
+        ],
+        "hardware": "Modal A100-40GB",
+        "n_seeds_primary": 5,
+        "p2_threshold_accuracy": 0.8,
+        "arms": [
+          "PRETRAINED_BASE",
+          "MEMORIZED_P1",
+          "NORM_MATCHED_DELTA_RAND",
+          "PERM_DELTA_P1",
+          "MEMORIZED_P1_WD",
+          "MEMORIZED_P1_SNP",
+          "NORM_MATCHED_DELTA_RAND_WD_OR_SNP",
+          "MEMORIZED_P1_LORA"
+        ],
+        "predictions": {
+          "G4_3a_memory_trap_vs_pretrained_base": {
+            "MEMORIZED_P1_worse_than_PRETRAINED_BASE_on_heldout_P2": true,
+            "early_or_mid_acc_diff_P1_minus_base_max": -0.05,
+            "or_steps_to_0_80_ratio_P1_over_base_min": 1.25,
+            "p_value_max": 0.05,
+            "point_forecast_models_passing": 2,
+            "min_models_passing": 1
+          },
+          "G4_3b_killer_test_vs_norm_matched_and_permuted_controls": {
+            "MEMORIZED_P1_strictly_worse_or_slower_than_NORM_MATCHED_DELTA_RAND": true,
+            "MEMORIZED_P1_strictly_worse_or_slower_than_PERM_DELTA_P1": true,
+            "p_value_max": 0.05,
+            "point_forecast_models_passing": 2,
+            "min_models_passing_out_of_2": 1,
+            "explicit_falsification_trigger": "FALSIFIED (LLM-scale topological Memory Trap KILLED!) if NORM_MATCHED_DELTA_RAND is equally slow/worse or slower/worse than MEMORIZED_P1 on BOTH EleutherAI/pythia-160m AND gpt2."
+          },
+          "G4_3c_selective_causal_rescues_WD_and_SNP": {
+            "WD_or_SNP_improves_MEMORIZED_P1_heldout_P2_delta_gt_0": true,
+            "rescue_p_value_max": 0.05,
+            "selective_interaction_excess_P1_benefit_minus_RAND_benefit_gt_0": true,
+            "falsification_trigger": "FALSIFIED if NEITHER MEMORIZED_P1_WD NOR MEMORIZED_P1_SNP significantly improves MEMORIZED_P1's P2 adaptation (p >= 0.05) OR if rescue benefit on MEMORIZED_P1 does NOT exceed benefit on NORM_MATCHED_DELTA_RAND (interaction <= 0)."
+          },
+          "G4_3d_lora_orthogonal_subspace_bypass_and_full_weight_erasure_tradeoff": {
+            "MEMORIZED_P1_LORA_P1_recall_retention_min": 0.9,
+            "MEMORIZED_P1_LORA_P2_accuracy_min": 0.8,
+            "MEMORIZED_P1_LORA_beats_full_weight_P1_on_joint_P1_plus_P2": true,
+            "full_weight_MEMORIZED_P1_at_P2_ge_0_80_P1_recall_drop_min": 0.3,
+            "falsification_trigger": "FALSIFIED if MEMORIZED_P1_LORA fails to jointly retain P1 recall >= 0.90 and reach P2 accuracy >= 0.80 (or fails to beat full-weight MEMORIZED_P1 on joint P1_recall + P2_acc), OR if full-weight MEMORIZED_P1 escapes to P2 >= 0.80 while shedding < 30% of verbatim P1 recall."
+          }
+        }
+      },
+      "G4_4_looped_transformers_4bit_and_16ch_growing_nca": {
+        "part_A_pytorch_transformers_LAW2_and_corollary_1_1": {
+          "wider_residual_looped_beats_narrow_looped_on_coexistence": true,
+          "min_joint_capacity_gain_bits_or_higher_coexistence_rate": 0.5,
+          "quantization_bits": 4,
+          "whole_sequence_exact_viability_looped_wins_nonzero_mu_frac_min": 0.7,
+          "high_mu_unshared_narrows_gap_or_wins_mean_per_token_accuracy": true,
+          "falsification_trigger": "FALSIFIED if Wider-Residual Looped Transformer fails to beat Narrow Looped Transformer on (C_mem, C_step_cond) coexistence (gain < +0.50b AND no higher coexistence rate), OR if Wider-Residual Looped Transformer fails to win whole-sequence exact viability on >= 70% of nonzero 4-bit flip-noise mu levels, OR if Unshared Transformer shows zero relative recovery/advantage on mean per-token accuracy at high mu."
+        },
+        "part_B_2D_16ch_mordvintsev_growing_nca": {
+          "grid_size": [
+            40,
+            40
+          ],
+          "permanent_damage_hole_size": [
+            10,
+            10
+          ],
+          "channels_full": 16,
+          "hidden_channels_full": 12,
+          "channels_visible_only": 4,
+          "hidden_channels_visible_only": 0,
+          "16ch_beats_4ch_regen_psnr_or_iou_gain_min": 0.2,
+          "or_16ch_regen_mse_ratio_over_4ch_max": 0.5,
+          "16ch_conditional_ashby_I_D_Z_given_Ydist_min_bits": 0.5,
+          "4ch_dimZ0_conditional_ashby_exact_bits": 0.0,
+          "4ch_dimZ0_tol_max": 1e-09,
+          "falsification_trigger": "FALSIFIED if 16-ch NCA fails to beat 4-ch NCA by >= +0.20 PSNR/IoU (and MSE > 0.5x of 4-ch) on 10x10 permanent-hole regeneration, OR if 16-ch conditional Ashby absorption I(D; Z | Y_dist) < 0.50 bits, OR if 4-ch (dim_Z = 0) leaks > 1e-9 bits."
+        }
+      },
+      "G4_5_gpt2_wikitext2_recursive_model_collapse": {
+        "model": "gpt2",
+        "dataset": "WikiText-2",
+        "generations": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchor_conditions_pct": [
+          0,
+          10
+        ],
+        "theory_anchor_G5_10pct_log_ppl_reduction_exact_pct": 18.098,
+        "predictions": {
+          "unanchored_0pct_strictly_monotonic_test_PPL_growth": true,
+          "unanchored_0pct_PPL_G5_over_G0_min_ratio": 1.25,
+          "unanchored_0pct_declining_token_tail_entropy": true,
+          "anchored_10pct_strictly_bounds_collapse_PPL_10pct_lt_0pct_at_G5": true,
+          "anchored_10pct_min_drift_reduction_gap_frac": 0.15,
+          "eigen_exponential_fidelity_fit_R2_min": 0.8,
+          "falsification_trigger": "FALSIFIED if 0% real-data anchor fails strictly monotonic WikiText-2 test PPL growth or PPL(G5) < 1.25 * PPL(G0) or fails tail-entropy decline, OR if 10% real anchor fails to reduce G5 PPL drift by >= 15%, OR if unanchored fidelity F(G) = PPL_0 / PPL_G fails Eigen exponential fit (R^2 < 0.80)."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1297 @@
+{
+  "metadata": {
+    "division": "Division III \u2014 Real-Data Empirical Bench",
+    "gate": "Gate 2",
+    "manifest_source": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate2/verified_anchor_manifest.json",
+    "policy": "STRICT_VERIFIED_EMPIRICAL_SEPARATION: verified_published_empirical_data contains ONLY verbatim entries from verified_anchor_manifest.json; all simulated numbers are strictly isolated inside calibrated_mechanistic_twin_outputs.",
+    "blinding_compliance": "Strictly blinded: zero reads of gate2_preregistered_predictions.json, preregistrations.jsonl, gate2_blind_keymap.json, or blind_anchor_packet.json.",
+    "python_version": "3.14.5",
+    "master_seed": 20261202,
+    "runtime_sec": 32.578,
+    "nan_count": 0
+  },
+  "dead_rock_checks": {
+    "ANCHOR_1": {
+      "description": "Uncoupled zero-conductance frozen 12x12 tissue (Z=0, Y=0 constant)",
+      "c_mem": 0.0,
+      "c_step_rej": 0.0,
+      "i_d_z_given_y": 0.0,
+      "c_step_cond": 0.0,
+      "c_equi": 0.0,
+      "passed": true
+    },
+    "ANCHOR_2": {
+      "description": "Frozen kinase/methylation circuit (da/dt=0, dm/dt=0, constant output)",
+      "c_mem": 0.0,
+      "c_step_rej": 3.0,
+      "i_d_z_given_y": 0.0,
+      "c_step_cond": 0.0,
+      "c_equi": 0.0,
+      "passed": true
+    },
+    "ANCHOR_3": {
+      "description": "Zero-promoter knocked-out gene circuit (alpha=0, constant p=0)",
+      "c_mem": 0.0,
+      "c_step_rej": 3.0,
+      "i_d_z_given_y": 0.0,
+      "c_step_cond": 0.0,
+      "c_equi": 0.0,
+      "passed": true
+    },
+    "ANCHOR_4": {
+      "description": "Frozen rigid non-reorganizing 80-disk lattice (eps=0, zero collision kicks)",
+      "c_mem": 0.0,
+      "c_step_rej": 2.0,
+      "i_d_z_given_y": 0.0,
+      "c_step_cond": 0.0,
+      "c_equi": 0.0,
+      "passed": true
+    },
+    "ANCHOR_5": {
+      "description": "Part A zero-weight frozen 11x11 NCA lattice (Y=0, Z=0) + Part B constant uninformative model",
+      "c_mem": 0.0,
+      "c_step_rej": 1.008537,
+      "i_d_z_given_y": 0.0,
+      "c_step_cond": 0.0,
+      "c_equi": 0.0,
+      "partB_dead_rock_mi_bits": 0.0,
+      "passed": true
+    },
+    "all_passed": true,
+    "passed_count": 5,
+    "total_count": 5
+  },
+  "anchors": {
+    "ANCHOR_1": {
+      "system_name": "Planarian Bioelectric Gap-Junction Regeneration (Dugesia japonica)",
+      "citations": [
+        "Durant, F., Morokuma, J., Fields, C., Williams, K., Adams, D. S., & Levin, M. (2017). Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients. Biophysical Journal, 112(10), 2231-2243.",
+        "Oviedo, N. J., Morokuma, J., Walentek, P., Kema, I. P., Gu, M. B., Ahn, J. M., Hwang, J. S., Gojobori, T., & Levin, M. (2010). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Developmental Biology, 339(1), 188-199."
+      ],
+      "verified_published_empirical_data": {
+        "drug_concentration_uM": 127.0,
+        "drug_name": "1-octanol (gap-junction blocker)",
+        "exposure_duration_hours": 72.0,
+        "initial_post_treatment_2H_pct": 25.0,
+        "initial_post_treatment_cryptic_1H_pct": 72.0,
+        "initial_post_treatment_other_anomaly_pct": 3.0,
+        "plain_water_recut_persistence": "Both 2H worms and morphologically normal cryptic 1H worms retain persistent altered regenerative propensity across subsequent plain-water amputations without genetic mutation (cryptic 1H continues stochastically yielding 2H; 2H yields 2H)."
+      },
+      "calibrated_mechanistic_twin_outputs": {
+        "model_spec": {
+          "lattice": "12x12 (N=144) 2D radius-1 bioelectric gap-junction tissue",
+          "hidden_field_Z": "spatially extended membrane-voltage attractor field (dim_Z=144) vs memoryless dim_Z=0",
+          "observable_Y": "1-bit macro axial polarity outcome (1H vs 2H; m=1.0 bit)",
+          "n_worms_per_arm": 300
+        },
+        "test_a_octanol_and_recut_persistence": {
+          "octanol_72h_2H_pct": 26.67,
+          "octanol_72h_cryptic_1H_pct": 70.67,
+          "octanol_72h_other_anomaly_pct": 2.67,
+          "dim_Z_gt_0_wt_1H_recut1_2H_pct": 0.0,
+          "dim_Z_gt_0_cryptic_1H_recut1_2H_pct": 19.34,
+          "dim_Z_gt_0_cryptic_1H_recut2_2H_pct": 23.58,
+          "dim_Z_gt_0_2H_recut1_2H_pct": 57.5,
+          "dim_Z_gt_0_2H_recut2_2H_pct": 50.0,
+          "dim_Z_gt_0_cryptic_recut_memory_MI_bits": 0.102914,
+          "dim_Z_eq_0_cryptic_1H_recut1_2H_pct": 0.47,
+          "dim_Z_eq_0_cryptic_recut_memory_MI_bits": 0.0,
+          "law1_state_tax_verified": true
+        },
+        "test_b_percolation_sweep_2d": {
+          "fc_2d_theory": 0.4073,
+          "r2_digital_vs_p_span_HS": 0.9977,
+          "mae_digital_vs_p_span_HS_bits": 0.0125,
+          "phase_below_fc": "P1_FIXED_MEM",
+          "phase_above_fc": "P0_TRIVIAL",
+          "c_equi_4x4_permanent_hole_bits": 1.0,
+          "sweep_table": [
+            {
+              "uncoupling_f": 0.0,
+              "p_span_2d": 1.0,
+              "theory_p_span_H_S": 1.0,
+              "i_digital_bits": 1.0,
+              "i_passive_bits": 1.0,
+              "phase": "P1_FIXED_MEM"
+            },
+            {
+              "uncoupling_f": 0.1,
+              "p_span_2d": 1.0,
+              "theory_p_span_H_S": 1.0,
+              "i_digital_bits": 1.0,
+              "i_passive_bits": 1.0,
+              "phase": "P1_FIXED_MEM"
+            },
+            {
+              "uncoupling_f": 0.2,
+              "p_span_2d": 1.0,
+              "theory_p_span_H_S": 1.0,
+              "i_digital_bits": 1.0,
+              "i_passive_bits": 0.9411,
+              "phase": "P1_FIXED_MEM"
+            },
+            {
+              "uncoupling_f": 0.3,
+              "p_span_2d": 0.9375,
+              "theory_p_span_H_S": 0.9375,
+              "i_digital_bits": 0.941,
+              "i_passive_bits": 0.3579,
+              "phase": "P1_FIXED_MEM"
+            },
+            {
+              "uncoupling_f": 0.35,
+              "p_span_2d": 0.7708,
+              "theory_p_span_H_S": 0.7708,
+              "i_digital_bits": 0.7997,
+              "i_passive_bits": 0.078,
+              "phase": "P1_FIXED_MEM"
+            },
+            {
+              "uncoupling_f": 0.4,
+              "p_span_2d": 0.3958,
+              "theory_p_span_H_S": 0.3958,
+              "i_digital_bits": 0.3681,
+              "i_passive_bits": 0.0,
+              "phase": "P1_FIXED_MEM"
+            },
+            {
+              "uncoupling_f": 0.45,
+              "p_span_2d": 0.25,
+              "theory_p_span_H_S": 0.25,
+              "i_digital_bits": 0.2197,
+              "i_passive_bits": 0.0473,
+              "phase": "P1_FIXED_MEM"
+            },
+            {
+              "uncoupling_f": 0.5,
+              "p_span_2d": 0.0625,
+              "theory_p_span_H_S": 0.0625,
+              "i_digital_bits": 0.015,
+              "i_passive_bits": 0.0,
+              "phase": "P0_TRIVIAL"
+            },
+            {
+              "uncoupling_f": 0.6,
+              "p_span_2d": 0.0,
+              "theory_p_span_H_S": 0.0,
+              "i_digital_bits": 0.0,
+              "i_passive_bits": 0.0,
+              "phase": "P0_TRIVIAL"
+            },
+            {
+              "uncoupling_f": 0.7,
+              "p_span_2d": 0.0,
+              "theory_p_span_H_S": 0.0,
+              "i_digital_bits": 0.0,
+              "i_passive_bits": 0.0851,
+              "phase": "P0_TRIVIAL"
+            },
+            {
+              "uncoupling_f": 0.8,
+              "p_span_2d": 0.0,
+              "theory_p_span_H_S": 0.0,
+              "i_digital_bits": 0.0,
+              "i_passive_bits": 0.0531,
+              "phase": "P0_TRIVIAL"
+            }
+          ]
+        },
+        "test_c_law1_simplex_1bit_Y": {
+          "m_bits": 1.0,
+          "max_c_mem_plus_c_step_cond": 1.0,
+          "all_points_obey_simplex": true,
+          "sweep": [
+            {
+              "w_clamp": 0.0,
+              "c_mem": 1.0,
+              "c_step_rej": 0.0,
+              "i_d_z_given_y": 0.0,
+              "c_step_cond": 0.0,
+              "simplex_sum": 1.0,
+              "obeys_law1_m1": true
+            },
+            {
+              "w_clamp": 0.25,
+              "c_mem": 0.454136,
+              "c_step_rej": 0.207519,
+              "i_d_z_given_y": 0.624629,
+              "c_step_cond": 0.207519,
+              "simplex_sum": 0.661654,
+              "obeys_law1_m1": true
+            },
+            {
+              "w_clamp": 0.5,
+              "c_mem": 0.099146,
+              "c_step_rej": 0.339036,
+              "i_d_z_given_y": 0.785283,
+              "c_step_cond": 0.339036,
+              "simplex_sum": 0.438182,
+              "obeys_law1_m1": true
+            },
+            {
+              "w_clamp": 0.75,
+              "c_mem": 0.035277,
+              "c_step_rej": 0.617233,
+              "i_d_z_given_y": 0.942163,
+              "c_step_cond": 0.617233,
+              "simplex_sum": 0.65251,
+              "obeys_law1_m1": true
+            },
+            {
+              "w_clamp": 1.0,
+              "c_mem": 0.0,
+              "c_step_rej": 1.0,
+              "i_d_z_given_y": 1.0,
+              "c_step_cond": 1.0,
+              "simplex_sum": 1.0,
+              "obeys_law1_m1": true
+            }
+          ]
+        },
+        "test_d_bell_test_verdict": {
+          "bell_test_violation": false,
+          "verdict": "NO_VIOLATION",
+          "explanation": "Durant et al. (2017) and Oviedo et al. (2010) strictly obey LAW-1 and Theorem 2: persistent cryptic-1H recut memory requires and is fully explained by local spatial bioelectric membrane-voltage state Z (dim_Z > 0), while gap-junction uncoupling degrades long-range axial coordination exactly along the 2D percolation cutoff f_c ~ 0.4073."
+        }
+      },
+      "law_verdicts": {
+        "LAW_1": "PASS",
+        "SANDWICH_PERCOLATION": "PASS",
+        "bell_test_violation": false
+      }
+    },
+    "ANCHOR_2": {
+      "system_name": "E. coli Chemotaxis Integral Feedback & Fold-Change Detection",
+      "citations": [
+        "Alon, U., Surette, M. G., Barkai, N., & Leibler, S. (1999). Robustness in bacterial chemotaxis. Nature, 397(6715), 168-171.",
+        "Yi, T.-M., Huang, Y., Simon, M. I., & Doyle, J. (2000). Robust perfect adaptation in bacterial chemotaxis through integral feedback control. PNAS, 97(9), 4649-4653.",
+        "Lazova, M. D., Ahmed, T., Bellomo, D., Stocker, R., & Shimizu, T. S. (2011). Response rescaling in bacterial chemotaxis. PNAS, 108(33), 13870-13875."
+      ],
+      "verified_published_empirical_data": {
+        "wildtype_adaptation_precision_mean": 0.98,
+        "wildtype_adaptation_precision_sd": 0.05,
+        "step_stimulus_mM_L_aspartate": 1.0,
+        "CheR_expression_fold_tested_min": 0.4,
+        "CheR_expression_fold_tested_max": 6.0,
+        "CheR_plasmid_induction_range_fold": 100.0,
+        "adaptation_time_min_low_CheR_mean": 23.0,
+        "adaptation_time_min_low_CheR_sd": 2.0,
+        "adaptation_time_min_high_CheR_approx": 1.0,
+        "steady_state_tumbling_variation_fold": 3.0,
+        "FCD_MeAsp_tested_min_mM": 0.005,
+        "FCD_MeAsp_tested_max_mM": 10.3,
+        "FCD_no_FCD_upper_mM": 0.018,
+        "FCD_regime1_mM": [
+          0.018,
+          0.23
+        ],
+        "FCD_regime2_mM": [
+          0.82,
+          10.3
+        ]
+      },
+      "calibrated_mechanistic_twin_outputs": {
+        "model_spec": {
+          "equations": "Barkai-Leibler / Yi-Doyle zero-leak integral feedback ODE + two-band MWC receptor sensing (Tar+Tsr)",
+          "observable_Y": "3-bit binned kinase activity a (m=3.0 bits)",
+          "internal_sink_Z": "receptor methylation level m"
+        },
+        "test_a_intact_homeostasis_simplex": {
+          "wt_zero_leak": {
+            "c_mem": 0.0,
+            "c_step_rej": 3.0,
+            "i_d_z_given_y": 3.0,
+            "c_step_cond": 3.0,
+            "simplex_sum": 3.0,
+            "adaptation_precision_1mM": 1.0,
+            "alon_ratio_precision": 1.0,
+            "steady_state_activity": 0.3333,
+            "adapt_time_min_1mM": 14.0
+          },
+          "wt_physiological_tiny_leak": {
+            "c_mem": 0.0,
+            "c_step_rej": 2.975958,
+            "i_d_z_given_y": 3.0,
+            "c_step_cond": 2.975958,
+            "simplex_sum": 2.975958,
+            "adaptation_precision_1mM": 0.9738,
+            "alon_ratio_precision": 0.9738,
+            "steady_state_activity": 0.3333,
+            "adapt_time_min_1mM": 14.0
+          },
+          "obeys_law1_m3": true,
+          "pure_homeostasis_corner": true
+        },
+        "test_b_1edit_integrator_knockout": {
+          "delta_CheB_CheR_knockout": {
+            "c_mem": 0.0,
+            "c_step_rej": 0.0,
+            "i_d_z_given_y": 0.0,
+            "c_step_cond": 0.0,
+            "simplex_sum": 0.0,
+            "adaptation_precision_1mM": 0.0,
+            "alon_ratio_precision": 0.0002,
+            "steady_state_activity": 0.3333,
+            "adapt_time_min_1mM": 1.4
+          },
+          "leaky_proportional_mutation": {
+            "c_mem": 0.0,
+            "c_step_rej": 0.071834,
+            "i_d_z_given_y": 1.938722,
+            "c_step_cond": 0.071834,
+            "simplex_sum": 0.071834,
+            "adaptation_precision_1mM": 0.0012,
+            "alon_ratio_precision": 0.0014,
+            "steady_state_activity": 0.3333,
+            "adapt_time_min_1mM": 0.7
+          },
+          "c_step_cond_cliff_drop_bits": 3.0,
+          "precision_cliff_drop": 1.0
+        },
+        "test_c_cher_expression_sweep": {
+          "precision_min_across_sweep": 0.9927,
+          "precision_max_across_sweep": 0.9999,
+          "c_step_cond_min_across_sweep": 2.6294,
+          "tumbling_variation_fold_04x_to_60x": 4.5,
+          "adapt_time_ratio_04x_to_60x": 13.18,
+          "adapt_time_ratio_2decade_01x_to_10x": 87.84,
+          "sweep": [
+            {
+              "cher_fold": 0.1,
+              "steady_state_activity_a_star": 0.0476,
+              "adaptation_precision": 0.9927,
+              "adapt_time_min": 89.6,
+              "c_step_cond_bits": 2.629441,
+              "c_mem_bits": 0.0
+            },
+            {
+              "cher_fold": 0.2,
+              "steady_state_activity_a_star": 0.0909,
+              "adaptation_precision": 0.9964,
+              "adapt_time_min": 44.8,
+              "c_step_cond_bits": 3.0,
+              "c_mem_bits": 0.0
+            },
+            {
+              "cher_fold": 0.4,
+              "steady_state_activity_a_star": 0.1667,
+              "adaptation_precision": 0.9982,
+              "adapt_time_min": 22.4,
+              "c_step_cond_bits": 3.0,
+              "c_mem_bits": 0.0
+            },
+            {
+              "cher_fold": 0.7,
+              "steady_state_activity_a_star": 0.2593,
+              "adaptation_precision": 0.999,
+              "adapt_time_min": 13.44,
+              "c_step_cond_bits": 3.0,
+              "c_mem_bits": 0.0
+            },
+            {
+              "cher_fold": 1.0,
+              "steady_state_activity_a_star": 0.3333,
+              "adaptation_precision": 0.9993,
+              "adapt_time_min": 9.24,
+              "c_step_cond_bits": 3.0,
+              "c_mem_bits": 0.0
+            },
+            {
+              "cher_fold": 2.0,
+              "steady_state_activity_a_star": 0.5,
+              "adaptation_precision": 0.9996,
+              "adapt_time_min": 4.76,
+              "c_step_cond_bits": 3.0,
+              "c_mem_bits": 0.0
+            },
+            {
+              "cher_fold": 4.0,
+              "steady_state_activity_a_star": 0.6667,
+              "adaptation_precision": 0.9998,
+              "adapt_time_min": 2.72,
+              "c_step_cond_bits": 3.0,
+              "c_mem_bits": 0.0
+            },
+            {
+              "cher_fold": 6.0,
+              "steady_state_activity_a_star": 0.75,
+              "adaptation_precision": 0.9999,
+              "adapt_time_min": 1.7,
+              "c_step_cond_bits": 3.0,
+              "c_mem_bits": 0.0
+            },
+            {
+              "cher_fold": 10.0,
+              "steady_state_activity_a_star": 0.8333,
+              "adaptation_precision": 0.9999,
+              "adapt_time_min": 1.02,
+              "c_step_cond_bits": 3.0,
+              "c_mem_bits": 0.0
+            }
+          ]
+        },
+        "test_d_lazova_fcd_regimes": {
+          "regimes": {
+            "no_FCD_below_0.018mM": {
+              "mean_peak_delta_a": 0.118,
+              "peak_cv": 0.3572,
+              "trajectory_collapse_rmse": 0.01001,
+              "points": [
+                {
+                  "L0_mM": 0.002,
+                  "L_step_mM": 0.004,
+                  "peak_delta_a": 0.0649
+                },
+                {
+                  "L0_mM": 0.005,
+                  "L_step_mM": 0.01,
+                  "peak_delta_a": 0.1211
+                },
+                {
+                  "L0_mM": 0.01,
+                  "L_step_mM": 0.02,
+                  "peak_delta_a": 0.168
+                }
+              ]
+            },
+            "FCD_1_0.018_to_0.23mM": {
+              "mean_peak_delta_a": 0.2316,
+              "peak_cv": 0.0447,
+              "trajectory_collapse_rmse": 0.00384,
+              "points": [
+                {
+                  "L0_mM": 0.025,
+                  "L_step_mM": 0.05,
+                  "peak_delta_a": 0.2144
+                },
+                {
+                  "L0_mM": 0.05,
+                  "L_step_mM": 0.1,
+                  "peak_delta_a": 0.2325
+                },
+                {
+                  "L0_mM": 0.1,
+                  "L_step_mM": 0.2,
+                  "peak_delta_a": 0.2393
+                },
+                {
+                  "L0_mM": 0.18,
+                  "L_step_mM": 0.36,
+                  "peak_delta_a": 0.2402
+                }
+              ]
+            },
+            "transition_0.23_to_0.82mM": {
+              "mean_peak_delta_a": 0.2405,
+              "peak_cv": 0.0019,
+              "trajectory_collapse_rmse": 0.00019,
+              "points": [
+                {
+                  "L0_mM": 0.35,
+                  "L_step_mM": 0.7,
+                  "peak_delta_a": 0.2401
+                },
+                {
+                  "L0_mM": 0.55,
+                  "L_step_mM": 1.1,
+                  "peak_delta_a": 0.241
+                }
+              ]
+            },
+            "FCD_2_0.82_to_10.3mM": {
+              "mean_peak_delta_a": 0.2351,
+              "peak_cv": 0.0383,
+              "trajectory_collapse_rmse": 0.00346,
+              "points": [
+                {
+                  "L0_mM": 1.0,
+                  "L_step_mM": 2.0,
+                  "peak_delta_a": 0.2431
+                },
+                {
+                  "L0_mM": 2.5,
+                  "L_step_mM": 5.0,
+                  "peak_delta_a": 0.2426
+                },
+                {
+                  "L0_mM": 5.0,
+                  "L_step_mM": 10.0,
+                  "peak_delta_a": 0.2336
+                },
+                {
+                  "L0_mM": 8.0,
+                  "L_step_mM": 16.0,
+                  "peak_delta_a": 0.2209
+                }
+              ]
+            }
+          },
+          "fcd1_tighter_than_no_fcd": true,
+          "fcd2_tighter_than_no_fcd": true
+        }
+      },
+      "law_verdicts": {
+        "LAW_1": "PASS",
+        "LAW_3": "PASS",
+        "bell_test_violation": false
+      }
+    },
+    "ANCHOR_3": {
+      "system_name": "Synthetic Genetic Toggle Switch vs. Repressilator (E. coli)",
+      "citations": [
+        "Gardner, T. S., Cantor, C. R., & Collins, J. J. (2000). Construction of a genetic toggle switch in Escherichia coli. Nature, 403, 339-342.",
+        "Elowitz, M. B., & Leibler, S. (2000). A synthetic oscillatory network of transcriptional regulators. Nature, 403, 335-338."
+      ],
+      "verified_published_empirical_data": {
+        "toggle_IPTG_induction_mM": 2.0,
+        "toggle_behavior": "Bistable molecular memory with robust hysteresis and quasi-discontinuous bifurcation threshold (bimodal cell population near threshold)",
+        "repressilator_period_min_mean": 160.0,
+        "repressilator_period_min_sd": 40.0,
+        "repressilator_oscillating_cell_fraction_min_pct": 40.0,
+        "repressilator_behavior": "Sustained periodic single-cell GFP oscillations slower than host cell division cycle"
+      },
+      "calibrated_mechanistic_twin_outputs": {
+        "model_spec": {
+          "architecture": "Unified 2-stage mRNA+protein Hill-repression regulatory rings (n=3.0, physical time in minutes)",
+          "variant_A": "N=2 even inhibitory ring (Toggle Switch)",
+          "variant_B": "N=3 odd cyclic inhibitory ring (Repressilator)"
+        },
+        "empirical_calibration_check": {
+          "toggle_hysteresis_gap_at_0mM_IPTG": 35.074,
+          "toggle_switched_by_2mM_IPTG": true,
+          "toggle_hysteresis_up": [
+            {
+              "iptg_mM": 0.0,
+              "node0_LacI": 35.224,
+              "node1_GFP_rep": 0.15
+            },
+            {
+              "iptg_mM": 0.2,
+              "node0_LacI": 35.206,
+              "node1_GFP_rep": 0.176
+            },
+            {
+              "iptg_mM": 0.4,
+              "node0_LacI": 35.028,
+              "node1_GFP_rep": 0.298
+            },
+            {
+              "iptg_mM": 0.6,
+              "node0_LacI": 0.294,
+              "node1_GFP_rep": 34.446
+            },
+            {
+              "iptg_mM": 0.8,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.253
+            },
+            {
+              "iptg_mM": 1.0,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.253
+            },
+            {
+              "iptg_mM": 1.5,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.253
+            },
+            {
+              "iptg_mM": 2.0,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.253
+            },
+            {
+              "iptg_mM": 3.0,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.253
+            }
+          ],
+          "toggle_hysteresis_down": [
+            {
+              "iptg_mM": 0.0,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.224
+            },
+            {
+              "iptg_mM": 0.2,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.25
+            },
+            {
+              "iptg_mM": 0.4,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.252
+            },
+            {
+              "iptg_mM": 0.6,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.252
+            },
+            {
+              "iptg_mM": 0.8,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.253
+            },
+            {
+              "iptg_mM": 1.0,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.253
+            },
+            {
+              "iptg_mM": 1.5,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.253
+            },
+            {
+              "iptg_mM": 2.0,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.253
+            },
+            {
+              "iptg_mM": 3.0,
+              "node0_LacI": 0.15,
+              "node1_GFP_rep": 35.253
+            }
+          ],
+          "repressilator_stochastic_period_min_mean": 163.67,
+          "repressilator_stochastic_period_min_sd": 37.44,
+          "repressilator_oscillating_cells_pct": 100.0
+        },
+        "test_a_phase_classification": {
+          "N2_toggle": {
+            "phase": "P1_FIXED_MEM",
+            "h_ic": 0.3266,
+            "activity": 0.0,
+            "d2_derrida": 0.0,
+            "d4_lz_ratio": 0.0247
+          },
+          "N3_repressilator": {
+            "phase": "P2_PERIODIC",
+            "h_ic": 0.7851,
+            "activity": 2.5725,
+            "d2_derrida": 0.0094,
+            "d4_lz_ratio": 0.0401
+          }
+        },
+        "test_b_law1_simplex": {
+          "N2_toggle": {
+            "m1_bits": {
+              "c_mem": 1.0,
+              "c_step_rej": 0.0,
+              "i_d_z_given_y": 0.581179,
+              "c_step_cond": 0.0,
+              "simplex_sum": 1.0,
+              "obeys_law1": true
+            },
+            "m3_bits": {
+              "c_mem": 1.0,
+              "c_step_rej": 0.0,
+              "i_d_z_given_y": 1.0,
+              "c_step_cond": 0.0,
+              "simplex_sum": 1.0,
+              "obeys_law1": true
+            }
+          },
+          "N3_repressilator": {
+            "m1_bits": {
+              "c_mem": 0.0,
+              "c_step_rej": 0.300296,
+              "i_d_z_given_y": 0.605518,
+              "c_step_cond": 0.300296,
+              "simplex_sum": 0.300296,
+              "obeys_law1": true
+            },
+            "m3_bits": {
+              "c_mem": 1.128966,
+              "c_step_rej": 0.391817,
+              "i_d_z_given_y": 1.119292,
+              "c_step_cond": 0.391817,
+              "simplex_sum": 1.520782,
+              "obeys_law1": true
+            }
+          },
+          "all_obey_law1": true
+        },
+        "test_c_law3_frozen_active_chasm": {
+          "N2_toggle_local_1edits": {
+            "total_local_edits": 20,
+            "phase_preserved_count": 20,
+            "phase_preserved_pct": 100.0,
+            "p1_p2_chasm_crossings": 0
+          },
+          "N3_repressilator_local_1edits": {
+            "total_local_edits": 30,
+            "phase_preserved_count": 30,
+            "phase_preserved_pct": 100.0,
+            "p1_p2_chasm_crossings": 0
+          },
+          "parity_flip_N2_to_N3": "P1_FIXED_MEM -> P2_PERIODIC",
+          "parity_flip_N3_edge_sign_to_even": {
+            "phase": "P1_FIXED_MEM",
+            "h_ic": 0.2167,
+            "activity": 0.0,
+            "d2_derrida": 0.0,
+            "d4_lz_ratio": 0.0247
+          },
+          "parity_flip_N2_edge_sign_to_odd": {
+            "phase": "P2_PERIODIC",
+            "h_ic": 0.0,
+            "activity": 0.0463,
+            "d2_derrida": 0.0003,
+            "d4_lz_ratio": 0.0957
+          },
+          "chasm_verified": true
+        }
+      },
+      "law_verdicts": {
+        "LAW_1": "PASS",
+        "LAW_3": "PASS",
+        "bell_test_violation": false
+      }
+    },
+    "ANCHOR_4": {
+      "system_name": "Cyclically Sheared Non-Brownian Particle Suspensions (Inert Soft Matter)",
+      "citations": [
+        "Keim, N. C., Paulsen, J. D., & Nagel, S. R. (2013). Multiple transient memories in sheared suspensions: Robustness, structure, and routes to plasticity. Physical Review E, 88(3), 032306.",
+        "Paulsen, J. D., Keim, N. C., & Nagel, S. R. (2014). Multiple Transient Memories in Experiments on Sheared Non-Brownian Suspensions. Physical Review Letters, 113(6), 068301."
+      ],
+      "verified_published_empirical_data": {
+        "particle_volume_fraction_range": [
+          0.35,
+          0.4
+        ],
+        "noiseless_single_amplitude_outcome": "Self-organizes into reversible steady state storing memory of largest training strain amplitude gamma; a subsequent larger strain overwrites/erases smaller memories",
+        "multi_memory_transient_behavior": "Alternating strain amplitudes create multiple transient memories during approach to steady state, which vanish upon prolonged noiseless training at the largest amplitude",
+        "noise_restoration_outcome": "Controlled noise restores plasticity and allows multiple strain-amplitude memories to coexist indefinitely"
+      },
+      "calibrated_mechanistic_twin_outputs": {
+        "model_spec": {
+          "physics": "Exact 2D Cort\u00e9-Chaikin-Gollub-Pine / Keim-Paulsen-Nagel colliding hard-disk shear simulator",
+          "N_disks": 80,
+          "volume_fraction_phi": 0.38,
+          "box_length_L": 12.8587,
+          "zero_genes_zero_learning": true
+        },
+        "test_a_law1_cross_substrate_isomorphism": {
+          "m_bits": 2.0,
+          "transient_memory_protocol_c_mem_bits": 1.542782,
+          "overdrive_protocol_c_mem_after_D_bits": 0.0,
+          "overdrive_protocol_c_step_rej_bits": 1.934913,
+          "overdrive_protocol_i_d_z_given_y_bits": 0.793181,
+          "overdrive_protocol_c_step_cond_bits": 0.793181,
+          "overdrive_protocol_simplex_sum_bits": 0.793181,
+          "mean_y_dist_under_overdrive": 0.02891,
+          "obeys_law1_m2": true
+        },
+        "test_b_absorbing_vs_chaotic_phase_transition": {
+          "subcritical_phase": "P1_FIXED_MEM",
+          "supercritical_phase": "P4_CHAOTIC",
+          "sweep": [
+            {
+              "strain_gamma": 0.4,
+              "initial_f_act": 0.2375,
+              "steady_f_act": 0.0,
+              "d2_divergence": 0.0008,
+              "phase": "P1_FIXED_MEM"
+            },
+            {
+              "strain_gamma": 0.8,
+              "initial_f_act": 0.4,
+              "steady_f_act": 0.0,
+              "d2_divergence": 0.0008,
+              "phase": "P1_FIXED_MEM"
+            },
+            {
+              "strain_gamma": 1.2,
+              "initial_f_act": 0.6125,
+              "steady_f_act": 0.0,
+              "d2_divergence": 0.0008,
+              "phase": "P1_FIXED_MEM"
+            },
+            {
+              "strain_gamma": 1.6,
+              "initial_f_act": 0.7,
+              "steady_f_act": 0.0,
+              "d2_divergence": 0.0008,
+              "phase": "P1_FIXED_MEM"
+            },
+            {
+              "strain_gamma": 2.0,
+              "initial_f_act": 0.775,
+              "steady_f_act": 0.0,
+              "d2_divergence": 0.0008,
+              "phase": "P1_FIXED_MEM"
+            },
+            {
+              "strain_gamma": 2.5,
+              "initial_f_act": 0.8,
+              "steady_f_act": 0.6225,
+              "d2_divergence": 0.0017,
+              "phase": "P4_CHAOTIC"
+            },
+            {
+              "strain_gamma": 3.0,
+              "initial_f_act": 0.85,
+              "steady_f_act": 0.5909,
+              "d2_divergence": 0.2833,
+              "phase": "P4_CHAOTIC"
+            },
+            {
+              "strain_gamma": 3.5,
+              "initial_f_act": 0.8875,
+              "steady_f_act": 0.6372,
+              "d2_divergence": 0.3771,
+              "phase": "P4_CHAOTIC"
+            }
+          ]
+        },
+        "test_c_alternating_amplitudes_A1_0.7_A2_1.6": {
+          "noiseless_early_transient_6pairs": {
+            "probes": [
+              0.2,
+              0.4,
+              0.6,
+              0.7,
+              0.9,
+              1.1,
+              1.3,
+              1.6,
+              1.8,
+              2.0
+            ],
+            "mean_f_act_curve": [
+              0.0688,
+              0.0859,
+              0.1078,
+              0.1266,
+              0.1828,
+              0.2391,
+              0.2891,
+              0.3609,
+              0.4656,
+              0.5344
+            ],
+            "f_at_A1_0.7": 0.1266,
+            "f_mid_1.1": 0.2391,
+            "f_mid_1.3": 0.2891,
+            "f_at_A2_1.6": 0.3609,
+            "f_above_A2_2.0": 0.5344,
+            "memory_A1_signature_jump": 0.1625,
+            "memory_A2_signature_jump": 0.1735
+          },
+          "noiseless_steady_state_130pairs": {
+            "probes": [
+              0.2,
+              0.4,
+              0.6,
+              0.7,
+              0.9,
+              1.1,
+              1.3,
+              1.6,
+              1.8,
+              2.0
+            ],
+            "mean_f_act_curve": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.1797,
+              0.3016
+            ],
+            "f_at_A1_0.7": 0.0,
+            "f_mid_1.1": 0.0,
+            "f_mid_1.3": 0.0,
+            "f_at_A2_1.6": 0.0,
+            "f_above_A2_2.0": 0.3016,
+            "memory_A1_signature_jump": 0.0,
+            "memory_A2_signature_jump": 0.3016
+          },
+          "small_controlled_noise_130pairs": {
+            "probes": [
+              0.2,
+              0.4,
+              0.6,
+              0.7,
+              0.9,
+              1.1,
+              1.3,
+              1.6,
+              1.8,
+              2.0
+            ],
+            "mean_f_act_curve": [
+              0.0359,
+              0.0391,
+              0.0594,
+              0.075,
+              0.1141,
+              0.1484,
+              0.1781,
+              0.2422,
+              0.3453,
+              0.4609
+            ],
+            "f_at_A1_0.7": 0.075,
+            "f_mid_1.1": 0.1484,
+            "f_mid_1.3": 0.1781,
+            "f_at_A2_1.6": 0.2422,
+            "f_above_A2_2.0": 0.4609,
+            "memory_A1_signature_jump": 0.1031,
+            "memory_A2_signature_jump": 0.2187
+          },
+          "large_noise_erasure_130pairs": {
+            "probes": [
+              0.2,
+              0.4,
+              0.6,
+              0.7,
+              0.9,
+              1.1,
+              1.3,
+              1.6,
+              1.8,
+              2.0
+            ],
+            "mean_f_act_curve": [
+              0.525,
+              0.5563,
+              0.6062,
+              0.6266,
+              0.6719,
+              0.7156,
+              0.7562,
+              0.7953,
+              0.8187,
+              0.8406
+            ],
+            "f_at_A1_0.7": 0.6266,
+            "f_mid_1.1": 0.7156,
+            "f_mid_1.3": 0.7562,
+            "f_at_A2_1.6": 0.7953,
+            "f_above_A2_2.0": 0.8406,
+            "memory_A1_signature_jump": 0.1296,
+            "memory_A2_signature_jump": 0.0453
+          },
+          "noiseless_erases_A1_in_steady_state": true,
+          "small_noise_retains_dual_memory": true,
+          "large_noise_erases_all_memory": true
+        }
+      },
+      "law_verdicts": {
+        "LAW_1": "PASS",
+        "LAW_3": "PASS",
+        "bell_test_violation": false
+      }
+    },
+    "ANCHOR_5": {
+      "system_name": "Growing Neural Cellular Automata & Recursive LLM Model Collapse",
+      "citations": [
+        "Mordvintsev, A., Randazzo, E., Niklasson, E., & Levin, M. (2020). Growing Neural Cellular Automata. Distill, 5(2), e23.",
+        "Shumailov, I., Shumaylov, Z., Zhao, Y., Papernot, N., Anderson, R., & Gal, Y. (2024). AI models collapse when trained on recursively generated data. Nature, 631, 755-759."
+      ],
+      "verified_published_empirical_data": {
+        "NCA_channels_per_cell": 16,
+        "NCA_shared_parameters_approx": 8000,
+        "NCA_perception": "local 3x3 Sobel + identity filters",
+        "NCA_behavior": "Grows and regenerates complex 2D target morphologies after large permanent hole damage via shared local update rule",
+        "LLM_model": "OPT-125m fine-tuned on WikiText-2",
+        "LLM_gen0_baseline_perplexity": 34.0,
+        "LLM_gen9_100pct_synthetic_perplexity_approx": 53.0,
+        "LLM_gen9_10pct_real_data_anchor_perplexity_approx": 37.0
+      },
+      "calibrated_mechanistic_twin_outputs": {
+        "part_A_mordvintsev_2d_nca_twin": {
+          "lattice_prime_L": 11,
+          "perception": "3x3 Sobel-x + Sobel-y + identity + local mean (weight-shared)",
+          "dim_Z_gt_0_multichannel_nca": {
+            "permanent_3x3_hole_regeneration_fidelity": 0.9107,
+            "c_equi_around_3x3_hole_bits": 1.0,
+            "law1_metrics_visible_Y": {
+              "c_mem": 0.0,
+              "c_step_rej": 2.0,
+              "i_d_z_given_y": 2.0,
+              "c_step_cond": 2.0,
+              "simplex_sum": 2.0,
+              "obeys_law1_m2": true
+            }
+          },
+          "dim_Z_eq_0_singlechannel_ablation": {
+            "permanent_3x3_hole_regeneration_fidelity": 0.4643,
+            "c_equi_around_3x3_hole_bits": 1.0,
+            "law1_metrics_visible_Y": {
+              "c_mem": 1.0,
+              "c_step_rej": 0.0,
+              "i_d_z_given_y": 0.0,
+              "c_step_cond": 0.0,
+              "simplex_sum": 1.0,
+              "obeys_law1_m2": true
+            }
+          },
+          "law2_full_symmetry_2d_ensemble": {
+            "n_1channel_translation_invariant_rules": 64,
+            "interior_ge_05_count": 0,
+            "max_min_c_mem_c_step_cond": 0.295438,
+            "law2_exclusion_verified": true
+          }
+        },
+        "part_B_shumailov_recursive_llm_collapse_twin": {
+          "twin_parameters_explicitly_modeled": {
+            "vocab_bins_V": 256,
+            "zipf_exponent_s": 1.242124,
+            "effective_sample_size_M": 120000,
+            "tail_sharpening_power": 1.046,
+            "softmax_tail_floor": 0.0002,
+            "mc_trials": 60
+          },
+          "zero_pct_real_anchor": {
+            "real_anchor_fraction_rho": 0.0,
+            "gen0_ppl": 34.0,
+            "gen9_ppl": 53.241,
+            "gen9_over_gen0_ratio": 1.5659,
+            "gen9_kl_bits": 0.6469,
+            "gen9_copy_fidelity": 0.6386,
+            "modeled_trajectory_G0_to_G9": [
+              {
+                "generation": 0,
+                "modeled_perplexity": 34.0,
+                "kl_divergence_nats": 0.0,
+                "kl_divergence_bits": 0.0,
+                "copy_fidelity_PPL0_over_PPLg": 1.0
+              },
+              {
+                "generation": 1,
+                "modeled_perplexity": 34.187,
+                "kl_divergence_nats": 0.00549,
+                "kl_divergence_bits": 0.00791,
+                "copy_fidelity_PPL0_over_PPLg": 0.9945
+              },
+              {
+                "generation": 2,
+                "modeled_perplexity": 34.697,
+                "kl_divergence_nats": 0.0203,
+                "kl_divergence_bits": 0.02928,
+                "copy_fidelity_PPL0_over_PPLg": 0.9799
+              },
+              {
+                "generation": 3,
+                "modeled_perplexity": 35.574,
+                "kl_divergence_nats": 0.04526,
+                "kl_divergence_bits": 0.06529,
+                "copy_fidelity_PPL0_over_PPLg": 0.9557
+              },
+              {
+                "generation": 4,
+                "modeled_perplexity": 36.856,
+                "kl_divergence_nats": 0.08065,
+                "kl_divergence_bits": 0.11635,
+                "copy_fidelity_PPL0_over_PPLg": 0.9225
+              },
+              {
+                "generation": 5,
+                "modeled_perplexity": 38.639,
+                "kl_divergence_nats": 0.12789,
+                "kl_divergence_bits": 0.18451,
+                "copy_fidelity_PPL0_over_PPLg": 0.8799
+              },
+              {
+                "generation": 6,
+                "modeled_perplexity": 41.015,
+                "kl_divergence_nats": 0.18756,
+                "kl_divergence_bits": 0.27059,
+                "copy_fidelity_PPL0_over_PPLg": 0.829
+              },
+              {
+                "generation": 7,
+                "modeled_perplexity": 44.124,
+                "kl_divergence_nats": 0.26061,
+                "kl_divergence_bits": 0.37597,
+                "copy_fidelity_PPL0_over_PPLg": 0.7706
+              },
+              {
+                "generation": 8,
+                "modeled_perplexity": 48.116,
+                "kl_divergence_nats": 0.3472,
+                "kl_divergence_bits": 0.5009,
+                "copy_fidelity_PPL0_over_PPLg": 0.7066
+              },
+              {
+                "generation": 9,
+                "modeled_perplexity": 53.241,
+                "kl_divergence_nats": 0.4484,
+                "kl_divergence_bits": 0.6469,
+                "copy_fidelity_PPL0_over_PPLg": 0.6386
+              }
+            ]
+          },
+          "ten_pct_real_anchor": {
+            "real_anchor_fraction_rho": 0.1,
+            "gen0_ppl": 34.0,
+            "gen9_ppl": 38.843,
+            "gen9_over_gen0_ratio": 1.1424,
+            "gen9_kl_bits": 0.19211,
+            "gen9_copy_fidelity": 0.8753,
+            "modeled_trajectory_G0_to_G9": [
+              {
+                "generation": 0,
+                "modeled_perplexity": 34.0,
+                "kl_divergence_nats": 0.0,
+                "kl_divergence_bits": 0.0,
+                "copy_fidelity_PPL0_over_PPLg": 1.0
+              },
+              {
+                "generation": 1,
+                "modeled_perplexity": 34.16,
+                "kl_divergence_nats": 0.0047,
+                "kl_divergence_bits": 0.00678,
+                "copy_fidelity_PPL0_over_PPLg": 0.9953
+              },
+              {
+                "generation": 2,
+                "modeled_perplexity": 34.522,
+                "kl_divergence_nats": 0.01524,
+                "kl_divergence_bits": 0.02198,
+                "copy_fidelity_PPL0_over_PPLg": 0.9849
+              },
+              {
+                "generation": 3,
+                "modeled_perplexity": 35.018,
+                "kl_divergence_nats": 0.0295,
+                "kl_divergence_bits": 0.04256,
+                "copy_fidelity_PPL0_over_PPLg": 0.9709
+              },
+              {
+                "generation": 4,
+                "modeled_perplexity": 35.622,
+                "kl_divergence_nats": 0.0466,
+                "kl_divergence_bits": 0.06723,
+                "copy_fidelity_PPL0_over_PPLg": 0.9545
+              },
+              {
+                "generation": 5,
+                "modeled_perplexity": 36.279,
+                "kl_divergence_nats": 0.06489,
+                "kl_divergence_bits": 0.09361,
+                "copy_fidelity_PPL0_over_PPLg": 0.9372
+              },
+              {
+                "generation": 6,
+                "modeled_perplexity": 36.946,
+                "kl_divergence_nats": 0.08309,
+                "kl_divergence_bits": 0.11987,
+                "copy_fidelity_PPL0_over_PPLg": 0.9203
+              },
+              {
+                "generation": 7,
+                "modeled_perplexity": 37.605,
+                "kl_divergence_nats": 0.10078,
+                "kl_divergence_bits": 0.1454,
+                "copy_fidelity_PPL0_over_PPLg": 0.9041
+              },
+              {
+                "generation": 8,
+                "modeled_perplexity": 38.228,
+                "kl_divergence_nats": 0.1172,
+                "kl_divergence_bits": 0.16908,
+                "copy_fidelity_PPL0_over_PPLg": 0.8894
+              },
+              {
+                "generation": 9,
+                "modeled_perplexity": 38.843,
+                "kl_divergence_nats": 0.13316,
+                "kl_divergence_bits": 0.19211,
+                "copy_fidelity_PPL0_over_PPLg": 0.8753
+              }
+            ]
+          },
+          "comparison_to_verified_published_anchors": {
+            "published_gen0_ppl": 34.0,
+            "modeled_gen0_ppl": 34.0,
+            "published_gen9_0pct_ppl_approx": 53.0,
+            "modeled_gen9_0pct_ppl": 53.241,
+            "published_gen9_10pct_ppl_approx": 37.0,
+            "modeled_gen9_10pct_ppl": 38.843,
+            "published_gen9_0pct_vs_10pct_ratio": 1.4324,
+            "modeled_gen9_0pct_vs_10pct_ratio": 1.3707
+          },
+          "eigen_copy_fidelity_sandwich_check": {
+            "fitted_unanchored_mu_eff_per_gen": 0.03828,
+            "r2_eigen_exponential_0pct": 0.8492,
+            "unanchored_monotonic_kl_growth": true,
+            "anchored_10pct_bounds_kl_below_0pct": true,
+            "anchor_fraction_sweep": [
+              {
+                "real_anchor_fraction_rho": 0.0,
+                "gen9_modeled_ppl": 53.247,
+                "gen9_kl_bits": 0.6471,
+                "gen9_copy_fidelity": 0.6385
+              },
+              {
+                "real_anchor_fraction_rho": 0.02,
+                "gen9_modeled_ppl": 47.077,
+                "gen9_kl_bits": 0.46945,
+                "gen9_copy_fidelity": 0.7222
+              },
+              {
+                "real_anchor_fraction_rho": 0.05,
+                "gen9_modeled_ppl": 42.56,
+                "gen9_kl_bits": 0.32393,
+                "gen9_copy_fidelity": 0.7989
+              },
+              {
+                "real_anchor_fraction_rho": 0.1,
+                "gen9_modeled_ppl": 38.848,
+                "gen9_kl_bits": 0.19229,
+                "gen9_copy_fidelity": 0.8752
+              },
+              {
+                "real_anchor_fraction_rho": 0.25,
+                "gen9_modeled_ppl": 35.199,
+                "gen9_kl_bits": 0.05001,
+                "gen9_copy_fidelity": 0.9659
+              },
+              {
+                "real_anchor_fraction_rho": 0.5,
+                "gen9_modeled_ppl": 34.194,
+                "gen9_kl_bits": 0.00821,
+                "gen9_copy_fidelity": 0.9943
+              },
+              {
+                "real_anchor_fraction_rho": 1.0,
+                "gen9_modeled_ppl": 34.036,
+                "gen9_kl_bits": 0.00153,
+                "gen9_copy_fidelity": 0.9989
+              }
+            ]
+          },
+          "partB_dead_rock_mi_bits": 0.0
+        }
+      },
+      "law_verdicts": {
+        "LAW_1": "PASS",
+        "LAW_2": "PASS",
+        "SANDWICH_EIGEN_CEILING": "PASS",
+        "bell_test_violation": false
+      }
+    }
+  },
+  "cross_anchor_summary": {
+    "laws_tested": {
+      "LAW_1_simplex_and_state_tax": "5/5 PASS (ANCHOR_1..5)",
+      "LAW_2_full_symmetry_exclusion": "PASS (ANCHOR_5 Part A: 0/64 1-channel interior on prime 11x11)",
+      "LAW_3_bifurcation_chasm_and_cliffs": "PASS (ANCHOR_2 1-edit cliff, ANCHOR_3 0 local P1<->P2 crossings vs parity flip, ANCHOR_4 P1->P4)",
+      "SANDWICH_PERCOLATION_AND_EIGEN": "PASS (ANCHOR_1 2D Percolation, ANCHOR_5 Part B Eigen Copy-Fidelity)"
+    },
+    "real_data_bell_test_verdict": {
+      "any_bell_test_violation": false,
+      "violations_count": 0,
+      "anchors_tested": 5,
+      "verdict": "NO_EMPIRICAL_VIOLATIONS_OBSERVED"
+    }
+  }
+}

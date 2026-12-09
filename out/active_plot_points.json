@@ -1,0 +1,5938 @@
+[
+  {
+    "id": "ode_rand_001",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1771,
+    "pc2": 0.8486,
+    "k_struct": 14.0,
+    "c_total": 1.0112,
+    "leverage": 0.0722,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0112
+    ]
+  },
+  {
+    "id": "ode_rand_005",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -0.7017,
+    "pc2": 1.0299,
+    "k_struct": 14.0,
+    "c_total": 2.2026,
+    "leverage": 0.1573,
+    "vec": [
+      0.6413,
+      1.5613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_008",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 41.529,
+    "c_total": 1.0,
+    "leverage": 0.0241,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_010",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 45.699,
+    "c_total": 1.0,
+    "leverage": 0.0219,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_011",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.357,
+    "pc2": 0.4752,
+    "k_struct": 30.605,
+    "c_total": 3.0442,
+    "leverage": 0.0995,
+    "vec": [
+      1.5658,
+      0.9544,
+      0.0,
+      0.524
+    ]
+  },
+  {
+    "id": "ode_rand_016",
+    "substrate": "ODE",
+    "cluster": 1,
+    "pc1": 1.4808,
+    "pc2": 0.8506,
+    "k_struct": 12.0,
+    "c_total": 2.5075,
+    "leverage": 0.209,
+    "vec": [
+      2.4919,
+      0.0,
+      0.0,
+      0.0156
+    ]
+  },
+  {
+    "id": "ode_rand_018",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -0.5722,
+    "pc2": 0.8684,
+    "k_struct": 17.0,
+    "c_total": 2.0398,
+    "leverage": 0.12,
+    "vec": [
+      0.5968,
+      1.0,
+      0.443,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_021",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.191,
+    "pc2": 0.7937,
+    "k_struct": 19.0,
+    "c_total": 1.1422,
+    "leverage": 0.0601,
+    "vec": [
+      0.0,
+      1.0613,
+      0.0,
+      0.0809
+    ]
+  },
+  {
+    "id": "ode_rand_022",
+    "substrate": "ODE",
+    "cluster": 0,
+    "pc1": -0.3259,
+    "pc2": 0.5871,
+    "k_struct": 26.435,
+    "c_total": 1.7189,
+    "leverage": 0.065,
+    "vec": [
+      0.5372,
+      0.0,
+      1.1817,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_023",
+    "substrate": "ODE",
+    "cluster": 1,
+    "pc1": 1.0872,
+    "pc2": 0.7831,
+    "k_struct": 17.0,
+    "c_total": 2.5268,
+    "leverage": 0.1486,
+    "vec": [
+      2.0512,
+      0.0,
+      0.4756,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_024",
+    "substrate": "ODE",
+    "cluster": 0,
+    "pc1": -0.3333,
+    "pc2": 0.5976,
+    "k_struct": 17.0,
+    "c_total": 1.6079,
+    "leverage": 0.0946,
+    "vec": [
+      0.5372,
+      0.0,
+      1.0707,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_026",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.1433,
+    "pc2": 0.7476,
+    "k_struct": 13.0,
+    "c_total": 1.1055,
+    "leverage": 0.085,
+    "vec": [
+      1.1055,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_030",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -0.6051,
+    "pc2": 0.8594,
+    "k_struct": 38.944,
+    "c_total": 2.4822,
+    "leverage": 0.0637,
+    "vec": [
+      0.7368,
+      1.5613,
+      0.0,
+      0.1841
+    ]
+  },
+  {
+    "id": "ode_rand_031",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 33.189,
+    "c_total": 1.0,
+    "leverage": 0.0301,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_032",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -0.8507,
+    "pc2": -2.249,
+    "k_struct": 9.755,
+    "c_total": 2.9916,
+    "leverage": 0.3067,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.9916
+    ]
+  },
+  {
+    "id": "ode_rand_035",
+    "substrate": "ODE",
+    "cluster": 1,
+    "pc1": 1.9438,
+    "pc2": 0.7896,
+    "k_struct": 37.359,
+    "c_total": 4.0542,
+    "leverage": 0.1085,
+    "vec": [
+      2.8919,
+      0.0,
+      1.1623,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_037",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -0.858,
+    "pc2": -1.0391,
+    "k_struct": 13.0,
+    "c_total": 2.0636,
+    "leverage": 0.1587,
+    "vec": [
+      0.0,
+      0.0,
+      0.3537,
+      1.7099
+    ]
+  },
+  {
+    "id": "ode_rand_039",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -1.1276,
+    "pc2": -1.1418,
+    "k_struct": 37.359,
+    "c_total": 3.0628,
+    "leverage": 0.082,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      2.0628
+    ]
+  },
+  {
+    "id": "ode_rand_040",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.1722,
+    "pc2": 0.7065,
+    "k_struct": 41.529,
+    "c_total": 1.5389,
+    "leverage": 0.0371,
+    "vec": [
+      1.1055,
+      0.0,
+      0.4334,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_043",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.7054,
+    "pc2": 0.7972,
+    "k_struct": 44.114,
+    "c_total": 1.6883,
+    "leverage": 0.0383,
+    "vec": [
+      1.6883,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_048",
+    "substrate": "ODE",
+    "cluster": 1,
+    "pc1": 1.1358,
+    "pc2": 0.8268,
+    "k_struct": 33.0,
+    "c_total": 2.2126,
+    "leverage": 0.067,
+    "vec": [
+      2.1288,
+      0.0,
+      0.0838,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_055",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -0.16,
+    "pc2": -0.8387,
+    "k_struct": 13.0,
+    "c_total": 2.3548,
+    "leverage": 0.1811,
+    "vec": [
+      0.7509,
+      0.0,
+      0.0,
+      1.6039
+    ]
+  },
+  {
+    "id": "ode_rand_056",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.304,
+    "pc2": 0.3247,
+    "k_struct": 34.774,
+    "c_total": 2.2318,
+    "leverage": 0.0642,
+    "vec": [
+      0.0,
+      1.5613,
+      0.0,
+      0.6705
+    ]
+  },
+  {
+    "id": "ode_rand_058",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -0.7968,
+    "pc2": -2.3336,
+    "k_struct": 13.925,
+    "c_total": 3.8055,
+    "leverage": 0.2733,
+    "vec": [
+      0.0,
+      0.0,
+      0.8055,
+      3.0
+    ]
+  },
+  {
+    "id": "ode_rand_061",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1761,
+    "pc2": 0.8081,
+    "k_struct": 56.0,
+    "c_total": 1.053,
+    "leverage": 0.0188,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.053
+    ]
+  },
+  {
+    "id": "ode_rand_063",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.1044,
+    "pc2": 0.7441,
+    "k_struct": 11.34,
+    "c_total": 1.0652,
+    "leverage": 0.0939,
+    "vec": [
+      1.0652,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_066",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1728,
+    "pc2": 0.853,
+    "k_struct": 17.0,
+    "c_total": 1.0685,
+    "leverage": 0.0629,
+    "vec": [
+      0.0,
+      1.0,
+      0.0685,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_070",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1711,
+    "pc2": 0.6075,
+    "k_struct": 20.68,
+    "c_total": 1.2598,
+    "leverage": 0.0609,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.2598
+    ]
+  },
+  {
+    "id": "ode_rand_071",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -0.8507,
+    "pc2": -2.2491,
+    "k_struct": 17.51,
+    "c_total": 2.9917,
+    "leverage": 0.1709,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.9917
+    ]
+  },
+  {
+    "id": "ode_rand_073",
+    "substrate": "ODE",
+    "cluster": 1,
+    "pc1": 1.4427,
+    "pc2": 0.7387,
+    "k_struct": 23.85,
+    "c_total": 3.5955,
+    "leverage": 0.1508,
+    "vec": [
+      2.3678,
+      0.0,
+      1.2277,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_074",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.3046,
+    "pc2": 0.9626,
+    "k_struct": 14.0,
+    "c_total": 1.5,
+    "leverage": 0.1071,
+    "vec": [
+      0.0,
+      1.5,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_075",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1767,
+    "pc2": 0.8333,
+    "k_struct": 19.0,
+    "c_total": 1.027,
+    "leverage": 0.0541,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.027
+    ]
+  },
+  {
+    "id": "ode_rand_076",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.176,
+    "pc2": 0.8055,
+    "k_struct": 43.114,
+    "c_total": 1.0557,
+    "leverage": 0.0245,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0557
+    ]
+  },
+  {
+    "id": "ode_rand_078",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.3667,
+    "pc2": 1.0129,
+    "k_struct": 41.0,
+    "c_total": 1.744,
+    "leverage": 0.0425,
+    "vec": [
+      0.0,
+      1.744,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_081",
+    "substrate": "ODE",
+    "cluster": 6,
+    "pc1": 2.0795,
+    "pc2": -0.9077,
+    "k_struct": 27.435,
+    "c_total": 6.6254,
+    "leverage": 0.2415,
+    "vec": [
+      2.931,
+      0.0,
+      2.0259,
+      1.6685
+    ]
+  },
+  {
+    "id": "ode_rand_082",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -0.8507,
+    "pc2": -2.2487,
+    "k_struct": 17.0,
+    "c_total": 2.9913,
+    "leverage": 0.176,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.9913
+    ]
+  },
+  {
+    "id": "ode_rand_085",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.4608,
+    "pc2": -0.2775,
+    "k_struct": 30.605,
+    "c_total": 3.6876,
+    "leverage": 0.1205,
+    "vec": [
+      0.0,
+      2.25,
+      0.0,
+      1.4376
+    ]
+  },
+  {
+    "id": "ode_rand_092",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.176,
+    "pc2": 0.8055,
+    "k_struct": 12.34,
+    "c_total": 1.0557,
+    "leverage": 0.0856,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0557
+    ]
+  },
+  {
+    "id": "ode_rand_094",
+    "substrate": "ODE",
+    "cluster": 1,
+    "pc1": 1.1172,
+    "pc2": 0.8336,
+    "k_struct": 27.435,
+    "c_total": 2.1153,
+    "leverage": 0.0771,
+    "vec": [
+      2.1153,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_097",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.3647,
+    "pc2": 0.6294,
+    "k_struct": 38.944,
+    "c_total": 2.6072,
+    "leverage": 0.0669,
+    "vec": [
+      1.2404,
+      0.0,
+      1.3668,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_098",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1758,
+    "pc2": 0.7941,
+    "k_struct": 8.0,
+    "c_total": 1.0674,
+    "leverage": 0.1334,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0674
+    ]
+  },
+  {
+    "id": "ode_rand_099",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.3202,
+    "pc2": 0.9752,
+    "k_struct": 33.189,
+    "c_total": 1.5613,
+    "leverage": 0.047,
+    "vec": [
+      0.0,
+      1.5613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_102",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8594,
+    "k_struct": 43.114,
+    "c_total": 1.0001,
+    "leverage": 0.0232,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0001
+    ]
+  },
+  {
+    "id": "ode_rand_105",
+    "substrate": "ODE",
+    "cluster": 1,
+    "pc1": 1.4108,
+    "pc2": 0.7841,
+    "k_struct": 32.189,
+    "c_total": 3.1169,
+    "leverage": 0.0968,
+    "vec": [
+      2.3678,
+      0.0,
+      0.7491,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_106",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -0.8507,
+    "pc2": -2.2517,
+    "k_struct": 8.0,
+    "c_total": 2.9944,
+    "leverage": 0.3743,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.9944
+    ]
+  },
+  {
+    "id": "ode_rand_107",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -0.4425,
+    "pc2": 0.8743,
+    "k_struct": 43.114,
+    "c_total": 2.2254,
+    "leverage": 0.0516,
+    "vec": [
+      0.7275,
+      1.0,
+      0.4979,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_110",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1653,
+    "pc2": 0.8311,
+    "k_struct": 45.699,
+    "c_total": 0.974,
+    "leverage": 0.0213,
+    "vec": [
+      0.0,
+      0.9544,
+      0.0,
+      0.0196
+    ]
+  },
+  {
+    "id": "ode_rand_111",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": -0.1327,
+    "pc2": 0.7232,
+    "k_struct": 56.0,
+    "c_total": 0.8193,
+    "leverage": 0.0146,
+    "vec": [
+      0.8193,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_112",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.0102,
+    "pc2": 0.7358,
+    "k_struct": 46.0,
+    "c_total": 0.9675,
+    "leverage": 0.021,
+    "vec": [
+      0.9675,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_113",
+    "substrate": "ODE",
+    "cluster": 0,
+    "pc1": 0.1634,
+    "pc2": 0.5548,
+    "k_struct": 34.0,
+    "c_total": 2.924,
+    "leverage": 0.086,
+    "vec": [
+      0.9926,
+      0.0,
+      1.9314,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_118",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.172,
+    "pc2": 0.6424,
+    "k_struct": 41.0,
+    "c_total": 1.2238,
+    "leverage": 0.0298,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.2238
+    ]
+  },
+  {
+    "id": "ode_rand_122",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -0.9009,
+    "pc2": -0.2336,
+    "k_struct": 10.0,
+    "c_total": 0.9142,
+    "leverage": 0.0914,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      0.9142
+    ]
+  },
+  {
+    "id": "ode_rand_123",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -0.8872,
+    "pc2": -0.7825,
+    "k_struct": 23.0,
+    "c_total": 1.48,
+    "leverage": 0.0643,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      1.48
+    ]
+  },
+  {
+    "id": "ode_rand_129",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1757,
+    "pc2": 0.7935,
+    "k_struct": 11.0,
+    "c_total": 1.068,
+    "leverage": 0.0971,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.068
+    ]
+  },
+  {
+    "id": "ode_rand_131",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.1047,
+    "pc2": 0.7354,
+    "k_struct": 14.0,
+    "c_total": 1.0742,
+    "leverage": 0.0767,
+    "vec": [
+      1.0652,
+      0.0,
+      0.0,
+      0.009
+    ]
+  },
+  {
+    "id": "ode_rand_134",
+    "substrate": "ODE",
+    "cluster": 1,
+    "pc1": 1.4322,
+    "pc2": 0.7497,
+    "k_struct": 29.02,
+    "c_total": 2.9397,
+    "leverage": 0.1013,
+    "vec": [
+      2.408,
+      0.0,
+      0.4649,
+      0.0668
+    ]
+  },
+  {
+    "id": "ode_rand_141",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -0.8505,
+    "pc2": -2.2572,
+    "k_struct": 16.0,
+    "c_total": 3.0,
+    "leverage": 0.1875,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      3.0
+    ]
+  },
+  {
+    "id": "ode_rand_145",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.6595,
+    "pc2": 0.7932,
+    "k_struct": 33.0,
+    "c_total": 1.6407,
+    "leverage": 0.0497,
+    "vec": [
+      1.6407,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_148",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -0.887,
+    "pc2": -0.7905,
+    "k_struct": 15.51,
+    "c_total": 1.4882,
+    "leverage": 0.096,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      1.4882
+    ]
+  },
+  {
+    "id": "ode_rand_149",
+    "substrate": "ODE",
+    "cluster": 0,
+    "pc1": -0.8707,
+    "pc2": 0.5791,
+    "k_struct": 34.189,
+    "c_total": 0.7827,
+    "leverage": 0.0229,
+    "vec": [
+      0.0,
+      0.0,
+      0.7827,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_150",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.0134,
+    "pc2": 0.7178,
+    "k_struct": 62.0,
+    "c_total": 1.1397,
+    "leverage": 0.0184,
+    "vec": [
+      0.9582,
+      0.0,
+      0.1815,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_151",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.2043,
+    "pc2": 0.7442,
+    "k_struct": 9.0,
+    "c_total": 1.1775,
+    "leverage": 0.1308,
+    "vec": [
+      1.1685,
+      0.0,
+      0.0,
+      0.009
+    ]
+  },
+  {
+    "id": "ode_rand_152",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.2016,
+    "pc2": 0.6778,
+    "k_struct": 28.02,
+    "c_total": 1.8583,
+    "leverage": 0.0663,
+    "vec": [
+      1.1144,
+      0.0,
+      0.7439,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_155",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.0249,
+    "pc2": 0.7371,
+    "k_struct": 10.0,
+    "c_total": 0.9827,
+    "leverage": 0.0983,
+    "vec": [
+      0.9827,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_158",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1442,
+    "pc2": 0.8624,
+    "k_struct": 13.0,
+    "c_total": 1.0344,
+    "leverage": 0.0796,
+    "vec": [
+      0.0344,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_159",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1767,
+    "pc2": 0.8328,
+    "k_struct": 17.0,
+    "c_total": 1.0275,
+    "leverage": 0.0604,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0275
+    ]
+  },
+  {
+    "id": "ode_rand_160",
+    "substrate": "ODE",
+    "cluster": 0,
+    "pc1": -0.0355,
+    "pc2": 0.5844,
+    "k_struct": 45.699,
+    "c_total": 2.2816,
+    "leverage": 0.0499,
+    "vec": [
+      0.8189,
+      0.0,
+      1.4627,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_162",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": -0.1011,
+    "pc2": 0.8772,
+    "k_struct": 45.699,
+    "c_total": 2.8314,
+    "leverage": 0.062,
+    "vec": [
+      1.0627,
+      1.0,
+      0.7687,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_166",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.2041,
+    "pc2": 0.7529,
+    "k_struct": 28.0,
+    "c_total": 1.1685,
+    "leverage": 0.0417,
+    "vec": [
+      1.1685,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_169",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1708,
+    "pc2": 0.8219,
+    "k_struct": 46.0,
+    "c_total": 1.1176,
+    "leverage": 0.0243,
+    "vec": [
+      0.0,
+      1.0,
+      0.0874,
+      0.0302
+    ]
+  },
+  {
+    "id": "ode_rand_172",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.7144,
+    "pc2": 0.6854,
+    "k_struct": 30.605,
+    "c_total": 2.7381,
+    "leverage": 0.0895,
+    "vec": [
+      1.6203,
+      0.0,
+      1.1178,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_175",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1758,
+    "pc2": 0.7941,
+    "k_struct": 11.0,
+    "c_total": 1.0674,
+    "leverage": 0.097,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0674
+    ]
+  },
+  {
+    "id": "ode_rand_182",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": 0.5965,
+    "pc2": 0.6949,
+    "k_struct": 17.0,
+    "c_total": 2.4323,
+    "leverage": 0.1431,
+    "vec": [
+      1.5116,
+      0.0,
+      0.9207,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_183",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 38.944,
+    "c_total": 1.0,
+    "leverage": 0.0257,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_185",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -0.8813,
+    "pc2": -1.0192,
+    "k_struct": 20.68,
+    "c_total": 1.724,
+    "leverage": 0.0834,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      1.724
+    ]
+  },
+  {
+    "id": "ode_rand_190",
+    "substrate": "ODE",
+    "cluster": 5,
+    "pc1": -0.8507,
+    "pc2": -2.2501,
+    "k_struct": 10.0,
+    "c_total": 2.9927,
+    "leverage": 0.2993,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.9927
+    ]
+  },
+  {
+    "id": "ode_rand_191",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 41.529,
+    "c_total": 1.0,
+    "leverage": 0.0241,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_192",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1488,
+    "pc2": 0.8189,
+    "k_struct": 26.435,
+    "c_total": 1.4286,
+    "leverage": 0.054,
+    "vec": [
+      0.0,
+      1.0,
+      0.4286,
+      0.0
+    ]
+  },
+  {
+    "id": "ode_rand_196",
+    "substrate": "ODE",
+    "cluster": 4,
+    "pc1": -1.1758,
+    "pc2": 0.7941,
+    "k_struct": 14.0,
+    "c_total": 1.0674,
+    "leverage": 0.0762,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0674
+    ]
+  },
+  {
+    "id": "ode_rand_199",
+    "substrate": "ODE",
+    "cluster": 7,
+    "pc1": -0.2814,
+    "pc2": 0.6841,
+    "k_struct": 31.605,
+    "c_total": 0.9051,
+    "leverage": 0.0286,
+    "vec": [
+      0.6473,
+      0.0,
+      0.2578,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_000",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.891,
+    "pc2": 0.8908,
+    "k_struct": 25.5,
+    "c_total": 2.9936,
+    "leverage": 0.1174,
+    "vec": [
+      2.9121,
+      0.0,
+      0.0781,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_001",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.4639,
+    "pc2": 0.861,
+    "k_struct": 12.0,
+    "c_total": 2.4781,
+    "leverage": 0.2065,
+    "vec": [
+      2.4747,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_002",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -0.9771,
+    "pc2": 0.575,
+    "k_struct": 12.0,
+    "c_total": 4.0,
+    "leverage": 0.3333,
+    "vec": [
+      0.0,
+      1.0,
+      3.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_004",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9662,
+    "pc2": 0.8643,
+    "k_struct": 21.0,
+    "c_total": 3.3777,
+    "leverage": 0.1608,
+    "vec": [
+      2.9673,
+      0.0,
+      0.4069,
+      0.0035
+    ]
+  },
+  {
+    "id": "cell_rand_005",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.5408,
+    "pc2": -1.5494,
+    "k_struct": 17.0,
+    "c_total": 4.9816,
+    "leverage": 0.293,
+    "vec": [
+      2.4922,
+      0.0,
+      0.0,
+      2.4894
+    ]
+  },
+  {
+    "id": "cell_rand_006",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.1036,
+    "pc2": 0.7547,
+    "k_struct": 14.0,
+    "c_total": 2.1052,
+    "leverage": 0.1504,
+    "vec": [
+      0.0,
+      1.0,
+      1.1052,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_007",
+    "substrate": "CELL_AGENT",
+    "cluster": 5,
+    "pc1": -0.7958,
+    "pc2": -1.651,
+    "k_struct": 9.0,
+    "c_total": 3.3532,
+    "leverage": 0.3726,
+    "vec": [
+      0.0,
+      0.0,
+      1.084,
+      2.2692
+    ]
+  },
+  {
+    "id": "cell_rand_008",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.1054,
+    "pc2": 0.7572,
+    "k_struct": 27.5,
+    "c_total": 2.0782,
+    "leverage": 0.0756,
+    "vec": [
+      0.0,
+      1.0,
+      1.0782,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_009",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.1136,
+    "pc2": 0.7689,
+    "k_struct": 10.5,
+    "c_total": 1.9549,
+    "leverage": 0.1862,
+    "vec": [
+      0.0,
+      1.0,
+      0.9549,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_012",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -0.8672,
+    "pc2": 0.5742,
+    "k_struct": 9.0,
+    "c_total": 0.8345,
+    "leverage": 0.0927,
+    "vec": [
+      0.0,
+      0.0,
+      0.8345,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_013",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1216,
+    "pc2": 0.7803,
+    "k_struct": 22.5,
+    "c_total": 1.8356,
+    "leverage": 0.0816,
+    "vec": [
+      0.0,
+      1.0,
+      0.8356,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_014",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.7138,
+    "pc2": 0.8278,
+    "k_struct": 12.0,
+    "c_total": 3.248,
+    "leverage": 0.2707,
+    "vec": [
+      2.6958,
+      0.0,
+      0.5488,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_015",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.105,
+    "pc2": 0.7567,
+    "k_struct": 18.0,
+    "c_total": 2.084,
+    "leverage": 0.1158,
+    "vec": [
+      0.0,
+      1.0,
+      1.084,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_017",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9298,
+    "pc2": 0.8962,
+    "k_struct": 11.0,
+    "c_total": 3.0161,
+    "leverage": 0.2742,
+    "vec": [
+      2.9536,
+      0.0,
+      0.0591,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_018",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -0.8674,
+    "pc2": 0.5745,
+    "k_struct": 19.5,
+    "c_total": 0.8314,
+    "leverage": 0.0426,
+    "vec": [
+      0.0,
+      0.0,
+      0.8314,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_019",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.8662,
+    "pc2": 0.8965,
+    "k_struct": 22.5,
+    "c_total": 2.8952,
+    "leverage": 0.1287,
+    "vec": [
+      2.8918,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_020",
+    "substrate": "CELL_AGENT",
+    "cluster": 5,
+    "pc1": -0.8059,
+    "pc2": -1.5661,
+    "k_struct": 12.0,
+    "c_total": 3.1544,
+    "leverage": 0.2629,
+    "vec": [
+      0.0,
+      0.0,
+      0.9606,
+      2.1938
+    ]
+  },
+  {
+    "id": "cell_rand_022",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.105,
+    "pc2": 0.7567,
+    "k_struct": 9.5,
+    "c_total": 2.0844,
+    "leverage": 0.2194,
+    "vec": [
+      0.0,
+      1.0,
+      1.0844,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_023",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.885,
+    "pc2": 0.8833,
+    "k_struct": 25.5,
+    "c_total": 3.0469,
+    "leverage": 0.1195,
+    "vec": [
+      2.9015,
+      0.0,
+      0.1413,
+      0.0041
+    ]
+  },
+  {
+    "id": "cell_rand_024",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9302,
+    "pc2": 0.8956,
+    "k_struct": 13.5,
+    "c_total": 3.0218,
+    "leverage": 0.2238,
+    "vec": [
+      2.9536,
+      0.0,
+      0.0648,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_025",
+    "substrate": "CELL_AGENT",
+    "cluster": 5,
+    "pc1": -0.8087,
+    "pc2": -1.5621,
+    "k_struct": 8.0,
+    "c_total": 3.1117,
+    "leverage": 0.389,
+    "vec": [
+      0.0,
+      0.0,
+      0.9179,
+      2.1938
+    ]
+  },
+  {
+    "id": "cell_rand_026",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1261,
+    "pc2": 0.7867,
+    "k_struct": 9.5,
+    "c_total": 1.7674,
+    "leverage": 0.186,
+    "vec": [
+      0.0,
+      1.0,
+      0.7674,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_027",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.1036,
+    "pc2": 0.7547,
+    "k_struct": 12.5,
+    "c_total": 2.1052,
+    "leverage": 0.1684,
+    "vec": [
+      0.0,
+      1.0,
+      1.1052,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_028",
+    "substrate": "CELL_AGENT",
+    "cluster": 6,
+    "pc1": 1.7563,
+    "pc2": 0.5855,
+    "k_struct": 21.0,
+    "c_total": 5.5648,
+    "leverage": 0.265,
+    "vec": [
+      2.5708,
+      0.0,
+      2.9906,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_030",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.105,
+    "pc2": 0.7567,
+    "k_struct": 11.0,
+    "c_total": 2.0844,
+    "leverage": 0.1895,
+    "vec": [
+      0.0,
+      1.0,
+      1.0844,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_031",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.7182,
+    "pc2": 0.8216,
+    "k_struct": 12.0,
+    "c_total": 3.3134,
+    "leverage": 0.2761,
+    "vec": [
+      2.6958,
+      0.0,
+      0.6142,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_032",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 25.5,
+    "c_total": 1.0,
+    "leverage": 0.0392,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_033",
+    "substrate": "CELL_AGENT",
+    "cluster": 6,
+    "pc1": 1.7814,
+    "pc2": 0.5868,
+    "k_struct": 25.5,
+    "c_total": 5.5996,
+    "leverage": 0.2196,
+    "vec": [
+      2.5962,
+      0.0,
+      3.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_034",
+    "substrate": "CELL_AGENT",
+    "cluster": 2,
+    "pc1": -0.676,
+    "pc2": -1.8211,
+    "k_struct": 27.0,
+    "c_total": 5.1471,
+    "leverage": 0.1906,
+    "vec": [
+      0.0,
+      0.0,
+      2.8779,
+      2.2692
+    ]
+  },
+  {
+    "id": "cell_rand_035",
+    "substrate": "CELL_AGENT",
+    "cluster": 2,
+    "pc1": -0.6972,
+    "pc2": -1.7204,
+    "k_struct": 10.5,
+    "c_total": 4.781,
+    "leverage": 0.4553,
+    "vec": [
+      0.0,
+      0.0,
+      2.5872,
+      2.1938
+    ]
+  },
+  {
+    "id": "cell_rand_036",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6815,
+    "pc2": -1.6859,
+    "k_struct": 24.0,
+    "c_total": 6.5866,
+    "leverage": 0.2744,
+    "vec": [
+      2.5291,
+      0.0,
+      1.5785,
+      2.479
+    ]
+  },
+  {
+    "id": "cell_rand_037",
+    "substrate": "CELL_AGENT",
+    "cluster": 5,
+    "pc1": -0.7986,
+    "pc2": -1.4828,
+    "k_struct": 10.5,
+    "c_total": 3.199,
+    "leverage": 0.3047,
+    "vec": [
+      0.0,
+      0.0,
+      1.1052,
+      2.0938
+    ]
+  },
+  {
+    "id": "cell_rand_041",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.657,
+    "pc2": -1.6538,
+    "k_struct": 30.0,
+    "c_total": 6.2515,
+    "leverage": 0.2084,
+    "vec": [
+      2.5267,
+      0.0,
+      1.2466,
+      2.4782
+    ]
+  },
+  {
+    "id": "cell_rand_042",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9424,
+    "pc2": 0.9032,
+    "k_struct": 16.5,
+    "c_total": 2.9742,
+    "leverage": 0.1803,
+    "vec": [
+      2.9708,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_044",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.4966,
+    "pc2": 0.8146,
+    "k_struct": 13.5,
+    "c_total": 2.9672,
+    "leverage": 0.2198,
+    "vec": [
+      2.4747,
+      0.0,
+      0.4891,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_045",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.5801,
+    "pc2": -1.5872,
+    "k_struct": 31.5,
+    "c_total": 5.4297,
+    "leverage": 0.1724,
+    "vec": [
+      2.5025,
+      0.0,
+      0.4411,
+      2.4861
+    ]
+  },
+  {
+    "id": "cell_rand_046",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6572,
+    "pc2": -1.6546,
+    "k_struct": 24.0,
+    "c_total": 6.2467,
+    "leverage": 0.2603,
+    "vec": [
+      2.5273,
+      0.0,
+      1.2397,
+      2.4797
+    ]
+  },
+  {
+    "id": "cell_rand_047",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 10.5,
+    "c_total": 1.0,
+    "leverage": 0.0952,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_048",
+    "substrate": "CELL_AGENT",
+    "cluster": 6,
+    "pc1": 1.7862,
+    "pc2": 0.5872,
+    "k_struct": 30.0,
+    "c_total": 5.6045,
+    "leverage": 0.1868,
+    "vec": [
+      2.6011,
+      0.0,
+      3.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_049",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -0.9771,
+    "pc2": 0.575,
+    "k_struct": 21.0,
+    "c_total": 4.0,
+    "leverage": 0.1905,
+    "vec": [
+      0.0,
+      1.0,
+      3.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_050",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6693,
+    "pc2": -1.5391,
+    "k_struct": 13.5,
+    "c_total": 5.3467,
+    "leverage": 0.3961,
+    "vec": [
+      2.6069,
+      0.0,
+      0.2781,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_051",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.5314,
+    "pc2": -1.6082,
+    "k_struct": 20.0,
+    "c_total": 5.4455,
+    "leverage": 0.2723,
+    "vec": [
+      2.4476,
+      0.0,
+      0.5008,
+      2.4971
+    ]
+  },
+  {
+    "id": "cell_rand_053",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9181,
+    "pc2": 0.8826,
+    "k_struct": 31.5,
+    "c_total": 3.12,
+    "leverage": 0.099,
+    "vec": [
+      2.9329,
+      0.0,
+      0.1837,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_054",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.5742,
+    "pc2": -1.5467,
+    "k_struct": 25.5,
+    "c_total": 5.0943,
+    "leverage": 0.1998,
+    "vec": [
+      2.5206,
+      0.0,
+      0.0938,
+      2.4799
+    ]
+  },
+  {
+    "id": "cell_rand_056",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6508,
+    "pc2": -1.5127,
+    "k_struct": 12.0,
+    "c_total": 5.0686,
+    "leverage": 0.4224,
+    "vec": [
+      2.6069,
+      0.0,
+      0.0,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_057",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -0.8699,
+    "pc2": 0.5781,
+    "k_struct": 9.5,
+    "c_total": 0.7934,
+    "leverage": 0.0835,
+    "vec": [
+      0.0,
+      0.0,
+      0.7934,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_058",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9602,
+    "pc2": 0.8727,
+    "k_struct": 16.5,
+    "c_total": 3.2874,
+    "leverage": 0.1992,
+    "vec": [
+      2.9673,
+      0.0,
+      0.3165,
+      0.0036
+    ]
+  },
+  {
+    "id": "cell_rand_059",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6693,
+    "pc2": -1.5391,
+    "k_struct": 13.5,
+    "c_total": 5.3467,
+    "leverage": 0.3961,
+    "vec": [
+      2.6069,
+      0.0,
+      0.2781,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_060",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9132,
+    "pc2": 0.8912,
+    "k_struct": 30.0,
+    "c_total": 3.0317,
+    "leverage": 0.1011,
+    "vec": [
+      2.934,
+      0.0,
+      0.0943,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_061",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.5496,
+    "pc2": -1.5648,
+    "k_struct": 21.5,
+    "c_total": 5.1528,
+    "leverage": 0.2397,
+    "vec": [
+      2.4892,
+      0.0,
+      0.1758,
+      2.4878
+    ]
+  },
+  {
+    "id": "cell_rand_062",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9258,
+    "pc2": 0.9018,
+    "k_struct": 11.0,
+    "c_total": 2.957,
+    "leverage": 0.2688,
+    "vec": [
+      2.9536,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_064",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.105,
+    "pc2": 0.7567,
+    "k_struct": 13.5,
+    "c_total": 2.0844,
+    "leverage": 0.1544,
+    "vec": [
+      0.0,
+      1.0,
+      1.0844,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_065",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6508,
+    "pc2": -1.5127,
+    "k_struct": 15.0,
+    "c_total": 5.0686,
+    "leverage": 0.3379,
+    "vec": [
+      2.6069,
+      0.0,
+      0.0,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_066",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.846,
+    "pc2": 0.8942,
+    "k_struct": 22.5,
+    "c_total": 2.9059,
+    "leverage": 0.1292,
+    "vec": [
+      2.8683,
+      0.0,
+      0.0376,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_067",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.0207,
+    "pc2": 0.6369,
+    "k_struct": 13.5,
+    "c_total": 3.3465,
+    "leverage": 0.2479,
+    "vec": [
+      0.0,
+      1.0,
+      2.3465,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_068",
+    "substrate": "CELL_AGENT",
+    "cluster": 2,
+    "pc1": -0.7007,
+    "pc2": -1.7155,
+    "k_struct": 15.0,
+    "c_total": 4.7292,
+    "leverage": 0.3153,
+    "vec": [
+      0.0,
+      0.0,
+      2.5354,
+      2.1938
+    ]
+  },
+  {
+    "id": "cell_rand_069",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 23.0,
+    "c_total": 1.0,
+    "leverage": 0.0435,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_070",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.0653,
+    "pc2": 0.7003,
+    "k_struct": 16.5,
+    "c_total": 2.679,
+    "leverage": 0.1624,
+    "vec": [
+      0.0,
+      1.0,
+      1.679,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_071",
+    "substrate": "CELL_AGENT",
+    "cluster": 2,
+    "pc1": -0.676,
+    "pc2": -1.8211,
+    "k_struct": 18.0,
+    "c_total": 5.1471,
+    "leverage": 0.2859,
+    "vec": [
+      0.0,
+      0.0,
+      2.8779,
+      2.2692
+    ]
+  },
+  {
+    "id": "cell_rand_072",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 8.0,
+    "c_total": 1.0,
+    "leverage": 0.125,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_073",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9243,
+    "pc2": 0.8569,
+    "k_struct": 31.5,
+    "c_total": 3.3691,
+    "leverage": 0.107,
+    "vec": [
+      2.9213,
+      0.0,
+      0.4444,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_074",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.6612,
+    "pc2": 0.7654,
+    "k_struct": 18.0,
+    "c_total": 3.7261,
+    "leverage": 0.207,
+    "vec": [
+      2.6016,
+      0.0,
+      1.1211,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_079",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6508,
+    "pc2": -1.5127,
+    "k_struct": 10.5,
+    "c_total": 5.0686,
+    "leverage": 0.4827,
+    "vec": [
+      2.6069,
+      0.0,
+      0.0,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_080",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6811,
+    "pc2": -1.5559,
+    "k_struct": 12.0,
+    "c_total": 5.5232,
+    "leverage": 0.4603,
+    "vec": [
+      2.6069,
+      0.0,
+      0.4546,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_081",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.7138,
+    "pc2": 0.8278,
+    "k_struct": 13.5,
+    "c_total": 3.248,
+    "leverage": 0.2406,
+    "vec": [
+      2.6958,
+      0.0,
+      0.5488,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_082",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.7091,
+    "pc2": -1.5956,
+    "k_struct": 15.0,
+    "c_total": 5.942,
+    "leverage": 0.3961,
+    "vec": [
+      2.6069,
+      0.0,
+      0.8734,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_083",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 10.5,
+    "c_total": 1.0,
+    "leverage": 0.0952,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_085",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -0.7904,
+    "pc2": 0.4651,
+    "k_struct": 13.5,
+    "c_total": 1.9848,
+    "leverage": 0.147,
+    "vec": [
+      0.0,
+      0.0,
+      1.9848,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_087",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.1141,
+    "pc2": 0.7696,
+    "k_struct": 18.0,
+    "c_total": 1.9475,
+    "leverage": 0.1082,
+    "vec": [
+      0.0,
+      1.0,
+      0.9475,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_088",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.1036,
+    "pc2": 0.7547,
+    "k_struct": 12.5,
+    "c_total": 2.1052,
+    "leverage": 0.1684,
+    "vec": [
+      0.0,
+      1.0,
+      1.1052,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_089",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.1036,
+    "pc2": 0.7547,
+    "k_struct": 11.0,
+    "c_total": 2.1052,
+    "leverage": 0.1914,
+    "vec": [
+      0.0,
+      1.0,
+      1.1052,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_090",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.8574,
+    "pc2": 0.8957,
+    "k_struct": 29.0,
+    "c_total": 2.886,
+    "leverage": 0.0995,
+    "vec": [
+      2.8826,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_092",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.94,
+    "pc2": 0.8816,
+    "k_struct": 13.5,
+    "c_total": 3.1695,
+    "leverage": 0.2348,
+    "vec": [
+      2.9536,
+      0.0,
+      0.2125,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_093",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -0.9771,
+    "pc2": 0.575,
+    "k_struct": 22.5,
+    "c_total": 4.0,
+    "leverage": 0.1778,
+    "vec": [
+      0.0,
+      1.0,
+      3.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_094",
+    "substrate": "CELL_AGENT",
+    "cluster": 6,
+    "pc1": 1.8138,
+    "pc2": 0.6147,
+    "k_struct": 31.5,
+    "c_total": 5.4016,
+    "leverage": 0.1715,
+    "vec": [
+      2.647,
+      0.0,
+      2.7512,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_096",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6522,
+    "pc2": -1.5148,
+    "k_struct": 13.5,
+    "c_total": 5.0906,
+    "leverage": 0.3771,
+    "vec": [
+      2.6069,
+      0.0,
+      0.022,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_097",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1244,
+    "pc2": 0.7843,
+    "k_struct": 13.5,
+    "c_total": 1.7933,
+    "leverage": 0.1328,
+    "vec": [
+      0.0,
+      1.0,
+      0.7933,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_098",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9841,
+    "pc2": 0.8397,
+    "k_struct": 18.0,
+    "c_total": 3.6387,
+    "leverage": 0.2021,
+    "vec": [
+      2.9678,
+      0.0,
+      0.6675,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_099",
+    "substrate": "CELL_AGENT",
+    "cluster": 2,
+    "pc1": -0.676,
+    "pc2": -1.8211,
+    "k_struct": 18.0,
+    "c_total": 5.1471,
+    "leverage": 0.2859,
+    "vec": [
+      0.0,
+      0.0,
+      2.8779,
+      2.2692
+    ]
+  },
+  {
+    "id": "cell_rand_100",
+    "substrate": "CELL_AGENT",
+    "cluster": 6,
+    "pc1": 1.8775,
+    "pc2": 0.5953,
+    "k_struct": 13.5,
+    "c_total": 5.6992,
+    "leverage": 0.4222,
+    "vec": [
+      2.6958,
+      0.0,
+      3.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_101",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 10.5,
+    "c_total": 1.0,
+    "leverage": 0.0952,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_102",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9754,
+    "pc2": 0.8667,
+    "k_struct": 12.0,
+    "c_total": 3.3729,
+    "leverage": 0.2811,
+    "vec": [
+      2.9779,
+      0.0,
+      0.3916,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_103",
+    "substrate": "CELL_AGENT",
+    "cluster": 5,
+    "pc1": -0.8055,
+    "pc2": -1.5666,
+    "k_struct": 28.5,
+    "c_total": 3.1598,
+    "leverage": 0.1109,
+    "vec": [
+      0.0,
+      0.0,
+      0.966,
+      2.1938
+    ]
+  },
+  {
+    "id": "cell_rand_104",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9396,
+    "pc2": 0.8546,
+    "k_struct": 31.5,
+    "c_total": 3.418,
+    "leverage": 0.1085,
+    "vec": [
+      2.9346,
+      0.0,
+      0.48,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_105",
+    "substrate": "CELL_AGENT",
+    "cluster": 5,
+    "pc1": -0.7986,
+    "pc2": -1.4828,
+    "k_struct": 6.5,
+    "c_total": 3.199,
+    "leverage": 0.4922,
+    "vec": [
+      0.0,
+      0.0,
+      1.1052,
+      2.0938
+    ]
+  },
+  {
+    "id": "cell_rand_106",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9904,
+    "pc2": 0.8454,
+    "k_struct": 8.0,
+    "c_total": 3.5976,
+    "leverage": 0.4497,
+    "vec": [
+      2.9779,
+      0.0,
+      0.6163,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_107",
+    "substrate": "CELL_AGENT",
+    "cluster": 5,
+    "pc1": -0.7986,
+    "pc2": -1.4828,
+    "k_struct": 12.5,
+    "c_total": 3.199,
+    "leverage": 0.2559,
+    "vec": [
+      0.0,
+      0.0,
+      1.1052,
+      2.0938
+    ]
+  },
+  {
+    "id": "cell_rand_108",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6081,
+    "pc2": -1.5683,
+    "k_struct": 22.5,
+    "c_total": 5.3535,
+    "leverage": 0.2379,
+    "vec": [
+      2.5391,
+      0.0,
+      0.3341,
+      2.4803
+    ]
+  },
+  {
+    "id": "cell_rand_109",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6508,
+    "pc2": -1.5127,
+    "k_struct": 6.5,
+    "c_total": 5.0686,
+    "leverage": 0.7798,
+    "vec": [
+      2.6069,
+      0.0,
+      0.0,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_110",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6714,
+    "pc2": -1.5421,
+    "k_struct": 12.0,
+    "c_total": 5.378,
+    "leverage": 0.4482,
+    "vec": [
+      2.6069,
+      0.0,
+      0.3094,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_111",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.7095,
+    "pc2": 0.8339,
+    "k_struct": 13.5,
+    "c_total": 3.1833,
+    "leverage": 0.2358,
+    "vec": [
+      2.6958,
+      0.0,
+      0.4841,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_112",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.7618,
+    "pc2": -1.6705,
+    "k_struct": 10.5,
+    "c_total": 6.7322,
+    "leverage": 0.6412,
+    "vec": [
+      2.6069,
+      0.0,
+      1.6636,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_113",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9714,
+    "pc2": 0.8503,
+    "k_struct": 21.0,
+    "c_total": 3.5158,
+    "leverage": 0.1674,
+    "vec": [
+      2.9628,
+      0.0,
+      0.5494,
+      0.0036
+    ]
+  },
+  {
+    "id": "cell_rand_114",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.7517,
+    "pc2": 0.774,
+    "k_struct": 12.0,
+    "c_total": 3.8145,
+    "leverage": 0.3179,
+    "vec": [
+      2.6958,
+      0.0,
+      1.1153,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_115",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.1036,
+    "pc2": 0.7547,
+    "k_struct": 25.5,
+    "c_total": 2.1052,
+    "leverage": 0.0826,
+    "vec": [
+      0.0,
+      1.0,
+      1.1052,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_116",
+    "substrate": "CELL_AGENT",
+    "cluster": 5,
+    "pc1": -0.7986,
+    "pc2": -1.4828,
+    "k_struct": 10.5,
+    "c_total": 3.199,
+    "leverage": 0.3047,
+    "vec": [
+      0.0,
+      0.0,
+      1.1052,
+      2.0938
+    ]
+  },
+  {
+    "id": "cell_rand_117",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.5055,
+    "pc2": -1.5658,
+    "k_struct": 22.5,
+    "c_total": 4.9841,
+    "leverage": 0.2215,
+    "vec": [
+      2.4532,
+      0.0,
+      0.0311,
+      2.4998
+    ]
+  },
+  {
+    "id": "cell_rand_118",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.5288,
+    "pc2": 0.7688,
+    "k_struct": 19.5,
+    "c_total": 3.4496,
+    "leverage": 0.1769,
+    "vec": [
+      2.4747,
+      0.0,
+      0.9715,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_119",
+    "substrate": "CELL_AGENT",
+    "cluster": 5,
+    "pc1": -0.8063,
+    "pc2": -1.5654,
+    "k_struct": 19.5,
+    "c_total": 3.1471,
+    "leverage": 0.1614,
+    "vec": [
+      0.0,
+      0.0,
+      0.9533,
+      2.1938
+    ]
+  },
+  {
+    "id": "cell_rand_120",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.751,
+    "pc2": 0.775,
+    "k_struct": 10.5,
+    "c_total": 3.8044,
+    "leverage": 0.3623,
+    "vec": [
+      2.6958,
+      0.0,
+      1.1052,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_121",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -0.9771,
+    "pc2": 0.575,
+    "k_struct": 12.0,
+    "c_total": 4.0,
+    "leverage": 0.3333,
+    "vec": [
+      0.0,
+      1.0,
+      3.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_124",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.5339,
+    "pc2": -1.5564,
+    "k_struct": 27.0,
+    "c_total": 4.9809,
+    "leverage": 0.1845,
+    "vec": [
+      2.4849,
+      0.0,
+      0.0,
+      2.496
+    ]
+  },
+  {
+    "id": "cell_rand_126",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.658,
+    "pc2": 0.7852,
+    "k_struct": 28.5,
+    "c_total": 3.5375,
+    "leverage": 0.1241,
+    "vec": [
+      2.6121,
+      0.0,
+      0.922,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_127",
+    "substrate": "CELL_AGENT",
+    "cluster": 2,
+    "pc1": -0.6721,
+    "pc2": -1.6625,
+    "k_struct": 7.5,
+    "c_total": 5.0938,
+    "leverage": 0.6792,
+    "vec": [
+      0.0,
+      0.0,
+      3.0,
+      2.0938
+    ]
+  },
+  {
+    "id": "cell_rand_128",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9378,
+    "pc2": 0.9028,
+    "k_struct": 24.5,
+    "c_total": 2.9694,
+    "leverage": 0.1212,
+    "vec": [
+      2.966,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_129",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -0.8491,
+    "pc2": 0.5484,
+    "k_struct": 12.0,
+    "c_total": 1.1063,
+    "leverage": 0.0922,
+    "vec": [
+      0.0,
+      0.0,
+      1.1063,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_130",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9258,
+    "pc2": 0.9018,
+    "k_struct": 12.5,
+    "c_total": 2.957,
+    "leverage": 0.2366,
+    "vec": [
+      2.9536,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_133",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.5397,
+    "pc2": -1.5465,
+    "k_struct": 17.0,
+    "c_total": 4.9774,
+    "leverage": 0.2928,
+    "vec": [
+      2.4911,
+      0.0,
+      0.0,
+      2.4863
+    ]
+  },
+  {
+    "id": "cell_rand_134",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.105,
+    "pc2": 0.7567,
+    "k_struct": 17.0,
+    "c_total": 2.0844,
+    "leverage": 0.1226,
+    "vec": [
+      0.0,
+      1.0,
+      1.0844,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_135",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6237,
+    "pc2": -1.5506,
+    "k_struct": 24.0,
+    "c_total": 5.2839,
+    "leverage": 0.2202,
+    "vec": [
+      2.5612,
+      0.0,
+      0.2505,
+      2.4722
+    ]
+  },
+  {
+    "id": "cell_rand_136",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9258,
+    "pc2": 0.9018,
+    "k_struct": 12.0,
+    "c_total": 2.957,
+    "leverage": 0.2464,
+    "vec": [
+      2.9536,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_137",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9186,
+    "pc2": 0.8936,
+    "k_struct": 17.0,
+    "c_total": 3.0193,
+    "leverage": 0.1776,
+    "vec": [
+      2.9409,
+      0.0,
+      0.075,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_138",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.7095,
+    "pc2": 0.8339,
+    "k_struct": 13.5,
+    "c_total": 3.1833,
+    "leverage": 0.2358,
+    "vec": [
+      2.6958,
+      0.0,
+      0.4841,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_140",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.6772,
+    "pc2": 0.8798,
+    "k_struct": 9.0,
+    "c_total": 2.6992,
+    "leverage": 0.2999,
+    "vec": [
+      2.6958,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_141",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 28.5,
+    "c_total": 1.0,
+    "leverage": 0.0351,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_142",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.878,
+    "pc2": 0.8976,
+    "k_struct": 22.5,
+    "c_total": 2.9074,
+    "leverage": 0.1292,
+    "vec": [
+      2.904,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_143",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.5394,
+    "pc2": -1.6116,
+    "k_struct": 27.5,
+    "c_total": 5.526,
+    "leverage": 0.2009,
+    "vec": [
+      2.4503,
+      0.0,
+      0.5829,
+      2.4928
+    ]
+  },
+  {
+    "id": "cell_rand_144",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.072,
+    "pc2": 0.7098,
+    "k_struct": 18.0,
+    "c_total": 2.5785,
+    "leverage": 0.1432,
+    "vec": [
+      0.0,
+      1.0,
+      1.5785,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_145",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.71,
+    "pc2": -1.5969,
+    "k_struct": 12.0,
+    "c_total": 5.9559,
+    "leverage": 0.4963,
+    "vec": [
+      2.6069,
+      0.0,
+      0.8873,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_146",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.5756,
+    "pc2": -1.6002,
+    "k_struct": 18.5,
+    "c_total": 5.5415,
+    "leverage": 0.2995,
+    "vec": [
+      2.4892,
+      0.0,
+      0.5662,
+      2.4861
+    ]
+  },
+  {
+    "id": "cell_rand_147",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1196,
+    "pc2": 0.7775,
+    "k_struct": 11.0,
+    "c_total": 1.8651,
+    "leverage": 0.1696,
+    "vec": [
+      0.0,
+      1.0,
+      0.8651,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_148",
+    "substrate": "CELL_AGENT",
+    "cluster": 2,
+    "pc1": -0.6968,
+    "pc2": -1.7211,
+    "k_struct": 9.0,
+    "c_total": 4.7883,
+    "leverage": 0.532,
+    "vec": [
+      0.0,
+      0.0,
+      2.5945,
+      2.1938
+    ]
+  },
+  {
+    "id": "cell_rand_149",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.6992,
+    "pc2": 0.7719,
+    "k_struct": 15.5,
+    "c_total": 3.7367,
+    "leverage": 0.2411,
+    "vec": [
+      2.6431,
+      0.0,
+      1.0902,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_150",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9425,
+    "pc2": 0.9033,
+    "k_struct": 18.0,
+    "c_total": 2.9743,
+    "leverage": 0.1652,
+    "vec": [
+      2.9709,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_151",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.751,
+    "pc2": 0.775,
+    "k_struct": 9.5,
+    "c_total": 3.8044,
+    "leverage": 0.4005,
+    "vec": [
+      2.6958,
+      0.0,
+      1.1052,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_152",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9425,
+    "pc2": 0.9033,
+    "k_struct": 16.5,
+    "c_total": 2.9743,
+    "leverage": 0.1803,
+    "vec": [
+      2.9709,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_153",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.0612,
+    "pc2": 0.6945,
+    "k_struct": 12.0,
+    "c_total": 2.74,
+    "leverage": 0.2283,
+    "vec": [
+      0.0,
+      1.0,
+      1.74,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_154",
+    "substrate": "CELL_AGENT",
+    "cluster": 6,
+    "pc1": 1.8775,
+    "pc2": 0.5953,
+    "k_struct": 13.5,
+    "c_total": 5.6992,
+    "leverage": 0.4222,
+    "vec": [
+      2.6958,
+      0.0,
+      3.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_155",
+    "substrate": "CELL_AGENT",
+    "cluster": 2,
+    "pc1": -0.6957,
+    "pc2": -1.7226,
+    "k_struct": 27.0,
+    "c_total": 4.8046,
+    "leverage": 0.1779,
+    "vec": [
+      0.0,
+      0.0,
+      2.6108,
+      2.1938
+    ]
+  },
+  {
+    "id": "cell_rand_156",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.7494,
+    "pc2": 0.7772,
+    "k_struct": 12.0,
+    "c_total": 3.7805,
+    "leverage": 0.315,
+    "vec": [
+      2.6958,
+      0.0,
+      1.0813,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_157",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.5077,
+    "pc2": -1.5639,
+    "k_struct": 15.5,
+    "c_total": 4.9589,
+    "leverage": 0.3199,
+    "vec": [
+      2.4576,
+      0.0,
+      0.0,
+      2.5013
+    ]
+  },
+  {
+    "id": "cell_rand_158",
+    "substrate": "CELL_AGENT",
+    "cluster": 2,
+    "pc1": -0.6721,
+    "pc2": -1.6625,
+    "k_struct": 9.0,
+    "c_total": 5.0938,
+    "leverage": 0.566,
+    "vec": [
+      0.0,
+      0.0,
+      3.0,
+      2.0938
+    ]
+  },
+  {
+    "id": "cell_rand_159",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.8764,
+    "pc2": 0.8897,
+    "k_struct": 19.5,
+    "c_total": 2.9582,
+    "leverage": 0.1517,
+    "vec": [
+      2.8986,
+      0.0,
+      0.0539,
+      0.0057
+    ]
+  },
+  {
+    "id": "cell_rand_160",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 7.5,
+    "c_total": 1.0,
+    "leverage": 0.1333,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_161",
+    "substrate": "CELL_AGENT",
+    "cluster": 6,
+    "pc1": 1.8775,
+    "pc2": 0.5953,
+    "k_struct": 12.0,
+    "c_total": 5.6992,
+    "leverage": 0.4749,
+    "vec": [
+      2.6958,
+      0.0,
+      3.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_162",
+    "substrate": "CELL_AGENT",
+    "cluster": 6,
+    "pc1": 1.8529,
+    "pc2": 0.5931,
+    "k_struct": 31.5,
+    "c_total": 5.6737,
+    "leverage": 0.1801,
+    "vec": [
+      2.6703,
+      0.0,
+      3.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_163",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.7081,
+    "pc2": 0.8359,
+    "k_struct": 12.0,
+    "c_total": 3.1621,
+    "leverage": 0.2635,
+    "vec": [
+      2.6958,
+      0.0,
+      0.4629,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_164",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.962,
+    "pc2": 0.863,
+    "k_struct": 15.0,
+    "c_total": 3.3824,
+    "leverage": 0.2255,
+    "vec": [
+      2.9623,
+      0.0,
+      0.4167,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_165",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.5266,
+    "pc2": -1.6339,
+    "k_struct": 19.5,
+    "c_total": 5.6107,
+    "leverage": 0.2877,
+    "vec": [
+      2.4303,
+      0.0,
+      0.6754,
+      2.505
+    ]
+  },
+  {
+    "id": "cell_rand_167",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.751,
+    "pc2": 0.775,
+    "k_struct": 10.5,
+    "c_total": 3.8044,
+    "leverage": 0.3623,
+    "vec": [
+      2.6958,
+      0.0,
+      1.1052,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_170",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.905,
+    "pc2": 0.8845,
+    "k_struct": 12.5,
+    "c_total": 3.0735,
+    "leverage": 0.2459,
+    "vec": [
+      2.9218,
+      0.0,
+      0.1477,
+      0.004
+    ]
+  },
+  {
+    "id": "cell_rand_171",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6508,
+    "pc2": -1.5127,
+    "k_struct": 8.0,
+    "c_total": 5.0686,
+    "leverage": 0.6336,
+    "vec": [
+      2.6069,
+      0.0,
+      0.0,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_172",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.6622,
+    "pc2": 0.8135,
+    "k_struct": 24.0,
+    "c_total": 3.2844,
+    "leverage": 0.1368,
+    "vec": [
+      2.6356,
+      0.0,
+      0.6454,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_173",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.6712,
+    "pc2": 0.7625,
+    "k_struct": 31.5,
+    "c_total": 3.7722,
+    "leverage": 0.1198,
+    "vec": [
+      2.6093,
+      0.0,
+      1.1595,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_174",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.6366,
+    "pc2": 0.7891,
+    "k_struct": 16.5,
+    "c_total": 3.4621,
+    "leverage": 0.2098,
+    "vec": [
+      2.5938,
+      0.0,
+      0.8649,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_175",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.7452,
+    "pc2": 0.7832,
+    "k_struct": 13.5,
+    "c_total": 3.7181,
+    "leverage": 0.2754,
+    "vec": [
+      2.6958,
+      0.0,
+      1.0189,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_178",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9756,
+    "pc2": 0.8469,
+    "k_struct": 22.5,
+    "c_total": 3.5559,
+    "leverage": 0.158,
+    "vec": [
+      2.9645,
+      0.0,
+      0.588,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_179",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.4327,
+    "pc2": -1.6453,
+    "k_struct": 16.5,
+    "c_total": 5.3715,
+    "leverage": 0.3255,
+    "vec": [
+      2.3445,
+      0.0,
+      0.5007,
+      2.5263
+    ]
+  },
+  {
+    "id": "cell_rand_180",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6268,
+    "pc2": -1.5951,
+    "k_struct": 24.0,
+    "c_total": 5.6343,
+    "leverage": 0.2348,
+    "vec": [
+      2.539,
+      0.0,
+      0.6148,
+      2.4805
+    ]
+  },
+  {
+    "id": "cell_rand_181",
+    "substrate": "CELL_AGENT",
+    "cluster": 5,
+    "pc1": -0.7966,
+    "pc2": -1.6499,
+    "k_struct": 22.5,
+    "c_total": 3.3417,
+    "leverage": 0.1485,
+    "vec": [
+      0.0,
+      0.0,
+      1.0725,
+      2.2692
+    ]
+  },
+  {
+    "id": "cell_rand_182",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -0.8673,
+    "pc2": 0.5743,
+    "k_struct": 28.5,
+    "c_total": 0.8337,
+    "leverage": 0.0293,
+    "vec": [
+      0.0,
+      0.0,
+      0.8337,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_183",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.725,
+    "pc2": 0.8119,
+    "k_struct": 12.0,
+    "c_total": 3.4154,
+    "leverage": 0.2846,
+    "vec": [
+      2.6958,
+      0.0,
+      0.7162,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_184",
+    "substrate": "CELL_AGENT",
+    "cluster": 2,
+    "pc1": -0.676,
+    "pc2": -1.8211,
+    "k_struct": 19.5,
+    "c_total": 5.1471,
+    "leverage": 0.264,
+    "vec": [
+      0.0,
+      0.0,
+      2.8779,
+      2.2692
+    ]
+  },
+  {
+    "id": "cell_rand_186",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -0.7847,
+    "pc2": 0.4569,
+    "k_struct": 21.0,
+    "c_total": 2.0709,
+    "leverage": 0.0986,
+    "vec": [
+      0.0,
+      0.0,
+      2.0709,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_187",
+    "substrate": "CELL_AGENT",
+    "cluster": 2,
+    "pc1": -0.676,
+    "pc2": -1.8211,
+    "k_struct": 10.5,
+    "c_total": 5.1471,
+    "leverage": 0.4902,
+    "vec": [
+      0.0,
+      0.0,
+      2.8779,
+      2.2692
+    ]
+  },
+  {
+    "id": "cell_rand_188",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9497,
+    "pc2": 0.8923,
+    "k_struct": 21.0,
+    "c_total": 3.0887,
+    "leverage": 0.1471,
+    "vec": [
+      2.9704,
+      0.0,
+      0.1149,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_189",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9649,
+    "pc2": 0.8816,
+    "k_struct": 12.0,
+    "c_total": 3.2156,
+    "leverage": 0.268,
+    "vec": [
+      2.9779,
+      0.0,
+      0.2343,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_190",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.9258,
+    "pc2": 0.9018,
+    "k_struct": 13.5,
+    "c_total": 2.957,
+    "leverage": 0.219,
+    "vec": [
+      2.9536,
+      0.0,
+      0.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_191",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.8316,
+    "pc2": 0.8815,
+    "k_struct": 19.5,
+    "c_total": 2.9698,
+    "leverage": 0.1523,
+    "vec": [
+      2.8477,
+      0.0,
+      0.1187,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_192",
+    "substrate": "CELL_AGENT",
+    "cluster": 1,
+    "pc1": 1.7426,
+    "pc2": 0.7868,
+    "k_struct": 15.0,
+    "c_total": 3.6794,
+    "leverage": 0.2453,
+    "vec": [
+      2.6958,
+      0.0,
+      0.9802,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_193",
+    "substrate": "CELL_AGENT",
+    "cluster": 4,
+    "pc1": -1.1261,
+    "pc2": 0.7867,
+    "k_struct": 9.5,
+    "c_total": 1.7674,
+    "leverage": 0.186,
+    "vec": [
+      0.0,
+      1.0,
+      0.7674,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_194",
+    "substrate": "CELL_AGENT",
+    "cluster": 3,
+    "pc1": 1.6536,
+    "pc2": -1.5168,
+    "k_struct": 16.5,
+    "c_total": 5.1115,
+    "leverage": 0.3098,
+    "vec": [
+      2.6069,
+      0.0,
+      0.0429,
+      2.4617
+    ]
+  },
+  {
+    "id": "cell_rand_195",
+    "substrate": "CELL_AGENT",
+    "cluster": 6,
+    "pc1": 1.7755,
+    "pc2": 0.5863,
+    "k_struct": 18.0,
+    "c_total": 5.5935,
+    "leverage": 0.3107,
+    "vec": [
+      2.5901,
+      0.0,
+      3.0,
+      0.0034
+    ]
+  },
+  {
+    "id": "cell_rand_196",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.0097,
+    "pc2": 0.6213,
+    "k_struct": 13.5,
+    "c_total": 3.5115,
+    "leverage": 0.2601,
+    "vec": [
+      0.0,
+      1.0,
+      2.5115,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_197",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -0.9771,
+    "pc2": 0.575,
+    "k_struct": 13.5,
+    "c_total": 4.0,
+    "leverage": 0.2963,
+    "vec": [
+      0.0,
+      1.0,
+      3.0,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_198",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.1036,
+    "pc2": 0.7547,
+    "k_struct": 24.0,
+    "c_total": 2.1052,
+    "leverage": 0.0877,
+    "vec": [
+      0.0,
+      1.0,
+      1.1052,
+      0.0
+    ]
+  },
+  {
+    "id": "cell_rand_199",
+    "substrate": "CELL_AGENT",
+    "cluster": 0,
+    "pc1": -1.105,
+    "pc2": 0.7567,
+    "k_struct": 12.5,
+    "c_total": 2.0844,
+    "leverage": 0.1668,
+    "vec": [
+      0.0,
+      1.0,
+      1.0844,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_001",
+    "substrate": "PLASTIC_NET",
+    "cluster": 3,
+    "pc1": 1.1802,
+    "pc2": -1.9158,
+    "k_struct": 42.5,
+    "c_total": 6.8765,
+    "leverage": 0.1618,
+    "vec": [
+      2.0749,
+      0.3188,
+      1.7563,
+      2.7265
+    ]
+  },
+  {
+    "id": "pnet_rand_002",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 22.0,
+    "c_total": 1.0,
+    "leverage": 0.0455,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_003",
+    "substrate": "PLASTIC_NET",
+    "cluster": 7,
+    "pc1": 0.3641,
+    "pc2": 0.9824,
+    "k_struct": 47.0,
+    "c_total": 2.5248,
+    "leverage": 0.0537,
+    "vec": [
+      1.5829,
+      0.9419,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_004",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.7903,
+    "pc2": -2.1852,
+    "k_struct": 31.0,
+    "c_total": 3.7952,
+    "leverage": 0.1224,
+    "vec": [
+      0.0,
+      0.0,
+      0.9636,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_005",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 51.0,
+    "c_total": 1.0,
+    "leverage": 0.0196,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_007",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 51.0,
+    "c_total": 1.0,
+    "leverage": 0.0196,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_008",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.7175,
+    "pc2": 0.5138,
+    "k_struct": 14.5,
+    "c_total": 1.6696,
+    "leverage": 0.1151,
+    "vec": [
+      0.1047,
+      0.0,
+      1.5649,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_009",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 38.5,
+    "c_total": 1.0,
+    "leverage": 0.026,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_010",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.2381,
+    "pc2": 0.8971,
+    "k_struct": 33.5,
+    "c_total": 1.5975,
+    "leverage": 0.0477,
+    "vec": [
+      0.0,
+      1.3132,
+      0.2843,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_013",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 41.0,
+    "c_total": 1.0,
+    "leverage": 0.0244,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_014",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.3904,
+    "pc2": -2.2115,
+    "k_struct": 46.0,
+    "c_total": 4.6955,
+    "leverage": 0.1021,
+    "vec": [
+      0.379,
+      0.0,
+      1.4744,
+      2.8421
+    ]
+  },
+  {
+    "id": "pnet_rand_016",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.178,
+    "pc2": -1.5195,
+    "k_struct": 42.5,
+    "c_total": 4.5234,
+    "leverage": 0.1064,
+    "vec": [
+      0.5938,
+      0.0,
+      1.8153,
+      2.1143
+    ]
+  },
+  {
+    "id": "pnet_rand_018",
+    "substrate": "PLASTIC_NET",
+    "cluster": 3,
+    "pc1": 2.1374,
+    "pc2": -2.1577,
+    "k_struct": 37.5,
+    "c_total": 8.0936,
+    "leverage": 0.2158,
+    "vec": [
+      3.0,
+      0.1409,
+      1.9527,
+      3.0
+    ]
+  },
+  {
+    "id": "pnet_rand_019",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 12.5,
+    "c_total": 2.8316,
+    "leverage": 0.2265,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_020",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.2845,
+    "pc2": -2.166,
+    "k_struct": 38.5,
+    "c_total": 3.7334,
+    "leverage": 0.097,
+    "vec": [
+      0.5793,
+      0.0169,
+      0.1958,
+      2.9414
+    ]
+  },
+  {
+    "id": "pnet_rand_022",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 48.5,
+    "c_total": 1.0,
+    "leverage": 0.0206,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_024",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 40.0,
+    "c_total": 1.0,
+    "leverage": 0.025,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_025",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 21.0,
+    "c_total": 1.0,
+    "leverage": 0.0476,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_027",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 52.5,
+    "c_total": 1.0,
+    "leverage": 0.019,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_029",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 38.5,
+    "c_total": 1.0,
+    "leverage": 0.026,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_030",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.404,
+    "pc2": -1.3321,
+    "k_struct": 49.5,
+    "c_total": 4.4142,
+    "leverage": 0.0892,
+    "vec": [
+      0.3381,
+      0.0,
+      2.2166,
+      1.8595
+    ]
+  },
+  {
+    "id": "pnet_rand_031",
+    "substrate": "PLASTIC_NET",
+    "cluster": 3,
+    "pc1": 0.7864,
+    "pc2": -1.5721,
+    "k_struct": 27.5,
+    "c_total": 7.1226,
+    "leverage": 0.259,
+    "vec": [
+      1.8311,
+      0.9482,
+      1.8699,
+      2.4734
+    ]
+  },
+  {
+    "id": "pnet_rand_032",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.2938,
+    "pc2": -1.3596,
+    "k_struct": 47.5,
+    "c_total": 3.8425,
+    "leverage": 0.0809,
+    "vec": [
+      0.5095,
+      0.0,
+      1.3449,
+      1.9881
+    ]
+  },
+  {
+    "id": "pnet_rand_033",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.627,
+    "pc2": 0.5132,
+    "k_struct": 44.5,
+    "c_total": 1.8435,
+    "leverage": 0.0414,
+    "vec": [
+      0.1925,
+      0.0,
+      1.651,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_038",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.8081,
+    "pc2": 0.4902,
+    "k_struct": 46.0,
+    "c_total": 1.7199,
+    "leverage": 0.0374,
+    "vec": [
+      0.0,
+      0.0,
+      1.7199,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_039",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.3543,
+    "pc2": -2.228,
+    "k_struct": 51.0,
+    "c_total": 4.6963,
+    "leverage": 0.0921,
+    "vec": [
+      0.4204,
+      0.0,
+      1.4065,
+      2.8694
+    ]
+  },
+  {
+    "id": "pnet_rand_041",
+    "substrate": "PLASTIC_NET",
+    "cluster": 7,
+    "pc1": 0.1319,
+    "pc2": 0.6238,
+    "k_struct": 27.5,
+    "c_total": 2.2275,
+    "leverage": 0.081,
+    "vec": [
+      1.0093,
+      0.0,
+      1.2182,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_042",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.3202,
+    "pc2": 0.9752,
+    "k_struct": 34.5,
+    "c_total": 1.5613,
+    "leverage": 0.0453,
+    "vec": [
+      0.0,
+      1.5613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_043",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 42.0,
+    "c_total": 1.0,
+    "leverage": 0.0238,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_044",
+    "substrate": "PLASTIC_NET",
+    "cluster": 1,
+    "pc1": 1.5056,
+    "pc2": 0.872,
+    "k_struct": 38.5,
+    "c_total": 2.5405,
+    "leverage": 0.066,
+    "vec": [
+      2.5227,
+      0.0178,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_045",
+    "substrate": "PLASTIC_NET",
+    "cluster": 6,
+    "pc1": 1.8158,
+    "pc2": 0.898,
+    "k_struct": 36.0,
+    "c_total": 5.4578,
+    "leverage": 0.1516,
+    "vec": [
+      2.925,
+      0.7828,
+      1.75,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_048",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.193,
+    "pc2": 0.8721,
+    "k_struct": 48.5,
+    "c_total": 1.0613,
+    "leverage": 0.0219,
+    "vec": [
+      0.0,
+      1.0613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_049",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.3202,
+    "pc2": 0.9752,
+    "k_struct": 26.0,
+    "c_total": 1.5613,
+    "leverage": 0.06,
+    "vec": [
+      0.0,
+      1.5613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_050",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.3171,
+    "pc2": 0.9709,
+    "k_struct": 24.5,
+    "c_total": 1.6073,
+    "leverage": 0.0656,
+    "vec": [
+      0.0,
+      1.5613,
+      0.046,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_052",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -1.0044,
+    "pc2": -0.4916,
+    "k_struct": 51.0,
+    "c_total": 1.7149,
+    "leverage": 0.0336,
+    "vec": [
+      0.0,
+      0.441,
+      0.0,
+      1.2739
+    ]
+  },
+  {
+    "id": "pnet_rand_054",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 49.5,
+    "c_total": 1.0,
+    "leverage": 0.0202,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_055",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8158,
+    "pc2": -2.1489,
+    "k_struct": 13.5,
+    "c_total": 3.4121,
+    "leverage": 0.2527,
+    "vec": [
+      0.0,
+      0.0,
+      0.5805,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_061",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 16.0,
+    "c_total": 2.8316,
+    "leverage": 0.177,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_062",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 33.5,
+    "c_total": 2.8316,
+    "leverage": 0.0845,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_064",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.3202,
+    "pc2": 0.9752,
+    "k_struct": 49.5,
+    "c_total": 1.5613,
+    "leverage": 0.0315,
+    "vec": [
+      0.0,
+      1.5613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_065",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.2399,
+    "pc2": -1.9197,
+    "k_struct": 31.0,
+    "c_total": 4.7393,
+    "leverage": 0.1529,
+    "vec": [
+      0.5288,
+      0.0,
+      1.6757,
+      2.5348
+    ]
+  },
+  {
+    "id": "pnet_rand_068",
+    "substrate": "PLASTIC_NET",
+    "cluster": 6,
+    "pc1": 1.7578,
+    "pc2": 0.2091,
+    "k_struct": 26.0,
+    "c_total": 5.0838,
+    "leverage": 0.1955,
+    "vec": [
+      2.6317,
+      0.0,
+      1.954,
+      0.4981
+    ]
+  },
+  {
+    "id": "pnet_rand_071",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.2763,
+    "pc2": 0.9397,
+    "k_struct": 39.5,
+    "c_total": 1.3888,
+    "leverage": 0.0352,
+    "vec": [
+      0.0,
+      1.3888,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_073",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 40.0,
+    "c_total": 2.8316,
+    "leverage": 0.0708,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_074",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.4318,
+    "pc2": 1.0657,
+    "k_struct": 27.0,
+    "c_total": 2.0,
+    "leverage": 0.0741,
+    "vec": [
+      0.0,
+      2.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_075",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 17.5,
+    "c_total": 1.0,
+    "leverage": 0.0571,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_076",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 52.5,
+    "c_total": 1.0,
+    "leverage": 0.019,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_077",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 31.0,
+    "c_total": 2.8316,
+    "leverage": 0.0913,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_078",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 32.5,
+    "c_total": 1.0,
+    "leverage": 0.0308,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_079",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 16.0,
+    "c_total": 1.0,
+    "leverage": 0.0625,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_080",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 17.5,
+    "c_total": 2.8316,
+    "leverage": 0.1618,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_081",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.7123,
+    "pc2": 0.6043,
+    "k_struct": 34.5,
+    "c_total": 2.6791,
+    "leverage": 0.0777,
+    "vec": [
+      0.2299,
+      0.5436,
+      1.9056,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_082",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 11.0,
+    "c_total": 2.8316,
+    "leverage": 0.2574,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_083",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.837,
+    "pc2": 0.5313,
+    "k_struct": 22.0,
+    "c_total": 1.2863,
+    "leverage": 0.0585,
+    "vec": [
+      0.0,
+      0.0,
+      1.2863,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_084",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.7903,
+    "pc2": -2.1856,
+    "k_struct": 31.0,
+    "c_total": 3.7956,
+    "leverage": 0.1224,
+    "vec": [
+      0.0,
+      0.0,
+      0.9636,
+      2.832
+    ]
+  },
+  {
+    "id": "pnet_rand_086",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 52.5,
+    "c_total": 1.0,
+    "leverage": 0.019,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_088",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 50.0,
+    "c_total": 1.0,
+    "leverage": 0.02,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_090",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.2012,
+    "pc2": -1.0705,
+    "k_struct": 23.5,
+    "c_total": 2.679,
+    "leverage": 0.114,
+    "vec": [
+      0.6912,
+      0.0,
+      0.1665,
+      1.8213
+    ]
+  },
+  {
+    "id": "pnet_rand_091",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.3202,
+    "pc2": 0.9752,
+    "k_struct": 24.5,
+    "c_total": 1.5613,
+    "leverage": 0.0637,
+    "vec": [
+      0.0,
+      1.5613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_092",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 40.0,
+    "c_total": 1.0,
+    "leverage": 0.025,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_093",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.779,
+    "pc2": 0.4489,
+    "k_struct": 46.0,
+    "c_total": 2.1556,
+    "leverage": 0.0469,
+    "vec": [
+      0.0,
+      0.0,
+      2.1556,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_094",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1294,
+    "pc2": 0.8206,
+    "k_struct": 52.5,
+    "c_total": 0.8113,
+    "leverage": 0.0155,
+    "vec": [
+      0.0,
+      0.8113,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_095",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.1575,
+    "pc2": -0.8685,
+    "k_struct": 39.5,
+    "c_total": 4.1761,
+    "leverage": 0.1057,
+    "vec": [
+      0.6091,
+      0.0,
+      2.1556,
+      1.4114
+    ]
+  },
+  {
+    "id": "pnet_rand_097",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.7595,
+    "pc2": -0.9688,
+    "k_struct": 50.0,
+    "c_total": 2.4023,
+    "leverage": 0.048,
+    "vec": [
+      0.0798,
+      0.0,
+      0.7132,
+      1.6093
+    ]
+  },
+  {
+    "id": "pnet_rand_098",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.0203,
+    "pc2": -1.2712,
+    "k_struct": 42.5,
+    "c_total": 4.1909,
+    "leverage": 0.0986,
+    "vec": [
+      0.7843,
+      0.0,
+      1.5007,
+      1.9059
+    ]
+  },
+  {
+    "id": "pnet_rand_099",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.4193,
+    "pc2": -1.8535,
+    "k_struct": 46.0,
+    "c_total": 4.2206,
+    "leverage": 0.0918,
+    "vec": [
+      0.365,
+      0.0,
+      1.3739,
+      2.4817
+    ]
+  },
+  {
+    "id": "pnet_rand_100",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.3202,
+    "pc2": 0.9752,
+    "k_struct": 39.5,
+    "c_total": 1.5613,
+    "leverage": 0.0395,
+    "vec": [
+      0.0,
+      1.5613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_101",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1891,
+    "pc2": 0.869,
+    "k_struct": 43.5,
+    "c_total": 1.046,
+    "leverage": 0.024,
+    "vec": [
+      0.0,
+      1.046,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_103",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.654,
+    "pc2": -1.9505,
+    "k_struct": 31.0,
+    "c_total": 2.9137,
+    "leverage": 0.094,
+    "vec": [
+      0.2112,
+      0.0,
+      0.0,
+      2.7025
+    ]
+  },
+  {
+    "id": "pnet_rand_104",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.4852,
+    "pc2": -0.8663,
+    "k_struct": 44.5,
+    "c_total": 5.6068,
+    "leverage": 0.126,
+    "vec": [
+      0.5814,
+      1.2067,
+      2.1556,
+      1.6631
+    ]
+  },
+  {
+    "id": "pnet_rand_105",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.3762,
+    "pc2": 0.5227,
+    "k_struct": 49.5,
+    "c_total": 2.2203,
+    "leverage": 0.0449,
+    "vec": [
+      0.4439,
+      0.0,
+      1.7764,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_106",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 36.0,
+    "c_total": 2.8316,
+    "leverage": 0.0787,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_107",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -1.0293,
+    "pc2": 0.669,
+    "k_struct": 44.5,
+    "c_total": 2.6022,
+    "leverage": 0.0585,
+    "vec": [
+      0.0,
+      0.872,
+      1.7302,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_109",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.6803,
+    "pc2": 0.5632,
+    "k_struct": 51.0,
+    "c_total": 1.2822,
+    "leverage": 0.0251,
+    "vec": [
+      0.1749,
+      0.0,
+      1.1073,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_112",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8179,
+    "pc2": -1.7232,
+    "k_struct": 45.0,
+    "c_total": 3.0924,
+    "leverage": 0.0687,
+    "vec": [
+      0.0,
+      0.0,
+      0.7124,
+      2.38
+    ]
+  },
+  {
+    "id": "pnet_rand_114",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 41.0,
+    "c_total": 1.0,
+    "leverage": 0.0244,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_116",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 46.0,
+    "c_total": 1.0,
+    "leverage": 0.0217,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_118",
+    "substrate": "PLASTIC_NET",
+    "cluster": 7,
+    "pc1": 0.0128,
+    "pc2": 0.4048,
+    "k_struct": 46.0,
+    "c_total": 1.3024,
+    "leverage": 0.0283,
+    "vec": [
+      0.9617,
+      0.0,
+      0.0,
+      0.3407
+    ]
+  },
+  {
+    "id": "pnet_rand_120",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 36.0,
+    "c_total": 2.8316,
+    "leverage": 0.0787,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_121",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.7163,
+    "pc2": 0.4853,
+    "k_struct": 44.5,
+    "c_total": 1.9358,
+    "leverage": 0.0435,
+    "vec": [
+      0.0862,
+      0.0,
+      1.8496,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_124",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.3656,
+    "pc2": -1.6862,
+    "k_struct": 41.0,
+    "c_total": 4.1629,
+    "leverage": 0.1015,
+    "vec": [
+      0.4209,
+      0.0,
+      1.4337,
+      2.3083
+    ]
+  },
+  {
+    "id": "pnet_rand_125",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.8424,
+    "pc2": 0.5389,
+    "k_struct": 22.0,
+    "c_total": 1.2063,
+    "leverage": 0.0548,
+    "vec": [
+      0.0,
+      0.0,
+      1.2063,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_126",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 12.5,
+    "c_total": 2.8316,
+    "leverage": 0.2265,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_128",
+    "substrate": "PLASTIC_NET",
+    "cluster": 1,
+    "pc1": 1.3707,
+    "pc2": 0.5033,
+    "k_struct": 40.0,
+    "c_total": 3.2084,
+    "leverage": 0.0802,
+    "vec": [
+      2.3307,
+      0.0,
+      0.5745,
+      0.3032
+    ]
+  },
+  {
+    "id": "pnet_rand_129",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.3244,
+    "pc2": -0.7945,
+    "k_struct": 44.5,
+    "c_total": 3.6509,
+    "leverage": 0.082,
+    "vec": [
+      0.478,
+      0.0492,
+      1.75,
+      1.3737
+    ]
+  },
+  {
+    "id": "pnet_rand_130",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.3202,
+    "pc2": 0.9752,
+    "k_struct": 34.5,
+    "c_total": 1.5613,
+    "leverage": 0.0453,
+    "vec": [
+      0.0,
+      1.5613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_132",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1411,
+    "pc2": 0.808,
+    "k_struct": 34.5,
+    "c_total": 1.5436,
+    "leverage": 0.0447,
+    "vec": [
+      0.0,
+      1.0,
+      0.5436,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_137",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1411,
+    "pc2": 0.808,
+    "k_struct": 46.0,
+    "c_total": 1.5436,
+    "leverage": 0.0336,
+    "vec": [
+      0.0,
+      1.0,
+      0.5436,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_138",
+    "substrate": "PLASTIC_NET",
+    "cluster": 6,
+    "pc1": 1.9881,
+    "pc2": 0.8069,
+    "k_struct": 41.0,
+    "c_total": 5.6521,
+    "leverage": 0.1379,
+    "vec": [
+      3.0,
+      0.4965,
+      2.1556,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_141",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": -0.6261,
+    "pc2": -2.1098,
+    "k_struct": 31.0,
+    "c_total": 4.4407,
+    "leverage": 0.1432,
+    "vec": [
+      0.1287,
+      0.0,
+      1.61,
+      2.702
+    ]
+  },
+  {
+    "id": "pnet_rand_143",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 14.5,
+    "c_total": 1.0,
+    "leverage": 0.069,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_145",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1294,
+    "pc2": 0.8206,
+    "k_struct": 26.0,
+    "c_total": 0.8113,
+    "leverage": 0.0312,
+    "vec": [
+      0.0,
+      0.8113,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_148",
+    "substrate": "PLASTIC_NET",
+    "cluster": 2,
+    "pc1": 0.32,
+    "pc2": -1.8014,
+    "k_struct": 42.5,
+    "c_total": 7.385,
+    "leverage": 0.1738,
+    "vec": [
+      1.3067,
+      0.9713,
+      2.5,
+      2.607
+    ]
+  },
+  {
+    "id": "pnet_rand_150",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 41.0,
+    "c_total": 1.0,
+    "leverage": 0.0244,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_151",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 15.0,
+    "c_total": 2.8316,
+    "leverage": 0.1888,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_152",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 17.5,
+    "c_total": 2.8316,
+    "leverage": 0.1618,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_153",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 42.5,
+    "c_total": 1.0,
+    "leverage": 0.0235,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_155",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.5516,
+    "pc2": 0.5509,
+    "k_struct": 36.0,
+    "c_total": 1.6347,
+    "leverage": 0.0454,
+    "vec": [
+      0.2921,
+      0.0,
+      1.3426,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_156",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.8407,
+    "pc2": 0.5366,
+    "k_struct": 9.5,
+    "c_total": 1.2313,
+    "leverage": 0.1296,
+    "vec": [
+      0.0,
+      0.0,
+      1.2313,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_162",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.3202,
+    "pc2": 0.9752,
+    "k_struct": 24.5,
+    "c_total": 1.5613,
+    "leverage": 0.0637,
+    "vec": [
+      0.0,
+      1.5613,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_164",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 10.0,
+    "c_total": 2.8316,
+    "leverage": 0.2832,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_165",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8916,
+    "pc2": -0.6061,
+    "k_struct": 38.5,
+    "c_total": 1.2982,
+    "leverage": 0.0337,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      1.2982
+    ]
+  },
+  {
+    "id": "pnet_rand_166",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.1813,
+    "pc2": -1.6192,
+    "k_struct": 30.0,
+    "c_total": 3.3238,
+    "leverage": 0.1108,
+    "vec": [
+      0.6919,
+      0.0,
+      0.2535,
+      2.3784
+    ]
+  },
+  {
+    "id": "pnet_rand_168",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.8403,
+    "pc2": 0.536,
+    "k_struct": 9.5,
+    "c_total": 1.2374,
+    "leverage": 0.1303,
+    "vec": [
+      0.0,
+      0.0,
+      1.2374,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_173",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -0.9,
+    "pc2": -0.2691,
+    "k_struct": 27.5,
+    "c_total": 0.9508,
+    "leverage": 0.0346,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      0.9508
+    ]
+  },
+  {
+    "id": "pnet_rand_174",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.4209,
+    "pc2": 0.5214,
+    "k_struct": 49.5,
+    "c_total": 2.1494,
+    "leverage": 0.0434,
+    "vec": [
+      0.3994,
+      0.0,
+      1.75,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_177",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 13.5,
+    "c_total": 2.8316,
+    "leverage": 0.2097,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_178",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 45.0,
+    "c_total": 1.0,
+    "leverage": 0.0222,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_179",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8796,
+    "pc2": -1.0896,
+    "k_struct": 31.0,
+    "c_total": 1.7965,
+    "leverage": 0.058,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      1.7965
+    ]
+  },
+  {
+    "id": "pnet_rand_180",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.576,
+    "pc2": 0.5077,
+    "k_struct": 34.5,
+    "c_total": 1.9885,
+    "leverage": 0.0576,
+    "vec": [
+      0.2385,
+      0.0,
+      1.75,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_183",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 47.0,
+    "c_total": 1.0,
+    "leverage": 0.0213,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_184",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 17.5,
+    "c_total": 2.8316,
+    "leverage": 0.1618,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_185",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 31.0,
+    "c_total": 1.0,
+    "leverage": 0.0323,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_187",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 13.5,
+    "c_total": 2.8316,
+    "leverage": 0.2097,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_188",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 16.0,
+    "c_total": 1.0,
+    "leverage": 0.0625,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_189",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.5911,
+    "pc2": -1.2273,
+    "k_struct": 39.5,
+    "c_total": 2.2593,
+    "leverage": 0.0572,
+    "vec": [
+      0.2949,
+      0.0,
+      0.0,
+      1.9644
+    ]
+  },
+  {
+    "id": "pnet_rand_191",
+    "substrate": "PLASTIC_NET",
+    "cluster": 6,
+    "pc1": 2.1154,
+    "pc2": 0.144,
+    "k_struct": 31.0,
+    "c_total": 5.6072,
+    "leverage": 0.1809,
+    "vec": [
+      3.0,
+      0.0117,
+      2.0,
+      0.5955
+    ]
+  },
+  {
+    "id": "pnet_rand_192",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.8546,
+    "pc2": -2.0938,
+    "k_struct": 37.5,
+    "c_total": 2.8316,
+    "leverage": 0.0755,
+    "vec": [
+      0.0,
+      0.0,
+      0.0,
+      2.8316
+    ]
+  },
+  {
+    "id": "pnet_rand_193",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1364,
+    "pc2": 0.8263,
+    "k_struct": 43.5,
+    "c_total": 0.839,
+    "leverage": 0.0193,
+    "vec": [
+      0.0,
+      0.839,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_195",
+    "substrate": "PLASTIC_NET",
+    "cluster": 6,
+    "pc1": 2.0832,
+    "pc2": 0.7365,
+    "k_struct": 36.0,
+    "c_total": 4.8028,
+    "leverage": 0.1334,
+    "vec": [
+      2.9915,
+      0.0,
+      1.8113,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_196",
+    "substrate": "PLASTIC_NET",
+    "cluster": 0,
+    "pc1": -0.6572,
+    "pc2": 0.569,
+    "k_struct": 43.5,
+    "c_total": 1.2718,
+    "leverage": 0.0292,
+    "vec": [
+      0.2014,
+      0.0,
+      1.0704,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_197",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1294,
+    "pc2": 0.8206,
+    "k_struct": 52.5,
+    "c_total": 0.8113,
+    "leverage": 0.0155,
+    "vec": [
+      0.0,
+      0.8113,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_198",
+    "substrate": "PLASTIC_NET",
+    "cluster": 4,
+    "pc1": -1.1774,
+    "pc2": 0.8595,
+    "k_struct": 27.0,
+    "c_total": 1.0,
+    "leverage": 0.037,
+    "vec": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "pnet_rand_199",
+    "substrate": "PLASTIC_NET",
+    "cluster": 5,
+    "pc1": -0.5974,
+    "pc2": -2.1813,
+    "k_struct": 26.0,
+    "c_total": 3.2088,
+    "leverage": 0.1234,
+    "vec": [
+      0.2638,
+      0.0,
+      0.0,
+      2.945
+    ]
+  }
+]

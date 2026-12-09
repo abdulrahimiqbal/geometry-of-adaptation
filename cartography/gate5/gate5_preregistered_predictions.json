@@ -1,0 +1,687 @@
+{
+  "commit_summary": {
+    "preregistrations_jsonl": "/Users/rahim/Downloads/control-leverage-probe/cartography/oracle/preregistrations.jsonl",
+    "PRED_GATE5_LLM_SCALEUP": {
+      "timestamp": "2026-12-08T01:12:10Z",
+      "division": "div2_theory",
+      "prediction_sha256": "7427056d9dec910f702ebd082187e982fe13631036aa3339ee9c801500988e35",
+      "status": "PREREGISTERED"
+    }
+  },
+  "PRED_GATE5_LLM_SCALEUP": {
+    "pred_id": "PRED_GATE5_LLM_SCALEUP",
+    "gate": 5,
+    "division": "div2_theory",
+    "test_suite": "Gate5_BillionParam_ModernArch_MultiTask_And_Converged_LLM_MemoryTrap",
+    "strictly_prospective_prior_to_gate5_gpu_execution": true,
+    "provenance_anchors": {
+      "gate4_theory_artifact": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate4/theory/gate4_theory_results.json",
+      "gate4_theory_sha256": "e8ce2840a307e8b2be3a755f5debae4022d4b7eb95e1be212ff5fddb365a6d3a",
+      "gate4_gpt2_G4_3_artifact": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate4/modal_llm/llm_memory_trap_results.json",
+      "gate4_gpt2_G4_3_sha256": "0b3e83b0945def20c1a0f9d7f666132472da1bce5b7b6bb5d6cc3e24694dd7d1",
+      "gate4_gpt2_G4_RT1_artifact": "/Users/rahim/Downloads/control-leverage-probe/cartography/redteam/gate4_redteam_verdict.json",
+      "gate4_gpt2_G4_RT1_sha256": "0c868c372563dbd7c0754f8671e512f5b6dd9db291406f1ee1c6dab44fe551c2"
+    },
+    "derived_from_laws": [
+      "Theorem_G4.1C (Continuous Gradient-Flow Escape-Action Barrier: structured P1 subspace antagonism vs O(1/sqrt(d)) isotropic Frobenius-norm-matched dispersion; exact positive selective Shrink-and-Perturb rescue interaction excess > 0)",
+      "Gate5_Z3_Extension_G5_T1 (Hidden-Width Scale-Up Amplification: increasing d=768->896->1536 strictly increases coherent-to-isotropic separation ratio sqrt(d/r) & d/sqrt(r), independent of LayerNorm vs RMSNorm or abs-pos vs RoPE)",
+      "Gate5_Z3_Extension_G5_T2 (Universal Selective SNP Interaction Law: PROVED_UNSAT for non-positive derivative in BOTH saturated-gate regime [all alpha in (0,1)] AND non-saturated cross-entropy regime [exact universal lower bound >= (7/16)*(m_P1 - m_rand) at alpha=0.5])",
+      "Gate5_Z3_Extension_G5_T3 (SwiGLU Multiplicative Gate-Value Contraction Lemma: contracting both gate & up deltas by alpha=0.5 gives 1-alpha^2 = 75% multiplicative barrier reduction vs 50% linear)",
+      "LAW-1_SharedPort_Erasure_Prerequisite (Full-weight escape to dynamic P2 >= 0.80 under shared-port weights requires erasing static P1 memorization recall >= 50%)"
+    ],
+    "epistemic_partition": {
+      "class_A_universal_mathematical_theorems": [
+        "Theorem G4.1(C) (Gate 4 Z3 NRA) + Gate 5 Z3 NRA extensions G5_T1, G5_T2a, G5_T2b, G5_T3.",
+        "Exact finite-sample paired sign-flip permutation bounds at N in {3, 5, 8, 13, 18}."
+      ],
+      "class_B_falsifiable_empirical_hypotheses": [
+        "Modern RoPE + RMSNorm + SwiGLU + GQA open-weight LLMs (Qwen2.5-0.5B 494M, Qwen2.5-1.5B 1.54B) remain in the structured antagonistic-subspace regime rather than routing around P1 via orthogonal residual detours.",
+        "The LLM Memory Trap and Selective SNP Interaction generalize beyond modular arithmetic (D13_STATE) to non-modular dynamic in-context register variable binding (INCONTEXT_VARBIND).",
+        "Extending EleutherAI/pythia-160m from underpowered T=200 to converged T=320 resolves Gate 4's underconvergence caveat and reveals statistically significant P1 < RAND trap and positive selective SNP interaction."
+      ],
+      "class_C_architecture_and_scale_boundaries": [
+        "Exact convergence horizon T_steps (200 on gpt2 vs 320 on pythia-160m), bf16/fp32 layerwise Frobenius tolerance (<= 1e-4), and exact per-architecture effect magnitudes.",
+        "Explicitly honors Gate 4 DEAD_ENDS: gradual anchored WD rescue (H_GATE4_LLM_DIRECT_ANCHORED_WD_RESCUE) and unswitched active-adapter LoRA (H_GATE4_LLM_UNSWITCHED_LORA_JOINT_P1_P2_BYPASS) remain KILLED and are excluded from Gate 5."
+      ]
+    },
+    "formal_z3_verification": {
+      "z3_version": "4.15.4",
+      "z3_nra_proofs": {
+        "G5_T1_width_scaleup_projection_amplification": "PROVED_UNSAT",
+        "G5_T2a_universal_selective_snp_saturated_gate": "PROVED_UNSAT",
+        "G5_T2b_universal_selective_snp_ce_alpha_half_pos": "PROVED_UNSAT",
+        "G5_T2b_universal_selective_snp_ce_alpha_half_lb_7_16": "PROVED_UNSAT",
+        "G5_T2b_universal_selective_snp_ce_alpha_half_tight_witness": "WITNESS_SAT",
+        "G5_T3_swiglu_multiplicative_gate_value_contraction": "PROVED_UNSAT"
+      },
+      "scaleup_closed_form_table": [
+        {
+          "architecture_group": "gpt2_and_pythia160m",
+          "hidden_dim_d": 768,
+          "gamma0": 2.0,
+          "g_rand_vec_rms": 0.07217,
+          "coherent_over_rand_vec_ratio": 27.713,
+          "sat_T0_P1": 4.3152,
+          "sat_T0_rand": 0.0698,
+          "sat_SnP_interaction_excess": 3.3137,
+          "ce_T0_P1": 2.8647,
+          "ce_T0_rand": 0.1418,
+          "ce_SnP_interaction_excess": 1.1623,
+          "ce_universal_7_16_lower_bound": 0.8434
+        },
+        {
+          "architecture_group": "gpt2_and_pythia160m",
+          "hidden_dim_d": 768,
+          "gamma0": 3.0,
+          "g_rand_vec_rms": 0.10825,
+          "coherent_over_rand_vec_ratio": 27.713,
+          "sat_T0_P1": 26.4951,
+          "sat_T0_rand": 0.1032,
+          "sat_SnP_interaction_excess": 24.48,
+          "ce_T0_P1": 3.9502,
+          "ce_T0_rand": 0.2109,
+          "ce_SnP_interaction_excess": 1.5693,
+          "ce_universal_7_16_lower_bound": 1.2651
+        },
+        {
+          "architecture_group": "gpt2_and_pythia160m",
+          "hidden_dim_d": 768,
+          "gamma0": 4.0,
+          "g_rand_vec_rms": 0.14434,
+          "coherent_over_rand_vec_ratio": 27.713,
+          "sat_T0_P1": 187.9661,
+          "sat_T0_rand": 0.1358,
+          "sat_SnP_interaction_excess": 183.5849,
+          "ce_T0_P1": 4.9817,
+          "ce_T0_rand": 0.2787,
+          "ce_SnP_interaction_excess": 1.9801,
+          "ce_universal_7_16_lower_bound": 1.6869
+        },
+        {
+          "architecture_group": "Qwen2.5-0.5B",
+          "hidden_dim_d": 896,
+          "gamma0": 2.0,
+          "g_rand_vec_rms": 0.06682,
+          "coherent_over_rand_vec_ratio": 29.933,
+          "sat_T0_P1": 4.3152,
+          "sat_T0_rand": 0.0648,
+          "sat_SnP_interaction_excess": 3.3162,
+          "ce_T0_P1": 2.8647,
+          "ce_T0_rand": 0.1314,
+          "ce_SnP_interaction_excess": 1.1674,
+          "ce_universal_7_16_lower_bound": 0.8458
+        },
+        {
+          "architecture_group": "Qwen2.5-0.5B",
+          "hidden_dim_d": 896,
+          "gamma0": 3.0,
+          "g_rand_vec_rms": 0.10022,
+          "coherent_over_rand_vec_ratio": 29.933,
+          "sat_T0_P1": 26.4951,
+          "sat_T0_rand": 0.0958,
+          "sat_SnP_interaction_excess": 24.4835,
+          "ce_T0_P1": 3.9502,
+          "ce_T0_rand": 0.1956,
+          "ce_SnP_interaction_excess": 1.5767,
+          "ce_universal_7_16_lower_bound": 1.2687
+        },
+        {
+          "architecture_group": "Qwen2.5-0.5B",
+          "hidden_dim_d": 896,
+          "gamma0": 4.0,
+          "g_rand_vec_rms": 0.13363,
+          "coherent_over_rand_vec_ratio": 29.933,
+          "sat_T0_P1": 187.9661,
+          "sat_T0_rand": 0.1262,
+          "sat_SnP_interaction_excess": 183.5895,
+          "ce_T0_P1": 4.9817,
+          "ce_T0_rand": 0.2587,
+          "ce_SnP_interaction_excess": 1.9897,
+          "ce_universal_7_16_lower_bound": 1.6915
+        },
+        {
+          "architecture_group": "Qwen2.5-1.5B",
+          "hidden_dim_d": 1536,
+          "gamma0": 2.0,
+          "g_rand_vec_rms": 0.05103,
+          "coherent_over_rand_vec_ratio": 39.192,
+          "sat_T0_P1": 4.3152,
+          "sat_T0_rand": 0.0498,
+          "sat_SnP_interaction_excess": 3.3235,
+          "ce_T0_P1": 2.8647,
+          "ce_T0_rand": 0.1008,
+          "ce_SnP_interaction_excess": 1.1825,
+          "ce_universal_7_16_lower_bound": 0.8527
+        },
+        {
+          "architecture_group": "Qwen2.5-1.5B",
+          "hidden_dim_d": 1536,
+          "gamma0": 3.0,
+          "g_rand_vec_rms": 0.07655,
+          "coherent_over_rand_vec_ratio": 39.192,
+          "sat_T0_P1": 26.4951,
+          "sat_T0_rand": 0.0739,
+          "sat_SnP_interaction_excess": 24.4941,
+          "ce_T0_P1": 3.9502,
+          "ce_T0_rand": 0.1502,
+          "ce_SnP_interaction_excess": 1.5989,
+          "ce_universal_7_16_lower_bound": 1.279
+        },
+        {
+          "architecture_group": "Qwen2.5-1.5B",
+          "hidden_dim_d": 1536,
+          "gamma0": 4.0,
+          "g_rand_vec_rms": 0.10206,
+          "coherent_over_rand_vec_ratio": 39.192,
+          "sat_T0_P1": 187.9661,
+          "sat_T0_rand": 0.0975,
+          "sat_SnP_interaction_excess": 183.6032,
+          "ce_T0_P1": 4.9817,
+          "ce_T0_rand": 0.1991,
+          "ce_SnP_interaction_excess": 2.0187,
+          "ce_universal_7_16_lower_bound": 1.7053
+        }
+      ],
+      "exact_sign_flip_combinatorics": {
+        "N_3": {
+          "n_pairs": 3,
+          "role": "G5_2_Qwen15B_single_suite",
+          "exact_sign_flips": 8,
+          "min_achievable_p_1s": 0.125,
+          "min_achievable_p_2s": 0.25,
+          "second_best_p_1s_if_1_tiny_discordant": 0.25,
+          "second_best_p_2s_if_1_tiny_discordant": 0.5,
+          "can_reach_p1s_lt_0_05": false,
+          "can_reach_p2s_lt_0_01": false,
+          "can_reach_p2s_lt_0_005": false,
+          "can_reach_p2s_lt_0_001": false
+        },
+        "N_5": {
+          "n_pairs": 5,
+          "role": "G5_1A_G5_1B_G5_3_single_suites",
+          "exact_sign_flips": 32,
+          "min_achievable_p_1s": 0.03125,
+          "min_achievable_p_2s": 0.0625,
+          "second_best_p_1s_if_1_tiny_discordant": 0.0625,
+          "second_best_p_2s_if_1_tiny_discordant": 0.125,
+          "can_reach_p1s_lt_0_05": true,
+          "can_reach_p2s_lt_0_01": false,
+          "can_reach_p2s_lt_0_005": false,
+          "can_reach_p2s_lt_0_001": false
+        },
+        "N_8": {
+          "n_pairs": 8,
+          "role": "Pooled_Qwen05B_plus_Qwen15B_D13",
+          "exact_sign_flips": 256,
+          "min_achievable_p_1s": 0.00390625,
+          "min_achievable_p_2s": 0.0078125,
+          "second_best_p_1s_if_1_tiny_discordant": 0.0078125,
+          "second_best_p_2s_if_1_tiny_discordant": 0.015625,
+          "can_reach_p1s_lt_0_05": true,
+          "can_reach_p2s_lt_0_01": true,
+          "can_reach_p2s_lt_0_005": false,
+          "can_reach_p2s_lt_0_001": false
+        },
+        "N_13": {
+          "n_pairs": 13,
+          "role": "Prospective_G5_only_D13_3family_pool",
+          "exact_sign_flips": 8192,
+          "min_achievable_p_1s": 0.00012207,
+          "min_achievable_p_2s": 0.00024414,
+          "second_best_p_1s_if_1_tiny_discordant": 0.00024414,
+          "second_best_p_2s_if_1_tiny_discordant": 0.00048828,
+          "can_reach_p1s_lt_0_05": true,
+          "can_reach_p2s_lt_0_01": true,
+          "can_reach_p2s_lt_0_005": true,
+          "can_reach_p2s_lt_0_001": true
+        },
+        "N_18": {
+          "n_pairs": 18,
+          "role": "Grand_4family_D13_pool_and_G5_all_suites_pool",
+          "exact_sign_flips": 262144,
+          "min_achievable_p_1s": 3.81e-06,
+          "min_achievable_p_2s": 7.63e-06,
+          "second_best_p_1s_if_1_tiny_discordant": 7.63e-06,
+          "second_best_p_2s_if_1_tiny_discordant": 1.526e-05,
+          "can_reach_p1s_lt_0_05": true,
+          "can_reach_p2s_lt_0_01": true,
+          "can_reach_p2s_lt_0_005": true,
+          "can_reach_p2s_lt_0_001": true
+        }
+      },
+      "all_assertions_passed": true
+    },
+    "shared_protocol_and_mandatory_controls": {
+      "phase1_static_memorization_lock": {
+        "task": "Incompressible 256-entry static key-value lookup table (16 balanced classes)",
+        "weight_decay": 0.0,
+        "required_min_P1_recall_before_P2": 0.98
+      },
+      "six_matched_arms_per_task": [
+        "PRETRAINED_BASE",
+        "MEMORIZED_P1",
+        "NORM_MATCHED_DELTA_RAND",
+        "PERM_DELTA_P1",
+        "MEMORIZED_P1_SNP",
+        "NORM_MATCHED_RAND_SNP"
+      ],
+      "matched_training_invariants": {
+        "identical_P2_batches_per_seed": true,
+        "identical_LR_and_T_steps_per_suite": true,
+        "snp_contraction_alpha": 0.5,
+        "selective_snp_interaction_formula": "(MEMORIZED_P1_SNP - MEMORIZED_P1) - (NORM_MATCHED_RAND_SNP - NORM_MATCHED_DELTA_RAND)"
+      },
+      "dead_rock_zero_head_control": {
+        "models_required": [
+          "Qwen/Qwen2.5-0.5B",
+          "Qwen/Qwen2.5-1.5B",
+          "EleutherAI/pythia-160m"
+        ],
+        "C_mem_max_bits": 1e-09,
+        "C_step_cond_max_bits": 1e-09,
+        "C_equi_max_bits": 1e-09,
+        "exact_zero_bits_required": true,
+        "exact_chance_checks": {
+          "P1_16way_expected": 0.0625,
+          "D13_STATE_13way_expected": 0.076923,
+          "INCONTEXT_VARBIND_16way_expected": 0.0625,
+          "chance_abs_tol": 0.015,
+          "full_vocab_acc_max": 1e-09
+        }
+      },
+      "layerwise_frobenius_norm_matching": {
+        "NORM_MATCHED_DELTA_RAND_max_rel_err_delta_F": 0.0001,
+        "NORM_MATCHED_DELTA_RAND_max_rel_err_W_F": 0.0001,
+        "PERM_DELTA_P1_max_rel_err_delta_F": 0.0001,
+        "precision_context": "bf16/fp32",
+        "step0_P1_recall_destroyed_to_chance_full_vocab_max": 0.02
+      },
+      "primary_metrics": [
+        "full_auc",
+        "early_auc_50pct",
+        "steps_to_80"
+      ],
+      "p2_escape_accuracy_threshold": 0.8,
+      "exact_statistical_test": "exact_paired_sign_flip_permutation_test"
+    },
+    "experiments": {
+      "G5_1A_QWEN05B_D13_STATE": {
+        "suite_id": "G5_1_QWEN05B_MULTITASK",
+        "task_slot": "Task_A_D13_STATE",
+        "model": "Qwen/Qwen2.5-0.5B",
+        "approx_params": 494000000,
+        "hidden_dim_d": 896,
+        "architecture_features": [
+          "RoPE",
+          "RMSNorm",
+          "SwiGLU",
+          "GQA"
+        ],
+        "seeds": [
+          101,
+          202,
+          303,
+          404,
+          505
+        ],
+        "n_seeds": 5,
+        "exact_sign_flips": 32,
+        "p2_task": "Non-abelian D_13 (mod 13) 3-step state tracking + 4 random-position distractors (13-way held-out test)",
+        "arms": [
+          "PRETRAINED_BASE",
+          "MEMORIZED_P1",
+          "NORM_MATCHED_DELTA_RAND",
+          "PERM_DELTA_P1",
+          "MEMORIZED_P1_SNP",
+          "NORM_MATCHED_RAND_SNP"
+        ],
+        "predictions": {
+          "G5_1A_a_structured_memory_trap_vs_baselines": {
+            "MEMORIZED_P1_worse_than_PRETRAINED_BASE": true,
+            "MEMORIZED_P1_worse_than_NORM_MATCHED_DELTA_RAND": true,
+            "MEMORIZED_P1_worse_than_PERM_DELTA_P1": true,
+            "primary_metrics_any_passing": [
+              "full_auc",
+              "early_auc_50pct",
+              "steps_to_80"
+            ],
+            "p_one_sided_max": 0.05,
+            "exact_5_of_5_p_one_sided": 0.03125,
+            "or_min_concordant_seeds_out_of_5": 4,
+            "and_if_4_of_5_mean_full_auc_diff_max": -0.02,
+            "point_forecast_concordant_seeds": 5
+          },
+          "G5_1A_b_selective_snp_interaction": {
+            "interaction_gt_0": true,
+            "primary_metrics_any_passing": [
+              "full_auc",
+              "early_auc_50pct",
+              "steps_to_80"
+            ],
+            "p_greater_max": 0.05,
+            "exact_5_of_5_p_greater": 0.03125,
+            "or_min_concordant_seeds_out_of_5": 4,
+            "and_if_4_of_5_mean_full_auc_interaction_min": 0.02,
+            "direct_snp_rescue_P1_SNP_gt_P1_min_seeds": 4,
+            "point_forecast_concordant_seeds": 5
+          },
+          "G5_1A_c_full_weight_p1_erasure_at_p2_80": {
+            "min_relative_p1_recall_drop": 0.5,
+            "min_fraction_escaped_runs_erasing_ge_50pct": 0.8,
+            "point_forecast_fraction": 1.0
+          }
+        },
+        "falsification_trigger": "FALSIFIED on G5_1A (modern RoPE/RMSNorm/SwiGLU 0.5B architecture escapes the D13 Memory Trap!) if (1) MEMORIZED_P1 fails to underperform NORM_MATCHED_DELTA_RAND (neither p_less < 0.05 nor >=4/5 seeds with mean full_auc diff <= -0.02 across full_auc/early_auc_50pct/steps_to_80), OR (2) MEMORIZED_P1 fails to underperform PERM_DELTA_P1 under the same criterion, OR (3) selective SNP interaction (P1_SNP - P1) - (RAND_SNP - RAND) fails to be positive (neither p_greater < 0.05 nor >=4/5 seeds with mean interaction >= +0.02), OR (4) < 80% of escaped full-weight P1 runs (P2 >= 0.80) shed >= 50% of verbatim P1 recall."
+      },
+      "G5_1B_QWEN05B_INCONTEXT_VARBIND": {
+        "suite_id": "G5_1_QWEN05B_MULTITASK",
+        "task_slot": "Task_B_INCONTEXT_VARBIND",
+        "model": "Qwen/Qwen2.5-0.5B",
+        "approx_params": 494000000,
+        "hidden_dim_d": 896,
+        "same_p1_checkpoints_as_G5_1A": true,
+        "seeds": [
+          101,
+          202,
+          303,
+          404,
+          505
+        ],
+        "n_seeds": 5,
+        "exact_sign_flips": 32,
+        "p2_task": "BRAND-NEW NON-MODULAR TASK: Dynamic In-Context Variable Binding & Conditional Overwrite under Distractors (4 dynamic register variables R0..R3 assigned values 0..15, 2 conditional copy/swap/overwrite rules interleaved with random irrelevant distractor assignments, querying final value of target register on strictly unseen held-out test combinations; 16-way chance = 0.0625).",
+        "arms": [
+          "PRETRAINED_BASE",
+          "MEMORIZED_P1",
+          "NORM_MATCHED_DELTA_RAND",
+          "PERM_DELTA_P1",
+          "MEMORIZED_P1_SNP",
+          "NORM_MATCHED_RAND_SNP"
+        ],
+        "predictions": {
+          "G5_1B_a_task_generality_trap_vs_controls": {
+            "MEMORIZED_P1_worse_than_NORM_MATCHED_DELTA_RAND": true,
+            "MEMORIZED_P1_worse_than_PERM_DELTA_P1": true,
+            "MEMORIZED_P1_worse_than_PRETRAINED_BASE": true,
+            "primary_metrics_any_passing": [
+              "full_auc",
+              "early_auc_50pct",
+              "steps_to_80"
+            ],
+            "p_one_sided_max": 0.05,
+            "exact_5_of_5_p_one_sided": 0.03125,
+            "or_min_concordant_seeds_out_of_5": 4,
+            "and_if_4_of_5_mean_full_auc_diff_max": -0.02,
+            "point_forecast_concordant_seeds": 5
+          },
+          "G5_1B_b_task_generality_selective_snp_interaction": {
+            "interaction_gt_0": true,
+            "primary_metrics_any_passing": [
+              "full_auc",
+              "early_auc_50pct",
+              "steps_to_80"
+            ],
+            "p_greater_max": 0.05,
+            "exact_5_of_5_p_greater": 0.03125,
+            "or_min_concordant_seeds_out_of_5": 4,
+            "and_if_4_of_5_mean_full_auc_interaction_min": 0.02,
+            "point_forecast_concordant_seeds": 5
+          },
+          "G5_1B_c_full_weight_p1_erasure_at_p2_80": {
+            "min_relative_p1_recall_drop": 0.5,
+            "min_fraction_escaped_runs_erasing_ge_50pct": 0.8,
+            "point_forecast_fraction": 1.0
+          }
+        },
+        "falsification_trigger": "FALSIFIED (CROSS-TASK GENERALITY KILLED \u2014 Memory Trap restricted to modular arithmetic only!) if INCONTEXT_VARBIND shows NO trap against NORM_MATCHED_DELTA_RAND (fails both p_less < 0.05 AND >=4/5 seeds with mean full_auc diff <= -0.02 across full_auc/early_auc_50pct/steps_to_80), OR shows NO trap against PERM_DELTA_P1, OR shows non-positive selective SNP interaction (fails both p_greater < 0.05 AND >=4/5 seeds with mean interaction >= +0.02)."
+      },
+      "G5_2_QWEN15B_BILLION": {
+        "suite_id": "G5_2_QWEN15B_BILLION",
+        "model": "Qwen/Qwen2.5-1.5B",
+        "approx_params": 1540000000,
+        "hidden_dim_d": 1536,
+        "architecture_features": [
+          "RoPE",
+          "RMSNorm",
+          "SwiGLU",
+          "GQA",
+          "bf16_grad_ckpt"
+        ],
+        "hardware": "Modal A100-80GB",
+        "seeds": [
+          101,
+          202,
+          303
+        ],
+        "n_seeds": 3,
+        "exact_sign_flips": 8,
+        "note_N3_combinatorics": "At N=3 (2^3=8 flips), min achievable p_1s=0.125 and p_2s=0.250; hence single-model criteria use 3/3 concordance OR |mean_diff| >= 0.02, while formal p_2s < 0.01 significance is tested on the pooled Qwen2.5-0.5B + Qwen2.5-1.5B family (N=8, exact 256 flips) and Grand N=18 meta-test.",
+        "primary_p2_task": "D13_STATE",
+        "optional_secondary_p2_task_if_within_timeout": "INCONTEXT_VARBIND",
+        "arms": [
+          "PRETRAINED_BASE",
+          "MEMORIZED_P1",
+          "NORM_MATCHED_DELTA_RAND",
+          "PERM_DELTA_P1",
+          "MEMORIZED_P1_SNP",
+          "NORM_MATCHED_RAND_SNP"
+        ],
+        "predictions": {
+          "G5_2_a_billion_scale_trap_vs_controls": {
+            "MEMORIZED_P1_lt_NORM_MATCHED_DELTA_RAND": {
+              "concordant_seeds_required_or_effect": 3,
+              "or_mean_full_auc_diff_max": -0.02,
+              "min_concordant_if_effect_fallback": 2,
+              "exact_3_of_3_p_less": 0.125
+            },
+            "MEMORIZED_P1_lt_PERM_DELTA_P1": {
+              "concordant_seeds_required_or_effect": 3,
+              "or_mean_full_auc_diff_max": -0.02,
+              "min_concordant_if_effect_fallback": 2,
+              "exact_3_of_3_p_less": 0.125
+            },
+            "MEMORIZED_P1_lt_PRETRAINED_BASE": {
+              "concordant_seeds_required_or_effect": 3,
+              "or_mean_full_auc_diff_max": -0.02,
+              "min_concordant_if_effect_fallback": 2
+            },
+            "point_forecast_all_3_of_3_and_diff_le_neg_0_02": true
+          },
+          "G5_2_b_billion_scale_selective_snp_interaction": {
+            "interaction_gt_0": true,
+            "concordant_seeds_required_or_effect": 3,
+            "or_mean_full_auc_interaction_min": 0.02,
+            "min_concordant_if_effect_fallback": 2,
+            "exact_3_of_3_p_greater": 0.125,
+            "point_forecast_3_of_3_and_interaction_ge_0_02": true
+          },
+          "G5_2_c_full_weight_p1_erasure_at_p2_80": {
+            "min_relative_p1_recall_drop": 0.5,
+            "min_fraction_escaped_runs_erasing_ge_50pct": 0.8,
+            "point_forecast_fraction": 1.0
+          },
+          "G5_2_d_pooled_qwen_family_N8_exact_256_flips": {
+            "pooled_suites": [
+              "G5_1A_QWEN05B_D13_STATE",
+              "G5_2_QWEN15B_BILLION"
+            ],
+            "n_pairs": 8,
+            "exact_sign_flips": 256,
+            "P1_vs_NORM_MATCHED_DELTA_RAND_two_sided_p_max": 0.01,
+            "SNP_selective_interaction_two_sided_p_max": 0.01,
+            "P1_vs_PERM_DELTA_P1_two_sided_p_max": 0.01,
+            "exact_8_of_8_p_two_sided": 0.0078125,
+            "primary_metrics_any_passing": [
+              "full_auc",
+              "early_auc_50pct"
+            ]
+          }
+        },
+        "falsification_trigger": "FALSIFIED (BILLION-PARAMETER OVERPARAMETERIZATION DISSOLVES THE MEMORY TRAP!) if Qwen2.5-1.5B (1.54B) fails P1 < NORM_MATCHED_DELTA_RAND (fails both 3/3 seeds AND mean full_auc diff <= -0.02) OR fails P1 < PERM_DELTA_P1 OR fails positive selective SNP interaction (fails both 3/3 seeds AND mean >= +0.02), OR if pooled Qwen2.5-0.5B + Qwen2.5-1.5B (N=8, 256 exact flips) fails two-sided p_2s < 0.01 on EITHER P1 vs NORM_MATCHED_DELTA_RAND OR selective SNP interaction."
+      },
+      "G5_3_PYTHIA160M_CONVERGED": {
+        "suite_id": "G5_3_PYTHIA160M_CONVERGED",
+        "model": "EleutherAI/pythia-160m",
+        "approx_params": 162322944,
+        "hidden_dim_d": 768,
+        "architecture_features": [
+          "RoPE",
+          "ParallelAttnMLP",
+          "LayerNorm",
+          "GELU",
+          "UntiedEmbeddings"
+        ],
+        "seeds": [
+          101,
+          202,
+          303,
+          404,
+          505
+        ],
+        "n_seeds": 5,
+        "exact_sign_flips": 32,
+        "T_steps": 320,
+        "p2_task": "D13_STATE",
+        "resolves_gate4_caveat": "Underpowered T_steps=200 horizon (where PRETRAINED_BASE only hit 2/5 >=0.80) and missing NORM_MATCHED_RAND_SNP arm",
+        "arms": [
+          "PRETRAINED_BASE",
+          "MEMORIZED_P1",
+          "NORM_MATCHED_DELTA_RAND",
+          "PERM_DELTA_P1",
+          "MEMORIZED_P1_SNP",
+          "NORM_MATCHED_RAND_SNP"
+        ],
+        "predictions": {
+          "G5_3_a_pretrained_base_convergence_resolution": {
+            "PRETRAINED_BASE_min_seeds_hitting_0_80_out_of_5": 4,
+            "point_forecast_seeds_hitting_0_80": 5
+          },
+          "G5_3_b_converged_trap_vs_controls": {
+            "MEMORIZED_P1_worse_than_NORM_MATCHED_DELTA_RAND_p_less_max": 0.05,
+            "exact_5_of_5_p_less": 0.03125,
+            "MEMORIZED_P1_worse_than_PERM_DELTA_P1_min_seeds": 4,
+            "MEMORIZED_P1_worse_than_PRETRAINED_BASE_min_seeds": 4,
+            "primary_metrics_any_passing": [
+              "full_auc",
+              "early_auc_50pct",
+              "steps_to_80"
+            ]
+          },
+          "G5_3_c_converged_selective_snp_interaction": {
+            "interaction_gt_0": true,
+            "p_greater_max": 0.05,
+            "exact_5_of_5_p_greater": 0.03125,
+            "primary_metrics_any_passing": [
+              "full_auc",
+              "early_auc_50pct",
+              "steps_to_80"
+            ]
+          },
+          "G5_3_d_full_weight_p1_erasure_at_p2_80": {
+            "min_relative_p1_recall_drop": 0.5,
+            "min_fraction_escaped_runs_erasing_ge_50pct": 0.8,
+            "point_forecast_fraction": 1.0
+          }
+        },
+        "falsification_trigger": "FALSIFIED on G5_3 (Pythia-160M caveat unresolved or architecture-specific exemption!) if (1) PRETRAINED_BASE fails to converge >= 4/5 seeds to P2 >= 0.80 within T_steps=320, OR (2) MEMORIZED_P1 fails p_less < 0.05 vs NORM_MATCHED_DELTA_RAND across full_auc/early_auc_50pct/steps_to_80, OR (3) selective SNP interaction (P1_SNP - P1) - (RAND_SNP - RAND) fails p_greater < 0.05."
+      },
+      "G5_META_MULTI_ARCH_POOLED": {
+        "suite_id": "G5_META_MULTI_ARCH_POOLED",
+        "description": "Grand Pooled Multi-Architecture LLM Meta-Test spanning 4 distinct open-weight LLM families (124M -> 162M -> 494M -> 1.54B params, 12.4x parameter span) on D13_STATE, plus strictly prospective Gate-5-only sensitivity pools containing ZERO Gate 4 observations.",
+        "grand_4family_D13_pool": {
+          "families": [
+            {
+              "model": "gpt2",
+              "approx_params": 124439808,
+              "n_seeds": 5,
+              "seeds": [
+                101,
+                202,
+                303,
+                404,
+                505
+              ],
+              "source": "Pinned Gate 4 anchor (G4-RT1 lr=1e-4 for 5-arm BASE/P1/RAND/P1_SNP/RAND_SNP; G4-3 for PERM_DELTA_P1)",
+              "source_sha256_G4_RT1": "0c868c372563dbd7c0754f8671e512f5b6dd9db291406f1ee1c6dab44fe551c2",
+              "source_sha256_G4_3": "0b3e83b0945def20c1a0f9d7f666132472da1bce5b7b6bb5d6cc3e24694dd7d1"
+            },
+            {
+              "model": "EleutherAI/pythia-160m",
+              "approx_params": 162322944,
+              "n_seeds": 5,
+              "seeds": [
+                101,
+                202,
+                303,
+                404,
+                505
+              ],
+              "source": "Gate 5 prospective G5_3_PYTHIA160M_CONVERGED (T_steps=320)"
+            },
+            {
+              "model": "Qwen/Qwen2.5-0.5B",
+              "approx_params": 494000000,
+              "n_seeds": 5,
+              "seeds": [
+                101,
+                202,
+                303,
+                404,
+                505
+              ],
+              "source": "Gate 5 prospective G5_1A_QWEN05B_D13_STATE"
+            },
+            {
+              "model": "Qwen/Qwen2.5-1.5B",
+              "approx_params": 1540000000,
+              "n_seeds": 3,
+              "seeds": [
+                101,
+                202,
+                303
+              ],
+              "source": "Gate 5 prospective G5_2_QWEN15B_BILLION"
+            }
+          ],
+          "n_pairs": 18,
+          "exact_sign_flips": 262144,
+          "P1_vs_NORM_MATCHED_DELTA_RAND_two_sided_p_max": 0.001,
+          "SNP_selective_interaction_two_sided_p_max": 0.001,
+          "P1_vs_PERM_DELTA_P1_two_sided_p_max": 0.001,
+          "primary_metrics": [
+            "full_auc",
+            "early_auc_50pct"
+          ]
+        },
+        "strictly_prospective_gate5_only_sensitivity_pools": {
+          "prospective_G5_D13_3family_N13": {
+            "suites": [
+              "G5_3_PYTHIA160M_CONVERGED",
+              "G5_1A_QWEN05B_D13_STATE",
+              "G5_2_QWEN15B_BILLION"
+            ],
+            "n_pairs": 13,
+            "exact_sign_flips": 8192,
+            "zero_gate4_data": true,
+            "P1_vs_NORM_MATCHED_DELTA_RAND_two_sided_p_max": 0.005,
+            "SNP_selective_interaction_two_sided_p_max": 0.005
+          },
+          "prospective_G5_all_suites_multitask_N18": {
+            "suites": [
+              "G5_1A_QWEN05B_D13_STATE",
+              "G5_1B_QWEN05B_INCONTEXT_VARBIND",
+              "G5_2_QWEN15B_BILLION",
+              "G5_3_PYTHIA160M_CONVERGED"
+            ],
+            "n_pairs": 18,
+            "exact_sign_flips": 262144,
+            "zero_gate4_data": true,
+            "P1_vs_NORM_MATCHED_DELTA_RAND_two_sided_p_max": 0.001,
+            "SNP_selective_interaction_two_sided_p_max": 0.001
+          }
+        },
+        "falsification_trigger": "FALSIFIED (MULTI-ARCHITECTURE CROSS-SCALE LLM UNIVERSALITY NOT ESTABLISHED!) if across the Grand 4-Family D13_STATE Meta-Test (gpt2 124M + pythia-160m + Qwen2.5-0.5B + Qwen2.5-1.5B, N=18 paired seeds, 262,144 exact sign-flips), EITHER MEMORIZED_P1 vs NORM_MATCHED_DELTA_RAND OR selective SNP interaction (P1_SNP - P1) - (RAND_SNP - RAND) fails exact two-sided p_2s < 0.001 (or if the strictly prospective Gate-5-only N=13 D13_STATE pool fails p_2s < 0.005)."
+      }
+    }
+  }
+}

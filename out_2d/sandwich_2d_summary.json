@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "n_random_rules": 400,
+    "grid": "10x10",
+    "fc_2d_percolation": 0.4073,
+    "elapsed_sec": 3.64
+  },
+  "target_sandwich": {
+    "M1_uniform": {
+      "label": "Uniform",
+      "k_theory": 4.0,
+      "k_lz": 40.0,
+      "hit_ge_080_full": 0.01,
+      "hit_ge_080_hole_4x4": 0.01,
+      "max_full": 0.9333,
+      "max_hole_4x4": 0.9333,
+      "best_rule_k": 13.5,
+      "best_rule": {
+        "id": "r2d_098",
+        "a_uu": 0,
+        "a_uv": 0,
+        "a_vu": -1,
+        "a_vv": 1,
+        "b_u": 1,
+        "d_u": 0.05,
+        "d_v": 0.05,
+        "leak_u": 1,
+        "leak_v": 1,
+        "cue_mode": 0
+      }
+    },
+    "M2_polarity": {
+      "label": "Head-Tail",
+      "k_theory": 8.0,
+      "k_lz": 80.0,
+      "hit_ge_080_full": 0.0275,
+      "hit_ge_080_hole_4x4": 0.0225,
+      "max_full": 0.9364,
+      "max_hole_4x4": 0.9261,
+      "best_rule_k": 13.5,
+      "best_rule": {
+        "id": "r2d_307",
+        "a_uu": 0,
+        "a_uv": -1,
+        "a_vu": -1,
+        "a_vv": -1,
+        "b_u": 0,
+        "d_u": 0.6,
+        "d_v": 0.05,
+        "leak_u": 1,
+        "leak_v": 1,
+        "cue_mode": 1
+      }
+    },
+    "M3_stripes": {
+      "label": "Stripes",
+      "k_theory": 12.0,
+      "k_lz": 80.0,
+      "hit_ge_080_full": 0.0,
+      "hit_ge_080_hole_4x4": 0.0,
+      "max_full": 0.4557,
+      "max_hole_4x4": 0.5219,
+      "best_rule_k": 20.0,
+      "best_rule": {
+        "id": "r2d_396",
+        "a_uu": 1,
+        "a_uv": -1,
+        "a_vu": 1,
+        "a_vv": 1,
+        "b_u": -1,
+        "d_u": 0.05,
+        "d_v": 0.05,
+        "leak_u": 0,
+        "leak_v": 1,
+        "cue_mode": 2
+      }
+    },
+    "M4_bullseye": {
+      "label": "Core-Shell",
+      "k_theory": 14.0,
+      "k_lz": 168.0,
+      "hit_ge_080_full": 0.0975,
+      "hit_ge_080_hole_4x4": 0.1425,
+      "max_full": 0.9887,
+      "max_hole_4x4": 0.9602,
+      "best_rule_k": 18.0,
+      "best_rule": {
+        "id": "r2d_369",
+        "a_uu": 1,
+        "a_uv": -1,
+        "a_vu": 1,
+        "a_vv": -1,
+        "b_u": 1,
+        "d_u": 0.6,
+        "d_v": 0.0,
+        "leak_u": 0,
+        "leak_v": 1,
+        "cue_mode": 2
+      }
+    },
+    "M5_mosaic": {
+      "label": "Random Mosaic",
+      "k_theory": 95.0,
+      "k_lz": 288.0,
+      "hit_ge_080_full": 0.0,
+      "hit_ge_080_hole_4x4": 0.0,
+      "max_full": 0.1912,
+      "max_hole_4x4": 0.1892,
+      "best_rule_k": 14.0,
+      "best_rule": {
+        "id": "r2d_292",
+        "a_uu": 0,
+        "a_uv": 1,
+        "a_vu": -1,
+        "a_vv": 1,
+        "b_u": -1,
+        "d_u": 0.0,
+        "d_v": 0.6,
+        "leak_u": 1,
+        "leak_v": 1,
+        "cue_mode": 1
+      }
+    }
+  },
+  "percolation_sweep": [
+    {
+      "death_f": 0.0,
+      "mean_polarity_acc": 0.901,
+      "far_side_causal_reach": 0.2525,
+      "span_percolation_prob": 1.0,
+      "far_side_norm": 1.0
+    },
+    {
+      "death_f": 0.1,
+      "mean_polarity_acc": 0.8851,
+      "far_side_causal_reach": 0.1498,
+      "span_percolation_prob": 1.0,
+      "far_side_norm": 0.5933
+    },
+    {
+      "death_f": 0.2,
+      "mean_polarity_acc": 0.8668,
+      "far_side_causal_reach": 0.0813,
+      "span_percolation_prob": 1.0,
+      "far_side_norm": 0.322
+    },
+    {
+      "death_f": 0.3,
+      "mean_polarity_acc": 0.8041,
+      "far_side_causal_reach": 0.0377,
+      "span_percolation_prob": 0.875,
+      "far_side_norm": 0.1493
+    },
+    {
+      "death_f": 0.35,
+      "mean_polarity_acc": 0.7832,
+      "far_side_causal_reach": 0.0288,
+      "span_percolation_prob": 0.8333,
+      "far_side_norm": 0.1141
+    },
+    {
+      "death_f": 0.4,
+      "mean_polarity_acc": 0.7501,
+      "far_side_causal_reach": 0.0217,
+      "span_percolation_prob": 0.7083,
+      "far_side_norm": 0.0859
+    },
+    {
+      "death_f": 0.45,
+      "mean_polarity_acc": 0.7601,
+      "far_side_causal_reach": 0.0126,
+      "span_percolation_prob": 0.5417,
+      "far_side_norm": 0.0499
+    },
+    {
+      "death_f": 0.5,
+      "mean_polarity_acc": 0.6764,
+      "far_side_causal_reach": 0.0072,
+      "span_percolation_prob": 0.125,
+      "far_side_norm": 0.0285
+    },
+    {
+      "death_f": 0.6,
+      "mean_polarity_acc": 0.591,
+      "far_side_causal_reach": 0.0006,
+      "span_percolation_prob": 0.0417,
+      "far_side_norm": 0.0024
+    },
+    {
+      "death_f": 0.7,
+      "mean_polarity_acc": 0.5976,
+      "far_side_causal_reach": 0.0,
+      "span_percolation_prob": 0.0,
+      "far_side_norm": 0.0
+    }
+  ],
+  "copy_comparison": {
+    "tiled_k": 13.5,
+    "blueprint_k": 100.0,
+    "mu_rows": [
+      {
+        "mu": 0.005,
+        "tiled_retain": 0.973,
+        "tiled_intact_85": 0.917,
+        "blueprint_retain": 0.96,
+        "blueprint_intact_85": 1.0
+      },
+      {
+        "mu": 0.01,
+        "tiled_retain": 0.889,
+        "tiled_intact_85": 0.667,
+        "blueprint_retain": 0.901,
+        "blueprint_intact_85": 0.875
+      },
+      {
+        "mu": 0.02,
+        "tiled_retain": 0.831,
+        "tiled_intact_85": 0.542,
+        "blueprint_retain": 0.833,
+        "blueprint_intact_85": 0.375
+      },
+      {
+        "mu": 0.05,
+        "tiled_retain": 0.751,
+        "tiled_intact_85": 0.417,
+        "blueprint_retain": 0.619,
+        "blueprint_intact_85": 0.0
+      },
+      {
+        "mu": 0.1,
+        "tiled_retain": 0.661,
+        "tiled_intact_85": 0.167,
+        "blueprint_retain": 0.331,
+        "blueprint_intact_85": 0.0
+      }
+    ]
+  }
+}

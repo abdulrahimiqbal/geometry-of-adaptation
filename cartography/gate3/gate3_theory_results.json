@@ -1,0 +1,1870 @@
+{
+  "metadata": {
+    "all_assertions_passed": true,
+    "division": "div2_theory",
+    "gate": 3,
+    "python_version": "3.14.5",
+    "suite": "Memory-Trap & Surgical-Sink Formal Verification Suite",
+    "total_elapsed_sec": 2.6978,
+    "z3_version": "4.15.4"
+  },
+  "theorems": {
+    "G3_1a_p0_to_p2_o1_escape": {
+      "classification": "A_MATHEMATICALLY_UNIVERSAL_THEOREM",
+      "elapsed_sec": 0.1087,
+      "factorized_k_cell_banks": {
+        "k_1": {
+          "d_0_status": "PROVED_UNSAT",
+          "d_1_status": "WITNESS_SAT",
+          "exact_d_min": 1,
+          "k_cells": 1,
+          "witness": {
+            "cells_f0_f1": [
+              [
+                1,
+                0
+              ]
+            ],
+            "hamming_from_P0": 1
+          }
+        },
+        "k_2": {
+          "d_0_status": "PROVED_UNSAT",
+          "d_1_status": "WITNESS_SAT",
+          "exact_d_min": 1,
+          "k_cells": 2,
+          "witness": {
+            "cells_f0_f1": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "hamming_from_P0": 1
+          }
+        },
+        "k_3": {
+          "d_0_status": "PROVED_UNSAT",
+          "d_1_status": "WITNESS_SAT",
+          "exact_d_min": 1,
+          "k_cells": 3,
+          "witness": {
+            "cells_f0_f1": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "hamming_from_P0": 1
+          }
+        },
+        "k_4": {
+          "d_0_status": "PROVED_UNSAT",
+          "d_1_status": "WITNESS_SAT",
+          "exact_d_min": 1,
+          "k_cells": 4,
+          "witness": {
+            "cells_f0_f1": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "hamming_from_P0": 1
+          }
+        },
+        "k_5": {
+          "d_0_status": "PROVED_UNSAT",
+          "d_1_status": "WITNESS_SAT",
+          "exact_d_min": 1,
+          "k_cells": 5,
+          "witness": {
+            "cells_f0_f1": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "hamming_from_P0": 1
+          }
+        }
+      },
+      "general_k_bit_lookup_tables": {
+        "k_1_M_2": {
+          "M_states": 2,
+          "d_0_status": "PROVED_UNSAT",
+          "d_1_status": "WITNESS_SAT",
+          "exact_d_bit_min": 1,
+          "exact_d_entry_min": 1,
+          "k_bits": 1,
+          "witness": {
+            "bit_edits": 1,
+            "entry_edits": 1,
+            "period2_cycle": [
+              0,
+              1
+            ],
+            "table": [
+              1,
+              0
+            ]
+          }
+        },
+        "k_2_M_4": {
+          "M_states": 4,
+          "d_0_status": "PROVED_UNSAT",
+          "d_1_status": "WITNESS_SAT",
+          "exact_d_bit_min": 1,
+          "exact_d_entry_min": 1,
+          "k_bits": 2,
+          "witness": {
+            "bit_edits": 1,
+            "entry_edits": 1,
+            "period2_cycle": [
+              0,
+              2
+            ],
+            "table": [
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "k_3_M_8": {
+          "M_states": 8,
+          "d_0_status": "PROVED_UNSAT",
+          "d_1_status": "WITNESS_SAT",
+          "exact_d_bit_min": 1,
+          "exact_d_entry_min": 1,
+          "k_bits": 3,
+          "witness": {
+            "bit_edits": 1,
+            "entry_edits": 1,
+            "period2_cycle": [
+              0,
+              4
+            ],
+            "table": [
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "local_truth_tables_r_1_2_3": {
+        "arity_r_1": {
+          "arity_r": 1,
+          "d_H_0_status": "PROVED_UNSAT",
+          "d_H_1_status": "WITNESS_SAT",
+          "exact_d_min": 1,
+          "ring_zero_fixed_points_checked": {
+            "L_1": "PROVED_UNSAT",
+            "L_2": "PROVED_UNSAT",
+            "L_3": "PROVED_UNSAT",
+            "L_4": "PROVED_UNSAT",
+            "L_5": "PROVED_UNSAT",
+            "L_6": "PROVED_UNSAT"
+          },
+          "table_bits": 2,
+          "witness": {
+            "f_all0": 1,
+            "f_all1": 0,
+            "hamming_from_P0": 1,
+            "rule_number": 1,
+            "truth_table_bits": [
+              1,
+              0
+            ]
+          }
+        },
+        "arity_r_2": {
+          "arity_r": 2,
+          "d_H_0_status": "PROVED_UNSAT",
+          "d_H_1_status": "WITNESS_SAT",
+          "exact_d_min": 1,
+          "ring_zero_fixed_points_checked": {
+            "L_1": "PROVED_UNSAT",
+            "L_2": "PROVED_UNSAT",
+            "L_3": "PROVED_UNSAT",
+            "L_4": "PROVED_UNSAT",
+            "L_5": "PROVED_UNSAT",
+            "L_6": "PROVED_UNSAT"
+          },
+          "table_bits": 4,
+          "witness": {
+            "f_all0": 1,
+            "f_all1": 0,
+            "hamming_from_P0": 1,
+            "rule_number": 1,
+            "truth_table_bits": [
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "arity_r_3": {
+          "arity_r": 3,
+          "d_H_0_status": "PROVED_UNSAT",
+          "d_H_1_status": "WITNESS_SAT",
+          "exact_d_min": 1,
+          "ring_zero_fixed_points_checked": {
+            "L_1": "PROVED_UNSAT",
+            "L_2": "PROVED_UNSAT",
+            "L_3": "PROVED_UNSAT",
+            "L_4": "PROVED_UNSAT",
+            "L_5": "PROVED_UNSAT",
+            "L_6": "PROVED_UNSAT"
+          },
+          "table_bits": 8,
+          "witness": {
+            "f_all0": 1,
+            "f_all1": 0,
+            "hamming_from_P0": 1,
+            "rule_number": 1,
+            "truth_table_bits": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "signed_threshold_unit_P0_to_P2": {
+        "P0_origin": {
+          "b": 0,
+          "w": 0
+        },
+        "d_L1_0_status": "PROVED_UNSAT",
+        "d_L1_1_status": "WITNESS_SAT",
+        "exact_d_L1_min": 1,
+        "witness": {
+          "b": 0,
+          "l1_dist_from_P0": 1,
+          "w": -1
+        }
+      },
+      "theorem_id": "G3.1a",
+      "title": "Exact O(1) (d_H = 1) Escape from P0_TRIVIAL to Active Period-2 Oscillation"
+    },
+    "G3_1b_p1_persistence_barrier": {
+      "B1_independent_lookup_table": {
+        "full_destruction_M_eq_2_to_k": {
+          "k_1_M_2": {
+            "M_fixed_points": 2,
+            "all_d_entry_lt_M_PROVED_UNSAT": {
+              "d_0": "PROVED_UNSAT",
+              "d_1": "PROVED_UNSAT"
+            },
+            "d_M_status": "WITNESS_SAT",
+            "d_bit_M_minus_1_status": "PROVED_UNSAT",
+            "exact_d_bit_min": 2,
+            "exact_d_entry_min": 2,
+            "k_bits": 1,
+            "witness_min_bit_and_entry": {
+              "bit_edits": 2,
+              "entry_edits": 2,
+              "table": [
+                1,
+                0
+              ]
+            }
+          },
+          "k_2_M_4": {
+            "M_fixed_points": 4,
+            "all_d_entry_lt_M_PROVED_UNSAT": {
+              "d_0": "PROVED_UNSAT",
+              "d_1": "PROVED_UNSAT",
+              "d_2": "PROVED_UNSAT",
+              "d_3": "PROVED_UNSAT"
+            },
+            "d_M_status": "WITNESS_SAT",
+            "d_bit_M_minus_1_status": "PROVED_UNSAT",
+            "exact_d_bit_min": 4,
+            "exact_d_entry_min": 4,
+            "k_bits": 2,
+            "witness_min_bit_and_entry": {
+              "bit_edits": 4,
+              "entry_edits": 4,
+              "table": [
+                2,
+                3,
+                0,
+                1
+              ]
+            }
+          },
+          "k_3_M_8": {
+            "M_fixed_points": 8,
+            "all_d_entry_lt_M_PROVED_UNSAT": {
+              "d_0": "PROVED_UNSAT",
+              "d_1": "PROVED_UNSAT",
+              "d_2": "PROVED_UNSAT",
+              "d_3": "PROVED_UNSAT",
+              "d_4": "PROVED_UNSAT",
+              "d_5": "PROVED_UNSAT",
+              "d_6": "PROVED_UNSAT",
+              "d_7": "PROVED_UNSAT"
+            },
+            "d_M_status": "WITNESS_SAT",
+            "d_bit_M_minus_1_status": "PROVED_UNSAT",
+            "exact_d_bit_min": 8,
+            "exact_d_entry_min": 8,
+            "k_bits": 3,
+            "witness_min_bit_and_entry": {
+              "bit_edits": 8,
+              "entry_edits": 8,
+              "table": [
+                1,
+                0,
+                6,
+                2,
+                0,
+                4,
+                7,
+                6
+              ]
+            }
+          }
+        },
+        "partial_erasure_M0_minus_r": {
+          "M0_2_to_le_0": {
+            "d_min_minus_1_status": "PROVED_UNSAT",
+            "d_min_status": "WITNESS_SAT",
+            "exact_d_min": 2,
+            "initial_C_mem_bits": 1.0,
+            "initial_M0": 2,
+            "target_max_fp": 0,
+            "witness_table": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "M0_4_to_le_0": {
+            "d_min_minus_1_status": "PROVED_UNSAT",
+            "d_min_status": "WITNESS_SAT",
+            "exact_d_min": 4,
+            "initial_C_mem_bits": 2.0,
+            "initial_M0": 4,
+            "target_max_fp": 0,
+            "witness_table": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "M0_4_to_le_1": {
+            "d_min_minus_1_status": "PROVED_UNSAT",
+            "d_min_status": "WITNESS_SAT",
+            "exact_d_min": 3,
+            "initial_C_mem_bits": 2.0,
+            "initial_M0": 4,
+            "target_max_fp": 1,
+            "witness_table": [
+              1,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "M0_6_to_le_0": {
+            "d_min_minus_1_status": "PROVED_UNSAT",
+            "d_min_status": "WITNESS_SAT",
+            "exact_d_min": 6,
+            "initial_C_mem_bits": 2.584963,
+            "initial_M0": 6,
+            "target_max_fp": 0,
+            "witness_table": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "M0_8_to_le_0": {
+            "d_min_minus_1_status": "PROVED_UNSAT",
+            "d_min_status": "WITNESS_SAT",
+            "exact_d_min": 8,
+            "initial_C_mem_bits": 3.0,
+            "initial_M0": 8,
+            "target_max_fp": 0,
+            "witness_table": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "M0_8_to_le_1": {
+            "d_min_minus_1_status": "PROVED_UNSAT",
+            "d_min_status": "WITNESS_SAT",
+            "exact_d_min": 7,
+            "initial_C_mem_bits": 3.0,
+            "initial_M0": 8,
+            "target_max_fp": 1,
+            "witness_table": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "M0_8_to_le_2": {
+            "d_min_minus_1_status": "PROVED_UNSAT",
+            "d_min_status": "WITNESS_SAT",
+            "exact_d_min": 6,
+            "initial_C_mem_bits": 3.0,
+            "initial_M0": 8,
+            "target_max_fp": 2,
+            "witness_table": [
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ]
+          },
+          "M0_8_to_le_4": {
+            "d_min_minus_1_status": "PROVED_UNSAT",
+            "d_min_status": "WITNESS_SAT",
+            "exact_d_min": 4,
+            "initial_C_mem_bits": 3.0,
+            "initial_M0": 8,
+            "target_max_fp": 4,
+            "witness_table": [
+              0,
+              1,
+              0,
+              3,
+              4,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "B2_eca_rule204_vs_rule0": {
+        "four_edge_disjoint_cycles_in_B2": [
+          {
+            "edge_indices": [
+              0
+            ],
+            "length": 1,
+            "name": "C1_self_00",
+            "triples": [
+              "000"
+            ]
+          },
+          {
+            "edge_indices": [
+              7
+            ],
+            "length": 1,
+            "name": "C2_self_11",
+            "triples": [
+              "111"
+            ]
+          },
+          {
+            "edge_indices": [
+              2,
+              5
+            ],
+            "length": 2,
+            "name": "C3_alt_01",
+            "triples": [
+              "010",
+              "101"
+            ]
+          },
+          {
+            "edge_indices": [
+              1,
+              3,
+              6,
+              4
+            ],
+            "length": 4,
+            "name": "C4_cycle_4",
+            "triples": [
+              "001",
+              "011",
+              "110",
+              "100"
+            ]
+          }
+        ],
+        "rule0_1edit_min_fp_L31": 0,
+        "rule0_all_8_1edit_neighbors_exact_L31_fp": [
+          {
+            "exact_fp_count_L31": 0,
+            "flipped_bit": 0,
+            "log2_surviving_fp_bits": 0.0,
+            "neighbor_rule": 1,
+            "triple": "000"
+          },
+          {
+            "exact_fp_count_L31": 1,
+            "flipped_bit": 1,
+            "log2_surviving_fp_bits": 0.0,
+            "neighbor_rule": 2,
+            "triple": "001"
+          },
+          {
+            "exact_fp_count_L31": 3010349,
+            "flipped_bit": 2,
+            "log2_surviving_fp_bits": 21.5215,
+            "neighbor_rule": 4,
+            "triple": "010"
+          },
+          {
+            "exact_fp_count_L31": 1,
+            "flipped_bit": 3,
+            "log2_surviving_fp_bits": 0.0,
+            "neighbor_rule": 8,
+            "triple": "011"
+          },
+          {
+            "exact_fp_count_L31": 1,
+            "flipped_bit": 4,
+            "log2_surviving_fp_bits": 0.0,
+            "neighbor_rule": 16,
+            "triple": "100"
+          },
+          {
+            "exact_fp_count_L31": 1,
+            "flipped_bit": 5,
+            "log2_surviving_fp_bits": 0.0,
+            "neighbor_rule": 32,
+            "triple": "101"
+          },
+          {
+            "exact_fp_count_L31": 1,
+            "flipped_bit": 6,
+            "log2_surviving_fp_bits": 0.0,
+            "neighbor_rule": 64,
+            "triple": "110"
+          },
+          {
+            "exact_fp_count_L31": 2,
+            "flipped_bit": 7,
+            "log2_surviving_fp_bits": 1.0,
+            "neighbor_rule": 128,
+            "triple": "111"
+          }
+        ],
+        "rule204_1edit_max_fp_L31": 160004703,
+        "rule204_1edit_min_fp_L31": 3010350,
+        "rule204_all_8_1edit_neighbors_exact_L31_fp": [
+          {
+            "exact_fp_count_L31": 160004703,
+            "flipped_bit": 0,
+            "log2_surviving_fp_bits": 27.2535,
+            "neighbor_rule": 205,
+            "triple": "000"
+          },
+          {
+            "exact_fp_count_L31": 3010350,
+            "flipped_bit": 1,
+            "log2_surviving_fp_bits": 21.5215,
+            "neighbor_rule": 206,
+            "triple": "001"
+          },
+          {
+            "exact_fp_count_L31": 37295141,
+            "flipped_bit": 2,
+            "log2_surviving_fp_bits": 25.1525,
+            "neighbor_rule": 200,
+            "triple": "010"
+          },
+          {
+            "exact_fp_count_L31": 3010350,
+            "flipped_bit": 3,
+            "log2_surviving_fp_bits": 21.5215,
+            "neighbor_rule": 196,
+            "triple": "011"
+          },
+          {
+            "exact_fp_count_L31": 3010350,
+            "flipped_bit": 4,
+            "log2_surviving_fp_bits": 21.5215,
+            "neighbor_rule": 220,
+            "triple": "100"
+          },
+          {
+            "exact_fp_count_L31": 37295141,
+            "flipped_bit": 5,
+            "log2_surviving_fp_bits": 25.1525,
+            "neighbor_rule": 236,
+            "triple": "101"
+          },
+          {
+            "exact_fp_count_L31": 3010350,
+            "flipped_bit": 6,
+            "log2_surviving_fp_bits": 21.5215,
+            "neighbor_rule": 140,
+            "triple": "110"
+          },
+          {
+            "exact_fp_count_L31": 160004703,
+            "flipped_bit": 7,
+            "log2_surviving_fp_bits": 27.2535,
+            "neighbor_rule": 76,
+            "triple": "111"
+          }
+        ],
+        "z3_barriers": {
+          "no_uniform_fp": {
+            "barrier_ratio_P1_over_P0": 2.0,
+            "from_Rule_0_P0": {
+              "exact_d_min": 1,
+              "sat_at_d_min": "WITNESS_SAT",
+              "unsat_below": {
+                "d_0": "PROVED_UNSAT"
+              },
+              "witness": {
+                "bits_0_to_7": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "exact_fp_L31": 0,
+                "hamming_distance": 1,
+                "rule_number": 1
+              }
+            },
+            "from_Rule_204_P1": {
+              "exact_d_min": 2,
+              "sat_at_d_min": "WITNESS_SAT",
+              "unsat_below": {
+                "d_0": "PROVED_UNSAT",
+                "d_1": "PROVED_UNSAT"
+              },
+              "witness": {
+                "bits_0_to_7": [
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "exact_fp_L31": 3010348,
+                "hamming_distance": 2,
+                "rule_number": 77
+              }
+            }
+          },
+          "zero_fp_L31": {
+            "barrier_ratio_P1_over_P0": 4.0,
+            "from_Rule_0_P0": {
+              "exact_d_min": 1,
+              "sat_at_d_min": "WITNESS_SAT",
+              "unsat_below": {
+                "d_0": "PROVED_UNSAT"
+              },
+              "witness": {
+                "bits_0_to_7": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "exact_fp_L31": 0,
+                "hamming_distance": 1,
+                "rule_number": 1
+              }
+            },
+            "from_Rule_204_P1": {
+              "exact_d_min": 4,
+              "sat_at_d_min": "WITNESS_SAT",
+              "unsat_below": {
+                "d_0": "PROVED_UNSAT",
+                "d_1": "PROVED_UNSAT",
+                "d_2": "PROVED_UNSAT",
+                "d_3": "PROVED_UNSAT"
+              },
+              "witness": {
+                "bits_0_to_7": [
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "exact_fp_L31": 0,
+                "hamming_distance": 4,
+                "rule_number": 105
+              }
+            }
+          },
+          "zero_fp_L5": {
+            "barrier_ratio_P1_over_P0": 3.0,
+            "from_Rule_0_P0": {
+              "exact_d_min": 1,
+              "sat_at_d_min": "WITNESS_SAT",
+              "unsat_below": {
+                "d_0": "PROVED_UNSAT"
+              },
+              "witness": {
+                "bits_0_to_7": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "exact_fp_L31": 0,
+                "hamming_distance": 1,
+                "rule_number": 1
+              }
+            },
+            "from_Rule_204_P1": {
+              "exact_d_min": 3,
+              "sat_at_d_min": "WITNESS_SAT",
+              "unsat_below": {
+                "d_0": "PROVED_UNSAT",
+                "d_1": "PROVED_UNSAT",
+                "d_2": "PROVED_UNSAT"
+              },
+              "witness": {
+                "bits_0_to_7": [
+                  1,
+                  0,
+                  1,
+                  1,
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "exact_fp_L31": 496,
+                "hamming_distance": 3,
+                "rule_number": 109
+              }
+            }
+          },
+          "zero_fp_all_L": {
+            "barrier_ratio_P1_over_P0": 4.0,
+            "from_Rule_0_P0": {
+              "exact_d_min": 1,
+              "sat_at_d_min": "WITNESS_SAT",
+              "unsat_below": {
+                "d_0": "PROVED_UNSAT"
+              },
+              "witness": {
+                "bits_0_to_7": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "exact_fp_L31": 0,
+                "hamming_distance": 1,
+                "rule_number": 1
+              }
+            },
+            "from_Rule_204_P1": {
+              "exact_d_min": 4,
+              "sat_at_d_min": "WITNESS_SAT",
+              "unsat_below": {
+                "d_0": "PROVED_UNSAT",
+                "d_1": "PROVED_UNSAT",
+                "d_2": "PROVED_UNSAT",
+                "d_3": "PROVED_UNSAT"
+              },
+              "witness": {
+                "bits_0_to_7": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "exact_fp_L31": 0,
+                "hamming_distance": 4,
+                "rule_number": 65
+              }
+            }
+          }
+        }
+      },
+      "B3_factorized_k_latch_bank": {
+        "k_1": {
+          "all_k_active_NOT": {
+            "P0_d_eq_k_status": "WITNESS_SAT",
+            "P0_d_lt_k_status": "PROVED_UNSAT",
+            "P0_exact_d_min": 1,
+            "P1_d_eq_2k_status": "WITNESS_SAT",
+            "P1_d_lt_2k_status": "PROVED_UNSAT",
+            "P1_exact_d_min": 2,
+            "ratio_P1_over_P0": 2.0
+          },
+          "break_all_k_latches_from_P1": {
+            "d_eq_k_status": "WITNESS_SAT",
+            "d_lt_k_status": "PROVED_UNSAT",
+            "exact_d_min": 1,
+            "witness": {
+              "cells": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "hamming_distance": 1
+            }
+          },
+          "k_latches": 1,
+          "zero_global_fixed_points": {
+            "P0_d_0_status": "PROVED_UNSAT",
+            "P0_d_1_status": "WITNESS_SAT",
+            "P0_exact_d_min": 1,
+            "P1_d_1_status": "PROVED_UNSAT",
+            "P1_d_2_status": "WITNESS_SAT",
+            "P1_exact_d_min": 2
+          }
+        },
+        "k_2": {
+          "all_k_active_NOT": {
+            "P0_d_eq_k_status": "WITNESS_SAT",
+            "P0_d_lt_k_status": "PROVED_UNSAT",
+            "P0_exact_d_min": 2,
+            "P1_d_eq_2k_status": "WITNESS_SAT",
+            "P1_d_lt_2k_status": "PROVED_UNSAT",
+            "P1_exact_d_min": 4,
+            "ratio_P1_over_P0": 2.0
+          },
+          "break_all_k_latches_from_P1": {
+            "d_eq_k_status": "WITNESS_SAT",
+            "d_lt_k_status": "PROVED_UNSAT",
+            "exact_d_min": 2,
+            "witness": {
+              "cells": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "hamming_distance": 2
+            }
+          },
+          "k_latches": 2,
+          "zero_global_fixed_points": {
+            "P0_d_0_status": "PROVED_UNSAT",
+            "P0_d_1_status": "WITNESS_SAT",
+            "P0_exact_d_min": 1,
+            "P1_d_1_status": "PROVED_UNSAT",
+            "P1_d_2_status": "WITNESS_SAT",
+            "P1_exact_d_min": 2
+          }
+        },
+        "k_3": {
+          "all_k_active_NOT": {
+            "P0_d_eq_k_status": "WITNESS_SAT",
+            "P0_d_lt_k_status": "PROVED_UNSAT",
+            "P0_exact_d_min": 3,
+            "P1_d_eq_2k_status": "WITNESS_SAT",
+            "P1_d_lt_2k_status": "PROVED_UNSAT",
+            "P1_exact_d_min": 6,
+            "ratio_P1_over_P0": 2.0
+          },
+          "break_all_k_latches_from_P1": {
+            "d_eq_k_status": "WITNESS_SAT",
+            "d_lt_k_status": "PROVED_UNSAT",
+            "exact_d_min": 3,
+            "witness": {
+              "cells": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "hamming_distance": 3
+            }
+          },
+          "k_latches": 3,
+          "zero_global_fixed_points": {
+            "P0_d_0_status": "PROVED_UNSAT",
+            "P0_d_1_status": "WITNESS_SAT",
+            "P0_exact_d_min": 1,
+            "P1_d_1_status": "PROVED_UNSAT",
+            "P1_d_2_status": "WITNESS_SAT",
+            "P1_exact_d_min": 2
+          }
+        },
+        "k_4": {
+          "all_k_active_NOT": {
+            "P0_d_eq_k_status": "WITNESS_SAT",
+            "P0_d_lt_k_status": "PROVED_UNSAT",
+            "P0_exact_d_min": 4,
+            "P1_d_eq_2k_status": "WITNESS_SAT",
+            "P1_d_lt_2k_status": "PROVED_UNSAT",
+            "P1_exact_d_min": 8,
+            "ratio_P1_over_P0": 2.0
+          },
+          "break_all_k_latches_from_P1": {
+            "d_eq_k_status": "WITNESS_SAT",
+            "d_lt_k_status": "PROVED_UNSAT",
+            "exact_d_min": 4,
+            "witness": {
+              "cells": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "hamming_distance": 4
+            }
+          },
+          "k_latches": 4,
+          "zero_global_fixed_points": {
+            "P0_d_0_status": "PROVED_UNSAT",
+            "P0_d_1_status": "WITNESS_SAT",
+            "P0_exact_d_min": 1,
+            "P1_d_1_status": "PROVED_UNSAT",
+            "P1_d_2_status": "WITNESS_SAT",
+            "P1_exact_d_min": 2
+          }
+        },
+        "k_5": {
+          "all_k_active_NOT": {
+            "P0_d_eq_k_status": "WITNESS_SAT",
+            "P0_d_lt_k_status": "PROVED_UNSAT",
+            "P0_exact_d_min": 5,
+            "P1_d_eq_2k_status": "WITNESS_SAT",
+            "P1_d_lt_2k_status": "PROVED_UNSAT",
+            "P1_exact_d_min": 10,
+            "ratio_P1_over_P0": 2.0
+          },
+          "break_all_k_latches_from_P1": {
+            "d_eq_k_status": "WITNESS_SAT",
+            "d_lt_k_status": "PROVED_UNSAT",
+            "exact_d_min": 5,
+            "witness": {
+              "cells": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "hamming_distance": 5
+            }
+          },
+          "k_latches": 5,
+          "zero_global_fixed_points": {
+            "P0_d_0_status": "PROVED_UNSAT",
+            "P0_d_1_status": "WITNESS_SAT",
+            "P0_exact_d_min": 1,
+            "P1_d_1_status": "PROVED_UNSAT",
+            "P1_d_2_status": "WITNESS_SAT",
+            "P1_exact_d_min": 2
+          }
+        }
+      },
+      "B4_discrete_signed_threshold_net": {
+        "multi_latch_bank_W_1_2_3": {
+          "P0_d_eq_3_status": "WITNESS_SAT",
+          "P0_d_lt_3_status": "PROVED_UNSAT",
+          "P0_exact_d_L1_min": 3,
+          "P0_witness": {
+            "biases": [
+              0,
+              0,
+              0
+            ],
+            "l1_distance": 3,
+            "weights": [
+              -1,
+              -1,
+              -1
+            ]
+          },
+          "P1_d_eq_9_status": "WITNESS_SAT",
+          "P1_d_lt_9_status": "PROVED_UNSAT",
+          "P1_exact_d_L1_min": 9,
+          "P1_witness": {
+            "biases": [
+              0,
+              0,
+              0
+            ],
+            "l1_distance": 9,
+            "weights": [
+              -1,
+              -1,
+              -1
+            ]
+          },
+          "initial_weights_P1": [
+            1,
+            2,
+            3
+          ]
+        },
+        "single_latch_W_1": {
+          "d_L1_eq_W_plus_1_status": "WITNESS_SAT",
+          "d_L1_le_W_status": "PROVED_UNSAT",
+          "exact_d_L1_min_from_P0": 1,
+          "exact_d_L1_min_from_P1": 2,
+          "initial_self_weight_W": 1,
+          "witness": {
+            "b": 0,
+            "l1_distance": 2,
+            "w": -1
+          }
+        },
+        "single_latch_W_2": {
+          "d_L1_eq_W_plus_1_status": "WITNESS_SAT",
+          "d_L1_le_W_status": "PROVED_UNSAT",
+          "exact_d_L1_min_from_P0": 1,
+          "exact_d_L1_min_from_P1": 3,
+          "initial_self_weight_W": 2,
+          "witness": {
+            "b": 0,
+            "l1_distance": 3,
+            "w": -1
+          }
+        },
+        "single_latch_W_3": {
+          "d_L1_eq_W_plus_1_status": "WITNESS_SAT",
+          "d_L1_le_W_status": "PROVED_UNSAT",
+          "exact_d_L1_min_from_P0": 1,
+          "exact_d_L1_min_from_P1": 4,
+          "initial_self_weight_W": 3,
+          "witness": {
+            "b": 0,
+            "l1_distance": 4,
+            "w": -1
+          }
+        },
+        "single_latch_W_4": {
+          "d_L1_eq_W_plus_1_status": "WITNESS_SAT",
+          "d_L1_le_W_status": "PROVED_UNSAT",
+          "exact_d_L1_min_from_P0": 1,
+          "exact_d_L1_min_from_P1": 5,
+          "initial_self_weight_W": 4,
+          "witness": {
+            "b": 0,
+            "l1_distance": 5,
+            "w": -1
+          }
+        }
+      },
+      "classification": "A_MATHEMATICALLY_UNIVERSAL_THEOREM_WITH_SUBSTRATE_SCALING_EXPONENTS",
+      "elapsed_sec": 1.8643,
+      "theorem_id": "G3.1b",
+      "title": "The P1(k) Fixed-Point Persistence Barrier Across Lookup, ECA, Factorized Latch & Threshold Substrates"
+    },
+    "G3_1c_p1_to_p0_collapse_asymmetry": {
+      "Q2_latch_antipodal_mandatory_P0_detour": {
+        "avoid_P0_on_ID_to_NOT_path_status": "PROVED_UNSAT",
+        "from_P0_CONST_1bit_neighbors": {
+          "to_P1_ID": 0.5,
+          "to_P2_NOT": 0.5
+        },
+        "from_P1_ID_1bit_neighbors": {
+          "to_P0_CONST": 1.0,
+          "to_P2_NOT": 0.0
+        },
+        "k_latch_bank_1bit_from_all_ID": {
+          "prob_collapse_one_latch_to_P0_in_1_edit": 1.0,
+          "prob_create_any_NOT_in_1_edit": 0.0
+        },
+        "k_latch_bank_1bit_from_all_P0": {
+          "prob_create_active_NOT_in_1_edit": 0.5,
+          "prob_create_latch_ID_in_1_edit": 0.5
+        }
+      },
+      "classification": "A_MATHEMATICALLY_UNIVERSAL_THEOREM_PLUS_EXACT_MARKOV_DYNAMICS",
+      "elapsed_sec": 0.1787,
+      "exact_markov_hitting_times_and_causal_reset": {
+        "M_16": {
+          "M_states": 16,
+          "P1_RESET_beats_all_P1_m_ge_2": true,
+          "P1_RESET_exact_hitting_time": 20.983612,
+          "P1_RESET_expected_fp": 1.0,
+          "exact_hitting_times_from_m_fp": {
+            "0": 0.0,
+            "1": 27.126059,
+            "10": 64.365001,
+            "11": 65.860791,
+            "12": 67.221869,
+            "13": 68.470377,
+            "14": 69.623436,
+            "15": 70.694547,
+            "16": 71.694547,
+            "2": 38.252119,
+            "3": 44.950818,
+            "4": 49.677083,
+            "5": 53.30841,
+            "6": 56.249276,
+            "7": 58.71707,
+            "8": 60.841326,
+            "9": 62.705169
+          },
+          "h_P0_m1": 27.126059,
+          "h_P1_full_mM": 71.694547,
+          "k_bits": 4,
+          "ratio_P1_full_over_P0": 2.643014,
+          "single_edit_from_P1_full_probs": {
+            "collapse_to_P0_m_eq_1": 0.0,
+            "direct_to_P2_m_eq_0": 0.0,
+            "stay_in_P1_m_eq_M_minus_1": 1.0
+          },
+          "strictly_monotone_in_C_mem": true
+        },
+        "M_2": {
+          "M_states": 2,
+          "P1_RESET_beats_all_P1_m_ge_2": true,
+          "P1_RESET_exact_hitting_time": 2.5,
+          "P1_RESET_expected_fp": 1.0,
+          "exact_hitting_times_from_m_fp": {
+            "0": 0.0,
+            "1": 3.0,
+            "2": 4.0
+          },
+          "h_P0_m1": 3.0,
+          "h_P1_full_mM": 4.0,
+          "k_bits": 1,
+          "ratio_P1_full_over_P0": 1.333333,
+          "single_edit_from_P1_full_probs": {
+            "collapse_to_P0_m_eq_1": 1.0,
+            "direct_to_P2_m_eq_0": 0.0,
+            "stay_in_P1_m_eq_M_minus_1": 0.0
+          },
+          "strictly_monotone_in_C_mem": true
+        },
+        "M_4": {
+          "M_states": 4,
+          "P1_RESET_beats_all_P1_m_ge_2": true,
+          "P1_RESET_exact_hitting_time": 5.157407,
+          "P1_RESET_expected_fp": 1.0,
+          "exact_hitting_times_from_m_fp": {
+            "0": 0.0,
+            "1": 6.481481,
+            "2": 8.962963,
+            "3": 10.407407,
+            "4": 11.407407
+          },
+          "h_P0_m1": 6.481481,
+          "h_P1_full_mM": 11.407407,
+          "k_bits": 2,
+          "ratio_P1_full_over_P0": 1.76,
+          "single_edit_from_P1_full_probs": {
+            "collapse_to_P0_m_eq_1": 0.0,
+            "direct_to_P2_m_eq_0": 0.0,
+            "stay_in_P1_m_eq_M_minus_1": 1.0
+          },
+          "strictly_monotone_in_C_mem": true
+        },
+        "M_8": {
+          "M_states": 8,
+          "P1_RESET_beats_all_P1_m_ge_2": true,
+          "P1_RESET_exact_hitting_time": 10.436925,
+          "P1_RESET_expected_fp": 1.0,
+          "exact_hitting_times_from_m_fp": {
+            "0": 0.0,
+            "1": 13.371998,
+            "2": 18.743995,
+            "3": 21.945323,
+            "4": 24.190899,
+            "5": 25.909933,
+            "6": 27.29866,
+            "7": 28.461925,
+            "8": 29.461925
+          },
+          "h_P0_m1": 13.371998,
+          "h_P1_full_mM": 29.461925,
+          "k_bits": 3,
+          "ratio_P1_full_over_P0": 2.203255,
+          "single_edit_from_P1_full_probs": {
+            "collapse_to_P0_m_eq_1": 0.0,
+            "direct_to_P2_m_eq_0": 0.0,
+            "stay_in_P1_m_eq_M_minus_1": 1.0
+          },
+          "strictly_monotone_in_C_mem": true
+        }
+      },
+      "law1_simplex_mandatory_memory_erasure": {
+        "m_1": {
+          "target_C_step_ge_1b": {
+            "m_bits": 1,
+            "mandatory_C_mem_erasure_from_full_P1_bits": 1,
+            "max_surviving_C_mem_bits": 0,
+            "retain_gt_m_minus_q_status": "PROVED_UNSAT",
+            "target_C_step_bits": 1
+          }
+        },
+        "m_2": {
+          "target_C_step_ge_1b": {
+            "m_bits": 2,
+            "mandatory_C_mem_erasure_from_full_P1_bits": 1,
+            "max_surviving_C_mem_bits": 1,
+            "retain_gt_m_minus_q_status": "PROVED_UNSAT",
+            "target_C_step_bits": 1
+          },
+          "target_C_step_ge_2b": {
+            "m_bits": 2,
+            "mandatory_C_mem_erasure_from_full_P1_bits": 2,
+            "max_surviving_C_mem_bits": 0,
+            "retain_gt_m_minus_q_status": "PROVED_UNSAT",
+            "target_C_step_bits": 2
+          }
+        },
+        "m_3": {
+          "target_C_step_ge_1b": {
+            "m_bits": 3,
+            "mandatory_C_mem_erasure_from_full_P1_bits": 1,
+            "max_surviving_C_mem_bits": 2,
+            "retain_gt_m_minus_q_status": "PROVED_UNSAT",
+            "target_C_step_bits": 1
+          },
+          "target_C_step_ge_2b": {
+            "m_bits": 3,
+            "mandatory_C_mem_erasure_from_full_P1_bits": 2,
+            "max_surviving_C_mem_bits": 1,
+            "retain_gt_m_minus_q_status": "PROVED_UNSAT",
+            "target_C_step_bits": 2
+          },
+          "target_C_step_ge_3b": {
+            "m_bits": 3,
+            "mandatory_C_mem_erasure_from_full_P1_bits": 3,
+            "max_surviving_C_mem_bits": 0,
+            "retain_gt_m_minus_q_status": "PROVED_UNSAT",
+            "target_C_step_bits": 3
+          }
+        }
+      },
+      "lookup_table_lipschitz_and_mandatory_P0_detour": {
+        "k_1_M_2": {
+          "M_states": 2,
+          "avoid_FP_eq_1_P0_boundary_in_10_steps": "PROVED_UNSAT",
+          "delta_fp_ge_2_under_1_entry_edit": "PROVED_UNSAT",
+          "direct_1edit_P0_to_P2_prob": 0.5,
+          "direct_1edit_P1_to_P2_prob": 0.0
+        },
+        "k_2_M_4": {
+          "M_states": 4,
+          "avoid_FP_eq_1_P0_boundary_in_10_steps": "PROVED_UNSAT",
+          "delta_fp_ge_2_under_1_entry_edit": "PROVED_UNSAT",
+          "direct_1edit_P0_to_P2_prob": 0.25,
+          "direct_1edit_P1_to_P2_prob": 0.0
+        },
+        "k_3_M_8": {
+          "M_states": 8,
+          "avoid_FP_eq_1_P0_boundary_in_10_steps": "PROVED_UNSAT",
+          "delta_fp_ge_2_under_1_entry_edit": "PROVED_UNSAT",
+          "direct_1edit_P0_to_P2_prob": 0.125,
+          "direct_1edit_P1_to_P2_prob": 0.0
+        }
+      },
+      "theorem_id": "G3.1c",
+      "threshold_net_intermediate_value_P0_crossing": {
+        "W_1": {
+          "W_init": 1,
+          "avoid_w_eq_0_P0_crossing_status": "PROVED_UNSAT",
+          "horizon_T": 5
+        },
+        "W_2": {
+          "W_init": 2,
+          "avoid_w_eq_0_P0_crossing_status": "PROVED_UNSAT",
+          "horizon_T": 6
+        },
+        "W_3": {
+          "W_init": 3,
+          "avoid_w_eq_0_P0_crossing_status": "PROVED_UNSAT",
+          "horizon_T": 7
+        },
+        "W_4": {
+          "W_init": 4,
+          "avoid_w_eq_0_P0_crossing_status": "PROVED_UNSAT",
+          "horizon_T": 8
+        }
+      },
+      "title": "The P1 -> P0 Collapse Asymmetry, Mandatory P0-Boundary Detour & Causal Reset Rescue"
+    },
+    "G3_2_conditional_ashby_surgical_separability": {
+      "classification": "A_MATHEMATICALLY_UNIVERSAL_THEOREM_SEPARATING_NECESSARY_VS_EMPIRICAL",
+      "elapsed_sec": 0.5442,
+      "non_circularity_proof_verdict": "LAW-1 proves aggregate sink existence I(D; Z | Y_dist) >= C_step_cond, but Countermodels I & II (Z3 WITNESS_SAT) prove coordinate-aligned neuron disentanglement is NOT forced by achieving (C_mem=m, C_step_cond=m). Therefore label-free I(D; Z_j | Y_dist) double-dissociation ablation on unregularized BPTT RNNs is a genuinely non-circular empirical test.",
+      "part_c1_shared_coordinate_time_multiplexing_countermodel": {
+        "m_1": {
+          "any_subset_selectivity_nonzero_status": "PROVED_UNSAT",
+          "exhaustive_max_abs_selectivity_gap_bits": 0.0,
+          "intact_C_mem": 1,
+          "intact_C_step_cond": 1,
+          "m_bits": 1
+        },
+        "m_2": {
+          "any_subset_selectivity_nonzero_status": "PROVED_UNSAT",
+          "exhaustive_max_abs_selectivity_gap_bits": 0.0,
+          "intact_C_mem": 2,
+          "intact_C_step_cond": 2,
+          "m_bits": 2
+        },
+        "m_3": {
+          "any_subset_selectivity_nonzero_status": "PROVED_UNSAT",
+          "exhaustive_max_abs_selectivity_gap_bits": 0.0,
+          "intact_C_mem": 3,
+          "intact_C_step_cond": 3,
+          "m_bits": 3
+        }
+      },
+      "part_c2_dense_gf2_superposition_countermodel": {
+        "m_2_dimZ_4": {
+          "dim_Z": 4,
+          "intact_C_mem_bits": 2,
+          "intact_C_step_cond_bits": 2,
+          "inverse_matrix_Minv": [
+            [
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              1
+            ]
+          ],
+          "label_free_rank_spread_bits": 0.0,
+          "m_bits": 2,
+          "mean_delta_C_mem_fidelity_2neuron_abl": 1.666667,
+          "mean_delta_C_step_cond_2neuron_abl": 1.666667,
+          "mean_delta_I_D_hatD_2neuron_abl": 0.333333,
+          "mean_delta_I_K_hatK_2neuron_abl": 0.333333,
+          "mean_selectivity_cond_vs_fid_bits": 0.0,
+          "mean_selectivity_mi_bits": 0.0,
+          "mixing_matrix_M": [
+            [
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ]
+          ],
+          "n_2neuron_subsets_audited": 6,
+          "per_neuron_I_D_given_Y_all_identical": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_neuron_I_K_all_identical": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "subsets_degrading_both_ge_1bit": 4,
+          "z3_synthesis_status": "WITNESS_SAT"
+        },
+        "m_3_dimZ_6": {
+          "dim_Z": 6,
+          "intact_C_mem_bits": 3,
+          "intact_C_step_cond_bits": 3,
+          "inverse_matrix_Minv": [
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ]
+          ],
+          "label_free_rank_spread_bits": 0.0,
+          "m_bits": 3,
+          "mean_delta_C_mem_fidelity_2neuron_abl": 1.733333,
+          "mean_delta_C_step_cond_2neuron_abl": 1.733333,
+          "mean_delta_I_D_hatD_2neuron_abl": 0.666667,
+          "mean_delta_I_K_hatK_2neuron_abl": 0.666667,
+          "mean_selectivity_cond_vs_fid_bits": 0.0,
+          "mean_selectivity_mi_bits": 0.0,
+          "mixing_matrix_M": [
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              1
+            ]
+          ],
+          "n_2neuron_subsets_audited": 15,
+          "per_neuron_I_D_given_Y_all_identical": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_neuron_I_K_all_identical": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "subsets_degrading_both_ge_1bit": 15,
+          "z3_synthesis_status": "WITNESS_SAT"
+        }
+      },
+      "part_d_continuous_mixing_angle_selectivity_curve_m3": [
+        {
+          "delta_C_mem_bits": 0.0,
+          "delta_C_step_bits": 3.0,
+          "mixing_angle_deg": 0,
+          "selectivity_diff_bits": 3.0,
+          "selectivity_ratio": "INF"
+        },
+        {
+          "delta_C_mem_bits": 0.049502,
+          "delta_C_step_bits": 2.812593,
+          "mixing_angle_deg": 10,
+          "selectivity_diff_bits": 2.76309,
+          "selectivity_ratio": 56.8174
+        },
+        {
+          "delta_C_mem_bits": 0.111549,
+          "delta_C_step_bits": 2.603714,
+          "mixing_angle_deg": 15,
+          "selectivity_diff_bits": 2.492166,
+          "selectivity_ratio": 23.3415
+        },
+        {
+          "delta_C_mem_bits": 0.251783,
+          "delta_C_step_bits": 2.211889,
+          "mixing_angle_deg": 22.5,
+          "selectivity_diff_bits": 1.960106,
+          "selectivity_ratio": 8.7849
+        },
+        {
+          "delta_C_mem_bits": 0.44934,
+          "delta_C_step_bits": 1.788968,
+          "mixing_angle_deg": 30,
+          "selectivity_diff_bits": 1.339627,
+          "selectivity_ratio": 3.9813
+        },
+        {
+          "delta_C_mem_bits": 0.613177,
+          "delta_C_step_bits": 1.514145,
+          "mixing_angle_deg": 35,
+          "selectivity_diff_bits": 0.900968,
+          "selectivity_ratio": 2.4693
+        },
+        {
+          "delta_C_mem_bits": 1.017108,
+          "delta_C_step_bits": 1.017108,
+          "mixing_angle_deg": 45,
+          "selectivity_diff_bits": 0.0,
+          "selectivity_ratio": 1.0
+        }
+      ],
+      "part_d_shannon_chain_rule_max_abs_err": 0.0,
+      "parts_a_and_b_orthogonal_subspace_double_dissociation": {
+        "m_1_dimZ_2": {
+          "abl_Z_ashby_effect": {
+            "C_mem_after": 1,
+            "C_mem_before": 1,
+            "C_step_cond_after": 0,
+            "C_step_cond_before": 1
+          },
+          "abl_Z_mem_effect": {
+            "C_mem_after": 0,
+            "C_mem_before": 1,
+            "C_step_cond_after": 1,
+            "C_step_cond_before": 1
+          },
+          "dim_Z": 2,
+          "double_dissociation_violation_status": "PROVED_UNSAT",
+          "m_bits": 1,
+          "orthogonal_constructive_status": "WITNESS_SAT",
+          "per_neuron_I_K": [
+            0.0,
+            1.0
+          ],
+          "per_neuron_label_free_I_D_given_Y": [
+            1.0,
+            0.0
+          ],
+          "subspace_dim_m_minus_1_status": "PROVED_UNSAT",
+          "subspace_dim_m_status": "WITNESS_SAT",
+          "witness_zA_step": [
+            1,
+            0
+          ],
+          "witness_zM_mem": [
+            0,
+            1
+          ]
+        },
+        "m_2_dimZ_4": {
+          "abl_Z_ashby_effect": {
+            "C_mem_after": 2,
+            "C_mem_before": 2,
+            "C_step_cond_after": 0,
+            "C_step_cond_before": 2
+          },
+          "abl_Z_mem_effect": {
+            "C_mem_after": 0,
+            "C_mem_before": 2,
+            "C_step_cond_after": 2,
+            "C_step_cond_before": 2
+          },
+          "dim_Z": 4,
+          "double_dissociation_violation_status": "PROVED_UNSAT",
+          "m_bits": 2,
+          "orthogonal_constructive_status": "WITNESS_SAT",
+          "per_neuron_I_K": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "per_neuron_label_free_I_D_given_Y": [
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "subspace_dim_m_minus_1_status": "PROVED_UNSAT",
+          "subspace_dim_m_status": "WITNESS_SAT",
+          "witness_zA_step": [
+            3,
+            0,
+            1,
+            2
+          ],
+          "witness_zM_mem": [
+            2,
+            0,
+            1,
+            3
+          ]
+        },
+        "m_3_dimZ_6": {
+          "abl_Z_ashby_effect": {
+            "C_mem_after": 3,
+            "C_mem_before": 3,
+            "C_step_cond_after": 0,
+            "C_step_cond_before": 3
+          },
+          "abl_Z_mem_effect": {
+            "C_mem_after": 0,
+            "C_mem_before": 3,
+            "C_step_cond_after": 3,
+            "C_step_cond_before": 3
+          },
+          "dim_Z": 6,
+          "double_dissociation_violation_status": "PROVED_UNSAT",
+          "m_bits": 3,
+          "orthogonal_constructive_status": "WITNESS_SAT",
+          "per_neuron_I_K": [
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "per_neuron_label_free_I_D_given_Y": [
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "subspace_dim_m_minus_1_status": "PROVED_UNSAT",
+          "subspace_dim_m_status": "WITNESS_SAT",
+          "witness_zA_step": [
+            0,
+            3,
+            6,
+            2,
+            5,
+            4,
+            1,
+            7
+          ],
+          "witness_zM_mem": [
+            2,
+            0,
+            6,
+            3,
+            4,
+            1,
+            7,
+            5
+          ]
+        }
+      },
+      "theorem_id": "G3.2",
+      "title": "Conditional Ashby Sink Surgical Separability & Non-Circularity of Spontaneous BPTT Disentanglement"
+    }
+  }
+}

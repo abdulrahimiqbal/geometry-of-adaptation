@@ -1,0 +1,193 @@
+{
+  "spec_version": "1.0",
+  "gate": 2,
+  "division_target": "div4_neural",
+  "issued_by": "div5_blind_oracle",
+  "policy": "ZERO_RESULTS_ARCHITECTURAL_SPEC_ONLY: Defines architectures, BPTT+Adam training protocols, Div VI upgraded probes, dead-rock sanity checks, and required telemetry outputs. Contains zero experimental results.",
+  "mandatory_epistemic_and_probe_standards": {
+    "div6_upgraded_ashby_gate": {
+      "retired_probe": "Unconditional I_adj(D; Z) (retired by Div VI Red Team: H_GATE1_DIV1_UNCONDITIONAL_ASHBY_GATING_AND_KBN_CEQUI_PROBE)",
+      "required_probe": "Conditional Ashby sink gating C_step_cond = min(C_step_rej, I_adj(D; Z | Y_dist)) evaluated on balanced non-degenerate backgrounds using permutation-debiased Shannon mutual information (bits, base 2).",
+      "justification": "Prevents trivial passive-dead-rock + memory-fanout spoofing where unconditional I(D;Z) > 0 despite I(D;Z|Y_dist) = 0.000 bits."
+    },
+    "dead_rock_zero_bit_controls": {
+      "requirement": "Every experiment (N1, N2, N3) MUST evaluate explicit dead-rock controls (all-zero weights W=0 / constant-output networks) and store them under top-level 'dead_rock_checks' (or 'dead_rock_sanity_audit.controls' with kind='dead_rock').",
+      "pass_criterion": "c_step <= 1e-9, c_mem <= 1e-9, c_equi <= 1e-9 (verified automatically by cartography/oracle/oracle_bus.py audit-dead-rocks).",
+      "positive_identity_control": "Every experiment MUST also include an identity pass-through control verifying c_mem = m bits (3.000 bits on an 8-level port) and c_step_cond = 0.000 bits."
+    },
+    "balanced_background_protocol": {
+      "requirement": "All disturbance levels D in {0..7} (3 bits) and transient kick levels K in {0..7} (3 bits) MUST be evaluated across balanced non-degenerate background initial states/drives so constant backgrounds cannot mask disturbance leakage."
+    },
+    "reproducibility_and_telemetry": {
+      "determinism": "Record exact master seed, per-run seeds, optimizer hyperparameters, PyTorch/NumPy/Python version, and runtime.",
+      "strict_json": "Zero NaN/Infinity values allowed; all output artifacts must be registered in cartography/oracle/ledger.jsonl via oracle_bus.register_artifact."
+    }
+  },
+  "experiments": [
+    {
+      "exp_id": "EXP_N1",
+      "name": "LAW-1 Shared-Port Capacity Simplex & Conditional Ashby Sink on Trained RNNs/NCAs",
+      "target_law": "Gate 1 Surviving LAW-1 (Theorem T2.1a Shared-Port Capacity Simplex C_mem + C_step_cond <= m; Theorem T2.1b Dual-Schedule State Tax |Z| >= 2 / >= 1.0 bit + Conditional Ashby Sink I(D; Z | Y_dist) > 0)",
+      "shared_observable_port_Y": {
+        "capacity_bits_m": 3.0,
+        "quantization": "8 equal-width or calibrated bins on scalar output Y_t (max entropy H(Y) = 3.000 bits)",
+        "readout_horizon_steps_T": 6
+      },
+      "architectures_compared": [
+        {
+          "arch_id": "N1_A_memoryless_dimZ0",
+          "description": "Memoryless / single-channel recurrent readout with dim_Z = 0 (only observable scalar state Y_t feeds into next step Y_{t+1} = f_theta(Y_t, u_t); zero auxiliary internal hidden state Z).",
+          "dim_Y": 1,
+          "dim_Z": 0
+        },
+        {
+          "arch_id": "N1_B_rnn_hidden_sink_dimZ4",
+          "description": "Trained RNN (tanh or GRU cell + linear readout to scalar Y_t) with dim_Z = 4 orthogonal internal hidden sink units Z_t evolving alongside Y_t.",
+          "dim_Y": 1,
+          "dim_Z": 4
+        }
+      ],
+      "training_protocol": {
+        "optimizer": "Adam with BPTT through full rollout horizon T",
+        "objectives": [
+          {
+            "obj_id": "step_only",
+            "description": "Train strictly to hold Y_T invariant at baseline setpoint under sustained step disturbance D (maximizing disturbance rejection / C_step_cond)."
+          },
+          {
+            "obj_id": "mem_only",
+            "description": "Train strictly to preserve transient initial kick K at readout Y_T (maximizing C_mem)."
+          },
+          {
+            "obj_id": "joint_multitask_pareto",
+            "description": "Joint multi-task loss L = (1 - lambda) * L_step + lambda * L_mem swept across lambda in [0.0, 0.25, 0.5, 0.75, 1.0]."
+          }
+        ],
+        "seeds_per_condition_min": 5
+      },
+      "evaluation_regimes": [
+        {
+          "regime_id": "same_schedule",
+          "description": "Evaluate C_step_cond (under sustained disturbance D) and C_mem (under transient kick K) on the SAME readout port Y_T and identical rollout schedule; test whether every trained model (both dim_Z=0 and dim_Z=4) obeys the hard shared-port simplex ceiling C_mem + C_step_cond <= m = 3.0 bits."
+        },
+        {
+          "regime_id": "dual_schedule",
+          "description": "Evaluate dual-schedule protocol (T >= 3 steps with separate disturbance/memory reinjection windows matching Div VI Attack 2): test whether dim_Z=4 breaks the same-schedule ceiling by routing D into active hidden sink Z (I(D; Z | Y_dist) > 0) while dim_Z=0 remains strictly trapped on/below the simplex."
+        }
+      ],
+      "required_output_metrics": [
+        "C_mem",
+        "C_step_rej",
+        "I_D_Z_given_Ydist",
+        "C_step_cond",
+        "C_sum_mem_plus_step_cond",
+        "simplex_margin_m_minus_sum",
+        "simplex_violated_bool",
+        "dead_rock_checks"
+      ]
+    },
+    {
+      "exp_id": "EXP_N2",
+      "name": "LAW-2 Full-Symmetry Weight-Shared Tiled NCA vs. Unshared MLP / Heterogeneous RNN",
+      "target_law": "Gate 1 Sharpened LAW-2 (Full structural symmetry R=1 + translation-invariant local wiring forces interior (C_step_cond, C_mem) exclusion unless broken by orthogonal hidden-channel tax Delta_K_chan > 0 or site-heterogeneity tax Delta_K_hetero > 0) + Algorithmic Channel Sandwich (Eigen noisy-copy survival ceiling)",
+      "spatial_domain": {
+        "primary_geometry": "1D periodic ring of length L = 16 with radius-1 local neighborhood (3-site stencil: left, self, right)",
+        "optional_2d_extension": "2D periodic torus grid 6x6 with radius-1 3x3 Moore neighborhood",
+        "observable_port_Y": "Visible channel state across sites (binned to m = 3.0 bits per macro/site readout)"
+      },
+      "architectures_compared": [
+        {
+          "arch_id": "N2_A_tiled_1ch_nca",
+          "symmetry_class": "full_structural_symmetry",
+          "description": "Strict Weight-Shared Tiled 1-Channel NCA: identical small local MLP update applied at every site over radius-1 neighborhood, 1 visible channel per site, 0 hidden channels (Delta_K_hetero = 0, Delta_K_chan = 0).",
+          "n_visible_channels": 1,
+          "n_hidden_channels": 0,
+          "weight_sharing": true
+        },
+        {
+          "arch_id": "N2_B_tiled_multich_nca",
+          "symmetry_class": "translation_invariant_with_channel_tax",
+          "description": "Weight-Shared Multi-Channel NCA: identical local update rule shared across all sites (Delta_K_hetero = 0) with orthogonal hidden intercellular channels swept over C_hidden in [1, 2, 4] (paying Delta_K_chan > 0).",
+          "n_visible_channels": 1,
+          "n_hidden_channels_sweep": [1, 2, 4],
+          "weight_sharing": true
+        },
+        {
+          "arch_id": "N2_C_unshared_per_site_mlp",
+          "symmetry_class": "symmetry_broken_heterogeneous",
+          "description": "Unshared Per-Site MLP / Heterogeneous Spatial RNN: independent site-specific weight matrices at every site i in 0..L-1 (breaking translation symmetry via Delta_K_hetero >> 0).",
+          "n_visible_channels": 1,
+          "n_hidden_channels": 0,
+          "weight_sharing": false
+        }
+      ],
+      "training_and_probing_protocol": {
+        "optimizer": "Adam with BPTT on joint interior coexistence objective (simultaneous sustained disturbance erasure C_step_cond + transient kick memory C_mem on balanced backgrounds)",
+        "interior_coexistence_thresholds": [0.5, 1.0],
+        "eigen_noisy_copy_protocol": {
+          "description": "Starting from trained parameters W_0 for each architecture (N2_A, N2_B, N2_C), apply recursive noisy parameter copying W_{g+1} = W_g + eps_g (Gaussian noise sigma or quantized bit-flip rate mu) across generations g = 0..G and noise levels mu; measure retained functional bits (C_step_cond, C_mem, C_equi) vs unique parameter count / algorithmic description length K_eff.",
+          "tests": "Direct neural test of Algorithmic Channel Sandwich Eigen Ceiling: whether low-K weight-shared NCAs maintain functional fidelity at strictly higher copy-noise rates mu than high-K unshared per-site MLPs."
+        },
+        "seeds_per_architecture_min": 5
+      },
+      "required_output_metrics": [
+        "n_unique_params",
+        "k_eff_lz_bits",
+        "delta_K_chan_bits",
+        "delta_K_hetero_bits",
+        "C_step_cond",
+        "C_mem",
+        "min_C_step_cond_C_mem",
+        "interior_coexistence_ge05_frac",
+        "interior_coexistence_ge10_frac",
+        "eigen_copy_survival_curves",
+        "dead_rock_checks"
+      ]
+    },
+    {
+      "exp_id": "EXP_N3",
+      "name": "LAW-3 1-Edit Quantized Weight-Mutation Behavioral Adjacency on Trained & Random Neural Networks",
+      "target_law": "Gate 1 Surviving LAW-3 (Scale-Free Quantile 1-Edit Behavioral Adjacency Geometry: P3<->P4 enriched active hub + P1 frozen-active chasm, cross-formalism lift correlation vs ECA/KBN/TM, and BPTT stepping-stone trajectory audit)",
+      "quantized_model_family": {
+        "description": "Compact 4-bit uniformly quantized recurrent networks / 1D tiled NCAs whose full parameter vector maps bijectively to a binary bitstring of length B = 4 * n_params.",
+        "weight_bit_width": 4,
+        "one_edit_operator": "Exact single-bit flip (Hamming distance 1) on the quantized weight bitstring."
+      },
+      "ensembles_and_trajectories": [
+        {
+          "ensemble_id": "N3_A_random_4bit_ensemble",
+          "description": "Sample >= 256 random 4-bit quantized networks; evaluate base behavioral phase and >= 8 single-bit-flip neighbors per network (>= 2,048 directed 1-edit mutation edges) to construct the exact empirical transition matrix T_ab and off-diagonal lift matrix L_ab."
+        },
+        {
+          "ensemble_id": "N3_B_bptt_training_trajectories",
+          "description": "Run >= 30 BPTT + Adam training trajectories (using straight-through 4-bit quantization or periodic 4-bit projection from random init to convergence on target tasks); log dynamical phase at every checkpoint epoch to measure stepping-stone phase transitions during gradient descent AND measure the 1-bit flip neighborhood around converged checkpoints."
+        }
+      ],
+      "phase_classification_schemes": {
+        "primary_required": {
+          "scheme_id": "scale_free_quantile",
+          "description": "Div VI validated scale-free quantile calibration (matching V5_Pure_Quantile_60_85) mapping networks into P0_TRIVIAL, P1_FIXED_MEM, P2_PERIODIC, P3_COMPLEX, P4_CHAOTIC using empirical quantiles of activity, sensitivity/Derrida, and memory/complexity order parameters."
+        },
+        "secondary_diagnostic": {
+          "scheme_id": "fixed_threshold",
+          "description": "Gate 1 fixed-threshold phase rules for direct side-by-side comparison with scale_free_quantile."
+        }
+      },
+      "cross_formalism_comparison": {
+        "gate1_reference_path": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate1/gate1_results.json",
+        "metrics": [
+          "phase_counts_P0_to_P4",
+          "transition_matrix_T_ab",
+          "off_diagonal_lift_matrix_L_ab_vs_marginal_null",
+          "partial_r_beyond_1d_gaussian_walk_vs_ECA_KBN_TM",
+          "exact_mantel_p_vs_ECA_KBN_TM",
+          "two_feature_bifurcation_signs_P3P4_and_P1_chasm",
+          "bptt_trajectory_phase_transition_counts",
+          "bptt_direct_P0_P1_to_P3_jump_vs_stepping_stone_rate",
+          "dead_rock_checks"
+        ],
+        "null_permutations_min": 2000
+      }
+    }
+  ]
+}

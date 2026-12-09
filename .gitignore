@@ -1,0 +1,33 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv_modal/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets & local configs
+.env
+.env.*
+*.modal.toml
+.modal.toml
+
+# Third-party raw dataset clone (406 MB; reproduced via pinned git commit 314b2fed)
+cartography/gate4/bio_corpus/bbm_raw/
+
+# Large model checkpoints / scratch caches
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.log
+scratch/

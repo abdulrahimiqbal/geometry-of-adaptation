@@ -1,0 +1,238 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{enumitem}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+
+\title{\textbf{The Geometry of Behavioral Adaptation: Universal 1-Edit Topology, the Local-Latch Memory Trap, and Channel-Regime Fault Tolerance Across Formal, Biological, and Billion-Parameter Neural Substrates}}
+
+\author{Rahim Iqbal\\
+\small Independent Researcher\\
+\small Code, Cryptographic Ledger \& Interactive Deck: \url{https://github.com/abdulrahimiqbal/geometry-of-adaptation}}
+
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Unrelated dynamical systems---cellular automata, gene-regulatory networks, chemical reaction networks, sheared inert matter, living regenerating tissues, and gradient-trained neural networks---repeatedly converge on the same repertoire of adaptive behaviors (static memory, periodic oscillation, active homeostasis, and lesion repair). Explaining this convergence has polarized around two extremes: strong ``Platonic ingression'' (invoking extra-physical structure beyond local information theory) versus flat simplicity bias ($P(b) \sim 2^{-K(b)}$, treating pattern space as an unstructured collection of 0D island sizes).
+
+Here we resolve this stalemate by mapping not just island sizes, but the \emph{navigable 1-edit transition geometry} and \emph{dynamical adaptation barriers} across \textbf{fifteen verified substrates spanning eight alien domains}---1D Elementary Cellular Automata (\texttt{ECA}), Kauffman Boolean Networks (\texttt{KBN}), 3-state Turing Machines (\texttt{TM}), 8-node signed Ising/Threshold networks (\texttt{THRESHOLD\_NET}), pure symbolic $\{S, K, I\}$ Combinators (\texttt{SK}), continuous Mass-Action Chemical Reaction Networks (\texttt{CRN}), \textbf{90 empirically reconstructed peer-reviewed biological regulatory networks} (\texttt{sybila/biodivine-boolean-models}, commit \texttt{314b2fed}), and modern PyTorch neural architectures ranging from BPTT recurrent nets and 2D 16-channel Growing Neural Cellular Automata to multi-head Looped vs.\ Unshared Transformers and \textbf{four distinct open-weight LLM families spanning 124M to 1.54B parameters} (\texttt{gpt2} 124M, \texttt{EleutherAI/pythia-160m} 162M, \texttt{Qwen/Qwen2.5-0.5B} 494M, and \texttt{Qwen/Qwen2.5-1.5B} 1.54B). Every stage was governed by cryptographic pre-registration strictly before execution (\textbf{7/7 commit-verified}; 175 PASS / 25 PARTIAL / 44 FAIL out of 244 zero-goalpost-shift checks), exact \textbf{0.0000-bit} dead-rock sanity checks, an immutable SHA-256 artifact ledger (\textbf{93/93 verified}), and an independent adversarial Red Team that permanently logged \textbf{21 falsified hypotheses} in \texttt{DEAD\_ENDS.jsonl}.
+
+Five cross-substrate laws survive formal machine-checked proof (\texttt{Z3 4.15.4} + analytical proofs) and adversarial falsification, each with explicitly established boundary conditions:
+\begin{enumerate}[leftmargin=1.4em,itemsep=2pt]
+  \item \textbf{Universal 1-Edit Behavioral Topology Beyond 1D Continuity (\texttt{LAW-3}):} Stripping marginal simplicity bias \emph{and} each universe's best-fit 1D diffusion walk reveals a shared 2-feature bifurcation map across continuous Chemistry vs.\ Neural ($r = +0.879$, partial $+0.821, p = 0.0002$), symbolic Combinators vs.\ Neural ($r = +0.772$, partial $+0.665, p = 0.0010$), and 90 real living biological networks vs.\ Chemistry ($r = +0.815$, core-12 $+0.807$) and vs.\ Neural ($r = +0.695$, partial $+0.590, p = 0.0038$), whereas degree- and bias-matched random biological nulls fail completely ($\text{partial } r = -0.081$). Real living biology sits \textbf{96.7\%} (87/90) in calm ordered/periodic regimes and \textbf{0.0\%} (0/90) in chaos.
+  \item \textbf{The Local-Latch Memory Trap, Non-Erasure Scale Amplification, \& Latch-Release Shrink-and-Perturb (\texttt{Theorem G4.1} + Gate 5):} Distributed static memory (\texttt{P1}) creates a proven persistence barrier ($d_{\text{edit}} \ge \lceil m_{\text{latch}}/c_{\text{port}}\rceil$; exact Euler necklace feedback-arc-set barrier $Z_q(2r+1)$ in 1D CAs) collapsing to $d = 1$ under a global master controller. Prospectively confirmed in prime-$L=31$ \texttt{ECA} ($p = 0.0032$), unseen Ising nets ($p = 0.0233$, zero L1-norm confound), latched \texttt{KBN} ($4\times$ drop), BPTT RNNs (96.3\%--99.4\% pure topology, 12/12), and \textbf{four open-weight LLM families (124M $\to$ 1.54B, $N=18$, $2^{18}=262{,}144$ exact sign flips)}: \texttt{MEMORIZED\_P1} loses \textbf{18/18 unanimously} to \texttt{PRETRAINED\_BASE} on \texttt{steps\_to\_80} ($+52.2$, exact floor $p_{2s} = 7.63\times 10^{-6}$), loses \textbf{17/18} to exact layerwise Frobenius norm-matched random offsets ($\|W_l\|_F$ matched $\le 4.87\times 10^{-8}$, $\text{full\_auc } -0.188$, $p_{2s} = 0.000107$; $\text{steps } +57.8, p_{2s} = 0.000031$), loses \textbf{17/18} to exact entry-permuted weights ($p_{2s} = 0.000046$), and passes \textbf{4/4 Leave-One-Model-Out drops at $p_{2s} < 0.01$}. Moving from 124M--162M to 494M--1.54B suppresses catastrophic forgetting (\texttt{P1} recall retention jumps $0.001 \to 0.824, p = 0.000155$) while \textbf{amplifying the dynamic trap $3.83\times$} ($-0.083 \to -0.319, p = 0.000069$); selective Shrink-and-Perturb rescue ($p = 0.000153$) obeys an exact \textbf{latch-release threshold} ($N=23$, Spearman $\rho = +0.545, p = 0.0086$; $+0.231$ when \texttt{P1} drops $< 0.90$ vs.\ $+0.008$ when locked $\ge 0.90$, $p = 0.0023$).
+  \item \textbf{Shared-Port Capacity Simplex \& Hidden-Channel Necessity (\texttt{LAW-1} \& \texttt{LAW-2}):} Single-schedule memory plus conditionally Ashby-gated disturbance erasure obeys $C_{\text{mem}}(Y) + C_{\text{step}}^{\text{cond}}(Y) \le m$ (0 violations). Strictly symmetric 1-channel systems ($\dim_Z = 0$) are excluded from interior coexistence (0\%); hidden channels unlock 100\% coexistence (6.000b dual-schedule BPTT with zero $Z$ supervision; $+13.75$ dB permanent hole-repair gain and $1.882\text{b}$ vs.\ $0.000\text{b}$ gated homeostasis in real 2D 16-ch Growing NCAs).
+  \item \textbf{The 100\% Fault-Tolerance Sign Flip in Deep Transformers (\texttt{Theorem G4.2}):} Depth-tied \texttt{LOOPED\_WIDE} (307K) loses \textbf{0/8} to \texttt{UNSHARED\_6LAYER} (1.80M) under bounded 4-bit flips ($4.26\times$ vs.\ $1.77\times$ coherent drift), yet flips \textbf{100\%} under lethal single-parameter faults---winning \textbf{7/7} on IEEE-754 float32 flips ($3.85\times$, hazard ratio $5.10\times$ matching $5.86\times$ compression) and \textbf{3/3} on $\pm 100$ spikes (up to $12.6\times$).
+  \item \textbf{Local Information Bounds \& Direct \texttt{gpt2} WikiText-2 Collapse:} 0/5 empirical anchor systems break local bounds (89.4\% blind score), and recursive \texttt{gpt2} WikiText-2 training (0 overlap) drifts $36.20 \to 100.52$ PPL ($R^2_{\log} = 0.904$), bounded 67.9\% / 85.7\% by 10\% / 25\% real-data anchors ($p = 0.00020$).
+\end{enumerate}
+\end{abstract}
+
+\section{Introduction: From Metaphysics to Navigable Pattern-Space Geometry}
+Biological morphogenesis, bacterial chemotaxis, synthetic gene switches, sheared non-Brownian bead suspensions, and gradient-trained neural networks repeatedly converge on identical adaptive primitives: bistable memory, exact adaptation, limit-cycle oscillation, and detouring around permanent lesions \cite{levin2024,mordvintsev2020,barkai1997,gardner2000,elowitz2000}. Explaining this cross-substrate universality has polarized around two opposite poles: strong ``Platonic ingression'' \cite{levin2024} (positing non-physical pattern spaces exerting causal influence beyond local physics) versus flat algorithmic simplicity bias \cite{dingle2018} ($P(b) \sim 2^{-K(b)}$, which predicts only 0D island sizes).
+
+Meanwhile, deep continual learning has uncovered an acute practical mystery: neural networks trained sequentially lose plasticity even when capacity remains abundant \cite{dohare2024,lyle2023}, and partial weight pullback (Shrink-and-Perturb \cite{ash2020}) often restores trainability for reasons still debated across weight-norm, dormant-unit, and feature-rank explanations.
+
+Here we ask a unifying question: \emph{Beyond 0D island sizes, does dynamical rule space possess substrate-independent topological laws governing how systems transition between behaviors---and is neural plasticity loss a continuous manifestation of the same distributed local-latch barrier that constrains discrete and biological evolution?}
+
+To prevent confirmation bias, toy-simulator circularity, and post-hoc threshold tuning, we organized Project Cartography into six functionally isolated divisions---\textbf{Div I} (Formal Cartography), \textbf{Div II} (Analytical Proofs \& Z3 SMT \cite{demoura2008}), \textbf{Div III} (Real-Data Empirical Bench), \textbf{Div IV} (Neural \& Cloud GPU Substrates), \textbf{Div V} (Cryptographic Blind Oracle), and \textbf{Div VI} (Adversarial Red Team)---progressing strictly through five falsification gates (total logged cloud GPU spend across Gates 4--5: \textbf{\$5.82}).
+
+\section{Formal Theory (Machine-Checked in Z3 4.15.4 + Analytical Proofs)}
+
+\begin{theorem}[\texttt{LAW-1}: Shared-Port Capacity Simplex, Conditional Ashby Sink \& Dual-Schedule Tax]
+Let $Y \in \{0,1\}^m$ be a shared $m$-bit observable port and $Z$ an internal state space. Define transient-kick memory $C_{\text{mem}}(Y) = I_{\text{adj}}(K; Y_{\text{late}})$ and conditionally Ashby-gated disturbance erasure $C_{\text{step}}^{\text{cond}}(Y) = \min\big(C_{\text{step}}^{\text{rej}}(Y),\, I_{\text{adj}}(D; Z \mid Y_{\text{dist}})\big)$ \cite{ashby1956}.
+\begin{enumerate}[leftmargin=1.4em,itemsep=1pt]
+  \item \textbf{Single-Operator Conservation:} Under any single operator (or memoryless $|Z|=1$), $C_{\text{mem}}(Y) + C_{\text{step}}^{\text{cond}}(Y) \le m$ bits (Z3 \texttt{PROVED\_UNSAT} for $k_1 + k_2 > m$, $m \in \{1..6\}$; exact exhaustive ceiling $3.082408\text{b}$ across all $8^8 = 16{,}777{,}216$ maps on $m=3$, $3.000000\text{b}$ for coordinate-separable maps).
+  \item \textbf{Conditional Requisite Variety:} Achieving $k_2$ bits of active erasure requires $|Z| \ge 2^{k_2}$ internal sink states (\texttt{PROVED\_UNSAT} below). Conditioning on $Y_{\text{dist}}$ eliminates 100\% of passive dead-rock and memory-fanout spoofs (which broke unconditional $I(D; Z)$ in Gate 1).
+  \item \textbf{Dual-Schedule State Tax:} When kicks $K$ and disturbances $D$ arrive on distinct temporal schedules ($T \ge 3$), breaching $m$ is \texttt{PROVED\_UNSAT} at $|Z|=1$ and requires $|Z| \ge 2$ (1.0 internal bit; full $2m$-bit capacity requires $d_Z \ge m$, \texttt{PROVED\_UNSAT} for $|Z| < 2^m$).
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[\texttt{Theorem G4.1} + Gate 5 Extensions: Local-Latch Persistence Barrier, Master Bypass, \& Neural Scale Separation]
+\begin{enumerate}[leftmargin=1.4em,itemsep=1pt]
+  \item \textbf{Distributed Local-Latch Barrier:} If a \texttt{P1} static-memory rule stores fixed-point retention across $m_{\text{latch}}$ disjoint local latches and each 1-edit mutation alters at most $c_{\text{port}}$ latches ($1 \le c_{\text{port}} < m_{\text{latch}}$), escaping all static fixed points requires
+  \[
+    d_{\text{edit}}(f_{P1}, \mathcal{F}_{\text{zero-FP}}) \;\ge\; \left\lceil \frac{m_{\text{latch}}}{c_{\text{port}}} \right\rceil,
+  \]
+  versus exact $d_{\text{edit}} = 1$ from a uniform \texttt{P0} rule (verified in Z3 across 36/36 $(m_{\text{latch}}, c_{\text{port}})$ pairs). For arbitrary $q$-state, radius-$r$ 1D cellular automata over all ring lengths $L \ge 1$, the exact minimum feedback-arc-set escape distance from the identity rule equals Euler's necklace polynomial:
+  \[
+    d_H\!\big(f_{\text{id}}^{(q,r)},\; \mathcal{F}_{\text{zero-FP}}(\forall L)\big) \;=\; Z_q(2r+1) \;=\; \frac{1}{2r+1}\sum_{d \mid (2r+1)} \varphi(d)\, q^{(2r+1)/d} \;\ge\; \frac{q^{2r+1}}{2r+1},
+  \]
+  verified tight in Z3 for $(2,0)\!\to\!2, (2,1)\!\to\!4, (2,2)\!\to\!8, (2,3)\!\to\!20, (3,0)\!\to\!3, (3,1)\!\to\!11$.
+  \item \textbf{Global-Controller Bypass:} Whenever a mutation operator provides a single global master regulator or moving head ($c_{\text{port}} = m_{\text{latch}}$), the barrier collapses identically to $d_{\text{edit}} = 1$.
+  \item \textbf{Continuous Neural Escape Action \& Selective Pullback (Z3 NRA):} For a smooth network locked in a rank-$r$ memorization margin $\gamma_0 > 0$ (\texttt{P1}) versus an exact layerwise Frobenius norm-matched unstructured perturbation (\texttt{RAND}) in hidden width $d \gg r$, structured alignment concentrates antagonistic margin energy as $R^2/r \gg R^2/d$, so increasing width $d$ ($768 \to 896 \to 1536$) strictly amplifies coherent-vs.-isotropic trap separation (\texttt{G5\_T1}, \texttt{PROVED\_UNSAT}). Under Shrink-and-Perturb ($\alpha \in (0,1)$), selective cross-entropy rescue satisfies $\Delta_{\text{SNP}}^{\text{CE}}(m_{P1}; \tfrac{1}{2}) - \Delta_{\text{SNP}}^{\text{CE}}(m_{\text{rand}}; \tfrac{1}{2}) \ge \tfrac{7}{16}(m_{P1} - m_{\text{rand}}) > 0$ (\texttt{G5\_T2b}), amplified by SwiGLU multiplicative contraction ($1 - \alpha^2 = 75\% > 50\%$, \texttt{G5\_T3}) once $\alpha$ crosses the model's latch-release threshold.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[\texttt{LAW-2} \& \texttt{Theorem G4.2}: Full-Symmetry Exclusion \& Fault-Tolerance Channel Crossover]
+\begin{enumerate}[leftmargin=1.4em,itemsep=1pt]
+  \item \textbf{Full-Symmetry Interior Exclusion:} Under identical local rule ($R=1$) \emph{and} translation-invariant local wiring ($d_Z = 0$), simultaneous $(C_{\text{mem}} \ge 1, C_{\text{step}}^{\text{cond}} \ge 1)$ is \texttt{PROVED\_UNSAT} for all $m \in \{2..6\}$; orthogonal hidden channels ($d_Z \ge 1$) unlock the interior (\texttt{WITNESS\_SAT}).
+  \item \textbf{Fault-Tolerance Channel Crossover:} Comparing a depth-$T$ weight-shared model ($K_{\text{tiled}}$) against an unshared $T$-layer model ($K_{\text{unshared}} \approx T K_{\text{tiled}}$): under \emph{lethal single-parameter faults} (Eigen sparse-hazard regime \cite{eigen1971}), whole-system viability $P_{\text{whole}} \approx \exp(-\alpha G \mu K)$ favors weight-sharing exponentially by parameter compression $T$; under \emph{bounded sub-threshold quantization noise} (dense/CLT regime), weight-tying coherently amplifies identical block errors in series ($O(T\|\Delta W\|)$), whereas unshared layers average independent noise incoherently ($O(\sqrt{T}\|\Delta W\|)$), reversing dominance to unshared layers.
+\end{enumerate}
+\end{theorem}
+
+\section{Epistemic Architecture \& Cryptographic Audit Integrity}
+All five gates were enforced in software via \texttt{cartography/oracle/oracle\_bus.py} and can be independently verified via \texttt{python3 verify\_reproducibility.py}:
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+  \item \textbf{Immutable SHA-256 Ledger:} \textbf{93/93} artifacts verified (\texttt{failed = 0}).
+  \item \textbf{Cryptographic Pre-Registration Causality:} \textbf{7/7} prediction bundles commit-verified strictly prior to experiment execution (\textbf{175 PASS}, 25 PARTIAL, 44 FAIL across 244 zero-goalpost-shift checks: 71.7\% strict PASS, 82.0\% pass+partial).
+  \item \textbf{Zero Dead-Rock Leaks:} Exact \textbf{0.0000-bit} max leak across all dead-rock and adversarial spoof controls in Gates 1--5.
+  \item \textbf{Open-Source Provenance:} \texttt{sybila/biodivine-boolean-models} \cite{pastva2023} (\texttt{commit 314b2fed}, 90 \texttt{.bnet} files SHA-256 hashed), HuggingFace \texttt{gpt2} \cite{radford2019}, \texttt{EleutherAI/pythia-160m} \cite{biderman2023}, \texttt{Qwen/Qwen2.5-0.5B}, \texttt{Qwen/Qwen2.5-1.5B} \cite{qwen2024}, and \texttt{Salesforce/wikitext} (\texttt{wikitext-2-raw-v1}, 0 train/test overlap).
+\end{itemize}
+
+\section{Cross-Substrate Empirical Results}
+
+\subsection{Universal 1-Edit Behavioral Topology Across Eight Substrates (\texttt{LAW-3})}
+Across \texttt{ECA}, \texttt{KBN}, \texttt{TM}, 4-bit quantized neural nets (\texttt{NEURAL}), pure symbolic $\{S,K,I\}$ combinators (\texttt{SK}), continuous 4-species chemical ODEs (\texttt{CRN}), and \textbf{90 real published biological regulatory networks (\texttt{BIO})}, the scale-free \texttt{V5} 20-entry off-diagonal null-calibrated lift matrix $L_{ab} = \log_2((T_{ab}+0.01)/(\pi_b+0.01))$ exhibits strong cross-substrate alignment even after regressing out each universe's best-fit 1D clipped Gaussian diffusion walk (Table~\ref{tab:law3}).
+
+\begin{table}[h]
+\centering
+\small
+\caption{Cross-substrate alignment on the scale-free \texttt{V5} off-diagonal 1-edit log-lift matrix $L_{ab}$ before and after stripping best-fit 1D diffusion walks. Degree- and bias-matched random biological nulls fail completely.}
+\label{tab:law3}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Substrate Pair (\texttt{V5} Off-Diagonal $L_{ab}$)} & \textbf{Raw 20-Off $r$} & \textbf{Exact Mantel $p$} & \textbf{Beyond-1D Partial $r$ ($p$)} & \textbf{$\{P1..P4\}$ Core-12 $r$} \\
+\midrule
+\textbf{\texttt{MASS\_ACTION\_CRN} vs.\ \texttt{NEURAL}} & \textbf{$+0.879$} & \textbf{$0.0083$} & \textbf{$+0.821$} ($0.0002$) & \textbf{$+0.766$} ($0.0417$) \\
+\textbf{\texttt{REAL BIO (90 .bnet)} vs.\ \texttt{CRN}} & \textbf{$+0.815$} & --- & \textbf{$+0.701$} (core-12, $0.0036$) & \textbf{$+0.807$} \\
+\texttt{ECA} vs.\ \texttt{TM} (Gate 1) & $+0.808$ & $0.0083$ & $+0.608$ ($0.0025$) & --- \\
+\texttt{KBN} vs.\ \texttt{TM} (Gate 1) & $+0.804$ & $0.0167$ & $+0.723$ ($0.0005$) & --- \\
+\texttt{NEURAL} vs.\ \texttt{KBN} (Gate 2) & $+0.792$ & $0.0083$ & $+0.702$ ($0.0004$) & --- \\
+\textbf{\texttt{SK\_COMBINATORS} vs.\ \texttt{NEURAL}} & \textbf{$+0.772$} & \textbf{$0.0167$} & \textbf{$+0.665$} ($0.0010$) & $+0.590$ \\
+\texttt{NEURAL} vs.\ \texttt{TM} (Gate 2) & $+0.732$ & $0.0333$ & $+0.587$ ($0.0050$) & --- \\
+\textbf{\texttt{REAL BIO (90 .bnet)} vs.\ \texttt{NEURAL}} & \textbf{$+0.695$} & \textbf{$0.0083$} & \textbf{$+0.590$} ($0.0038$) & --- \\
+\texttt{REAL BIO (90 .bnet)} vs.\ \texttt{KBN} & $+0.642$ & $0.0083$ & $+0.518$ ($0.0068$) & --- \\
+\texttt{NEURAL} vs.\ \texttt{ECA\_V5} & $+0.415$ & $0.0833$ & $+0.165$ (n.s.) & \textbf{$+0.876$} ($0.0417$) \\
+\midrule
+\textbf{\texttt{BIO\_NULL} (Matched Random) vs.\ \texttt{NEURAL}} & $+0.283$ & n.s. & \textbf{$-0.081$} ($0.636$, \textbf{FAIL}) & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Real evolved biological networks strongly reject chaos: \textbf{87/90 (96.7\%)} lie in calm ordered/periodic regimes (\texttt{P0+P1+P2}) and \textbf{0/90 (0.0\%)} in \texttt{P4\_CHAOTIC}, reinforcing our falsification of naive edge-of-chaos agency (\texttt{Target 3 KILL}, 0/6 estimators collapse; 15/15 converged BPTT controllers remain in low-complexity regimes). \emph{Honest caveats:} \texttt{SK vs.\ CRN} drops to non-significant $+0.314$ on core-12, and \texttt{P0} isolation differs between 8-bit \texttt{ECA} and higher-dimensional universes.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{../cartography/figures/fig1_universal_adjacency}
+\caption{\textbf{Universal 1-Edit Behavioral Adjacency Across Alien Formalisms and 90 Real Biological Gene Networks.} (A) Raw vs.\ beyond-1D-walk partial correlation across 8 cross-substrate pairs versus the failed degree/bias-matched biological null ($-0.081$). (B) Empirical regime distribution of 90 peer-reviewed biological GRNs (96.7\% calm \texttt{P0--P2}, 0.0\% chaotic) versus matched random nulls.}
+\label{fig:universal}
+\end{figure}
+
+\subsection{The Local-Latch Memory Trap From Z3 to Billion-Parameter Open-Weight LLMs}
+
+\paragraph{Discrete Universes, Real Biology, \& Small BPTT RNNs.}
+Prospectively tested across four discrete domains and recurrent nets:
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt]
+  \item \textbf{Prime-$L=31$ \texttt{ECA} (120/arm):} \texttt{P0} 93.3\% (8.0 steps) vs.\ \texttt{P1} 80.8\% (12.8 steps, $p = 0.0032 / 0.0001$); forced \texttt{P1\_RESET} rescues to \textbf{90.8\%} ($p = 0.0145$).
+  \item \textbf{Unseen Ising \texttt{THRESHOLD\_NET} (64/arm):} \texttt{P0} 28.1\% vs.\ \texttt{P1} 12.5\% ($p = 0.0233$; 3.0b Identity \textbf{4.2\%}, $p = 0.0107$) with \textbf{zero L1-norm confound} ($27.52$ vs.\ $27.78, p = 0.699$; norm-stratified OR $2.81$ and $2.44$).
+  \item \textbf{Exact Boundary Conditions:} Latched \texttt{KBN} (3.0b ID) collapses $4\times$ ($48.4\% \to 12.5\%, p = 0.0015$), whereas global-head \texttt{TM} (min 1-edit $C_{\text{mem}} = 0.000\text{b}$) completely bypasses the trap ($50.0\%$ vs.\ $48.4\%$). Published living biological circuits avoid deep lock-in ($\max = 1.125\text{b}$; no shallow hit-rate trap), yet \textbf{93.3\%} of escaping biological switches still erase $\ge 50\%$ memory versus $50.1\%$ accepted-edit neutral drift ($p = 0.00051$).
+  \item \textbf{BPTT RNNs ($N=12$, $\|W\|=5.10$):} \texttt{INIT\_P0} 31.7 epochs, exact layerwise norm-matched \texttt{INIT\_RAND\_HIGHNORM} 32.5 epochs ($+0.6\%$), exact entry-shuffled \texttt{INIT\_P1\_PERM} 36.7 epochs ($+3.7\%$), versus \textbf{\texttt{INIT\_P1} 166.7 epochs} (\textbf{12/12}, $p = 0.00024$, \textbf{96.3\%--99.4\% pure topology}); AdamW selectively rescues \texttt{INIT\_P1} by $-70.0$ ep vs.\ $-1.7/+3.3$ ep on controls ($p = 0.0038$).
+\end{itemize}
+
+\paragraph{Four Open-Weight LLM Families (124M $\to$ 1.54B; Exact $2^{18} = 262{,}144$ Sign Flips).}
+Across four distinct model architectures and tokenizers, every layerwise Frobenius norm control verified $\le 7.33\times 10^{-5}$ on $\|\Delta_l\|_F$ and $\le 4.87\times 10^{-8}$ on $\|W_l\|_F$ (\texttt{PERM} exact pre-addition $\le 2.90\times 10^{-16}$), with tied \texttt{embed\_tokens}/\texttt{lm\_head} deduplicated cleanly on Qwen2.5 (Table~\ref{tab:llm}).
+
+\begin{table}[h]
+\centering
+\scriptsize
+\caption{Open-weight LLM Local-Latch Memory Trap across four families (124M--1.54B) on \texttt{D13\_STATE}. Grand Meta-Test ($N=18$, 262,144 exact sign flips) passes 4/4 Leave-One-Model-Out drops at $p_{2s} < 0.01$.}
+\label{tab:llm}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+\textbf{LLM Family} & \textbf{Params} & \textbf{$N$} & \textbf{BASE} & \textbf{RAND} & \textbf{PERM} & \textbf{P1 (Trap)} & \textbf{P1\_SNP} & \textbf{RAND\_SNP} & \textbf{P1 Rec @P2$\ge$.8} \\
+\midrule
+\texttt{gpt2} (\texttt{G4-RT1}; 11/11 across 3 LRs) & 124M & 5 & 0.560 & 0.572 & 0.565$^*$ & \textbf{0.479} & \textbf{0.558} & 0.572 & 0.000 \\
+\texttt{pythia-160m} (\texttt{G5-3}, $T=320$) & 162M & 5 & 0.414 & 0.440 & 0.424 & \textbf{0.367} & \textbf{0.516} & 0.386 & 0.003 \\
+\texttt{Qwen2.5-0.5B} (\texttt{G5-1A}, RoPE/SwiGLU) & 494M & 5 & 0.733 & 0.751 & 0.752 & \textbf{0.445} & 0.472 & 0.754 & \textbf{0.920} \\
+\texttt{Qwen2.5-1.5B} (\texttt{G5-2}, A100-80GB) & 1.54B & 3 & 0.730 & 0.790 & 0.785 & \textbf{0.450} & \textbf{0.675} & 0.792 & \textbf{0.582} \\
+\midrule
+\multicolumn{10}{l}{\textbf{Grand 4-Family Meta-Test ($N=18$, 262,144 flips):} \texttt{P1<BASE}: \textbf{18/18} \texttt{st80} ($p=7.63\times 10^{-6}$), \texttt{fAUC} $-0.162$ ($p=1.6\times 10^{-4}$);} \\
+\multicolumn{10}{l}{\texttt{P1<RAND}: \textbf{17/18} \texttt{fAUC} $-0.188$ ($p=1.07\times 10^{-4}$), \texttt{st80} $+57.8$ ($p=3.1\times 10^{-5}$); \texttt{P1<PERM}: \textbf{17/18} ($p=4.58\times 10^{-5}$); \textbf{LOMO 4/4 $< 0.01$}.} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{../cartography/figures/fig2_llm_memory_trap_scaleup}
+\caption{\textbf{The Local-Latch Memory Trap Across Four Open-Weight LLM Families (124M $\to$ 1.54B).} (A) Full learning AUC across all 4 families vs.\ untouched, norm-matched random, and permuted controls. (B) Dual scale discovery: 0.5B--1.54B models suppress catastrophic forgetting (58\%--92\% \texttt{P1} retention) while amplifying the dynamic trap $3.83\times$. (C) Shrink-and-Perturb latch-release threshold across $N=23$ seeds ($\rho = +0.545, p = 0.0086$).}
+\label{fig:llm}
+\end{figure}
+
+Three key mechanistic findings emerge at scale:
+\begin{enumerate}[leftmargin=1.4em,itemsep=2pt]
+  \item \textbf{Cross-Task Generality \& Contained Confound:} On a brand-new non-modular dynamic task (\texttt{INCONTEXT\_VARBIND}, 0 overlap across 43,680 states, \texttt{Qwen2.5-0.5B}), \texttt{P1} lost 5/5 to \texttt{PERM} on \texttt{early\_auc} ($-0.111, p=0.031$), 4/5 to \texttt{BASE}, and directionally to \texttt{RAND} ($-0.079$, standalone n.s.\ $p=0.156$, logged in \texttt{DEAD\_ENDS}); the strictly prospective Gate-5-only multi-task pool ($N=18$, zero Gate 4 data) passes \texttt{P1 < RAND} at $p_{2s} = 0.00061$ and \texttt{P1 < PERM} at $p_{2s} = 0.00018$. Although isotropic random offsets slightly speed early learning on Qwen (accounting for 13.6\% of \texttt{P1 vs.\ RAND} full AUC), \textbf{86.4\%} is pure \texttt{MEMORIZED\_P1 < PRETRAINED\_BASE} (18/18 unanimous on \texttt{steps\_to\_80}, $p_{2s} = 7.63\times 10^{-6}$).
+  \item \textbf{Overparameterized Non-Erasure Trap (124M $\to$ 1.54B):} Scaling from 124--162M to 494M--1.54B flips \texttt{P1} recall retention from $0.001$ to $0.824$ (exact $p_{2s} = 0.000155$, MW AUC $= 1.000$) while \textbf{amplifying the \texttt{P1} dynamic trap $3.83\times$} ($-0.083 \to -0.319$, exact $p_{2s} = 0.000069$)---demonstrating that severe plasticity loss does not require catastrophic forgetting.
+  \item \textbf{Shrink-and-Perturb Latch-Release Threshold ($N=23$):} Selective SNP rescue (\texttt{early\_auc} $p_{2s} = 0.000153$, \texttt{full\_auc} $p_{2s} = 0.000603$, LOMO 4/4 $< 0.01$) correlates with initial \texttt{P1} latch drop at Spearman $\rho = +0.545$ ($p_{2s} = 0.0086$): seeds where $\alpha=0.5$ broke \texttt{P1} below $0.90$ ($n=7$) gained \textbf{$+0.231$} selective full AUC vs.\ \textbf{$+0.008$} when \texttt{P1} remained locked $\ge 0.90$ ($n=16$, exact $p_{2s} = 0.0023$).
+\end{enumerate}
+
+\subsection{Orthogonal Hidden Channels \& The 100\% Fault-Tolerance Sign Flip}
+\paragraph{Shared-Port Simplex \& Real 2D 16-Channel Growing NCA.}
+In BPTT (\texttt{EXP\_N1}, 15/15 PASS), $\dim_Z = 0$ scores exact $0.000\text{b}$ active erasure, while $\dim_Z = 4$ strictly obeys $\le 3.000\text{b}$ under \texttt{same\_schedule} (0/45 breaches, Pareto $\rho = -1.000$) yet spontaneously discovers $6.000\text{b}$ dual-schedule separation via conditional Ashby absorption ($2.94$--$3.00\text{b}$, zero supervision on $Z$). In a real 2D 16-channel Mordvintsev Growing NCA ($40\times 40$ Gecko, $N=5$), deleting the 12 hidden channels collapses permanent $10\times 10$ hole repair from \textbf{23.69 dB / 0.922 IoU} to \textbf{9.93 dB / 0.419 IoU} ($-13.75$ dB, $p = 0.031$) and drops gated $C_{\text{step}}^{\text{cond}}$ from \textbf{1.882 $\pm$ 0.326 bits} (99.7\% visible MSE rejection) to exact \textbf{0.000 bits} (Fig.~\ref{fig:nca}).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{../cartography/figures/fig3_hidden_channel_nca_simplex}
+\caption{\textbf{Shared-Port Capacity Simplex, Dual-Schedule State Tax, and 2D 16-Channel Growing NCA.} Deleting hidden channels collapses permanent hole repair by $-13.75$ dB and active Ashby homeostasis from $1.882$ bits to exact $0.000$ bits.}
+\label{fig:nca}
+\end{figure}
+
+\paragraph{100\% Fault-Tolerance Sign Flip in Deep Transformers (\texttt{G4-RT2}).}
+Comparing depth-tied \texttt{LOOPED\_WIDE} (307K params, 6 passes, $d_{\text{model}}=96$) against \texttt{UNSHARED\_6LAYER} (1.80M params, $5.86\times$ param ratio):
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt]
+  \item \textbf{Bounded 4-Bit Flips ($\mu \in [10^{-6}, 2\times 10^{-3}]$ + fixed $k \in \{1,10,100\}$):} \texttt{LOOPED\_WIDE} loses \textbf{0/8} and \textbf{0/3} due to coherent series drift amplification ($4.26\times$ vs.\ $1.77\times$).
+  \item \textbf{Lethal Single-Parameter Faults (100\% Sign Flip):} \texttt{LOOPED\_WIDE} wins \textbf{7/7} on IEEE-754 float32 bit-flips ($0.720$ vs.\ $0.187 = \mathbf{3.85\times}$ at $10^{-6}$; empirical hazard ratio $5.10\times$ matching $5.86\times$ parameter compression) and \textbf{3/3} on finite $\pm 100$ weight spikes ($0.374$ vs.\ $0.030 = \mathbf{12.6\times}$ at $3\times 10^{-6}$; Fig.~\ref{fig:fault}).
+\end{itemize}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{../cartography/figures/fig4_fault_tolerance_signflip}
+\caption{\textbf{The 100\% Fault-Tolerance Sign Flip Between Bounded 4-Bit Noise and Lethal Single-Parameter Faults in Deep Transformers.} Unshared layers win 8/8 under bounded 4-bit noise; looped weight-sharing flips to 10/10 dominance (up to $12.6\times$) under lethal single-weight faults.}
+\label{fig:fault}
+\end{figure}
+
+\subsection{Real-Data Bell Test (0/5 Violations) \& Direct \texttt{gpt2} WikiText-2 Collapse}
+Across 5 empirical anchor systems (Planaria $R^2=0.9977$, \emph{E.\ coli} chemotaxis 9/9, Toggle vs.\ Repressilator, sheared non-Brownian hard disks, and Growing NCA / collapse \cite{shumailov2024}), \textbf{0/5} violate local bounds (42/47 = 89.4\% blind PASS). Directly fine-tuning \texttt{gpt2} recursively on real WikiText-2 (0 train/test overlap, $N=3$) causes monotonic perplexity drift $36.20 \to 50.54 \to 68.74 \to 81.64 \to 93.89 \to 100.52$ ($2.776\times$, $R^2_{\log} = 0.904$), cut \textbf{67.9\%} by 10\% real-data anchors ($56.86, p = 0.00020$) and \textbf{85.7\%} by 25\% anchors ($45.41, p = 0.00027$; Fig.~\ref{fig:collapse}).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{../cartography/figures/fig5_wikitext_collapse_and_epistemics}
+\caption{\textbf{Direct Open-Weight \texttt{gpt2} WikiText-2 Recursive Collapse and Full Project Cartography Epistemic Dashboard.} 10\%--25\% real-data anchors cut collapse drift 67.9\%--85.7\% ($p=0.00020$).}
+\label{fig:collapse}
+\end{figure}
+
+\section{Complete Transparent Negative Results: All 21 Killed Hypotheses}
+Every falsified hypothesis is immutably logged in \texttt{cartography/oracle/DEAD\_ENDS.jsonl}:
+\begin{itemize}[leftmargin=1.4em,itemsep=1pt]
+  \item \textbf{Gate 1 (5 kills):} (1) Continuous depth--agency edge-of-chaos scaling (0/6 estimators); (2) universal $|Z|_{\min}=3$ dual-schedule tax (Z3 \texttt{WITNESS\_SAT} at $|Z|=2, m=2$); (3) truth-table-only \texttt{LAW-2} without wiring symmetry; (4) unconditional $I(D; Z)$ Ashby gating; (5) fixed-threshold universal non-1D partial $r$.
+  \item \textbf{Gate 2 (4 kills):} (6) Unconditional tiled-vs.-unshared Eigen dominance on local mean-window metrics; (7) full $5\times 5$ \texttt{NEURAL--ECA} non-1D partial $r$; (8) ``all \texttt{P3/P4} BPTT excursions pass via \texttt{P2}''; (9) easy $\dim_Z=0$ unshared spatial coexistence in \texttt{N2\_C}.
+  \item \textbf{Gate 3 (5 kills):} (10) Universal shallow natural \texttt{P0 > P1} \& linear within-\texttt{P1} slope; (11) universal discrete \texttt{P1\_RESET} rescue; (12) universal $\le 0.85$ grokking norm-overshoot dip; (13) spontaneous per-neuron $I(D; Z_j \mid Y)$ surgical double dissociation (beaten by zero-label $\|W_{\text{out}}\|$); (14) literal \texttt{P0\_TRIVIAL} detour \& total-step neutral-drift excess.
+  \item \textbf{Gate 4 (4 kills):} (15) Shallow bio/CRN raw \texttt{P0 > P1} hit-rate penalty; (16) unswitched active-adapter LoRA joint bypass on a frozen shared head; (17) direct anchored weight-decay rescue on \texttt{gpt2}/\texttt{pythia-160m}; (18) bounded 4-bit \texttt{LOOPED > UNSHARED} dominance (0/8).
+  \item \textbf{Gate 5 (3 kills):} (19) Universal $\ge 50\%$ catastrophic \texttt{P1} erasure required for escape at 0.5B--1.54B scale; (20) fixed $\alpha=0.5$ Shrink-and-Perturb universal rescue without latch release; (21) standalone $N=5$ \texttt{INCONTEXT\_VARBIND} significance vs.\ \texttt{RAND} ($p=0.156$, passing only vs.\ \texttt{PERM} 5/5 $p=0.031$ and in pooled multi-task tests).
+\end{itemize}
+
+\section{Conclusion \& Turnkey Wet-Lab Next Step}
+Together, these results replace mystical Platonism and flat simplicity bias with \textbf{Pattern-Space Geometry}: a measurable, substrate-independent landscape of memory traps, hidden-channel rules, and fault-tolerance crossovers governing pure math, living gene networks, and billion-parameter AI alike. Our turnkey pre-registered wet-lab protocol (\texttt{cartography/reports/wetlab\_preregistered\_protocol.md}) specifies a 4-strain \emph{E.\ coli} directed-evolution test pitting distributed Local-Latch toggles against a Global Master-Regulator bypass.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

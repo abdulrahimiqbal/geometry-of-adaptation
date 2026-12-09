@@ -1,0 +1,205 @@
+{
+  "anchor_to_sys": {
+    "ANCHOR_1": "SYS_03",
+    "ANCHOR_2": "SYS_04",
+    "ANCHOR_3": "SYS_01",
+    "ANCHOR_4": "SYS_05",
+    "ANCHOR_5": "SYS_02"
+  },
+  "banned_tokens_audited": [
+    "planaria",
+    "dugesia",
+    "octanol",
+    "levin",
+    "durant",
+    "oviedo",
+    "bioelectric",
+    "gap_junction",
+    "chemotaxis",
+    "coli",
+    "cher",
+    "cheb",
+    "alon",
+    "yi",
+    "lazova",
+    "aspartate",
+    "measp",
+    "methylation",
+    "tumbling",
+    "toggle",
+    "repressilator",
+    "gardner",
+    "elowitz",
+    "iptg",
+    "laci",
+    "tetr",
+    "gfp",
+    "ptak",
+    "pike",
+    "keim",
+    "paulsen",
+    "nagel",
+    "suspension",
+    "shear",
+    "strain",
+    "mordvintsev",
+    "shumailov",
+    "opt-125m",
+    "wikitext",
+    "sobel",
+    "perplexity",
+    "nca",
+    "llm",
+    "127",
+    "160",
+    "0.98",
+    "25%",
+    "72%",
+    "34",
+    "53",
+    "37"
+  ],
+  "banned_tokens_count": 51,
+  "blind_packet_obj_sha256": "d26c23aa39943ce6d8c6d4a2610c7032e1875548979d22b873524767fc6df7de",
+  "blind_packet_path": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate2/blind_anchor_packet.json",
+  "blind_packet_sha256": "d335387588d4e5bb74dfa2b1e445447066a91076bbcaf1707313613501df2a19",
+  "blinding_protocol": "ZERO_LEAK_DERANGEMENT_v1",
+  "confidential": "DIV_V_BLIND_ORACLE_ONLY__DO_NOT_EXPOSE_TO_DIV_II_BEFORE_PREREGISTRATION",
+  "created_utc": "2026-12-02T09:54:48Z",
+  "firewall_passed": true,
+  "gate": 2,
+  "leak_hits": [],
+  "manifest_path": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate2/verified_anchor_manifest.json",
+  "manifest_sha256": "4adcfb633eb96856efd06cd09484e3f44acaacf85ebd069718d9998192af6e20",
+  "permutation_is_derangement": true,
+  "sys_to_anchor": {
+    "SYS_01": "ANCHOR_3",
+    "SYS_02": "ANCHOR_5",
+    "SYS_03": "ANCHOR_1",
+    "SYS_04": "ANCHOR_2",
+    "SYS_05": "ANCHOR_4"
+  },
+  "systems": {
+    "SYS_01": {
+      "anchor_id": "ANCHOR_3",
+      "citations": [
+        "Gardner, T. S., Cantor, C. R., & Collins, J. J. (2000). Construction of a genetic toggle switch in Escherichia coli. Nature, 403, 339-342.",
+        "Elowitz, M. B., & Leibler, S. (2000). A synthetic oscillatory network of transcriptional regulators. Nature, 403, 335-338."
+      ],
+      "cond_ids": [
+        "COND_01",
+        "COND_02",
+        "COND_03"
+      ],
+      "system_name": "Synthetic Genetic Toggle Switch vs. Repressilator (E. coli)",
+      "verified_published_observations": {
+        "repressilator_behavior": "Sustained periodic single-cell GFP oscillations slower than host cell division cycle",
+        "repressilator_oscillating_cell_fraction_min_pct": 40.0,
+        "repressilator_period_min_mean": 160.0,
+        "repressilator_period_min_sd": 40.0,
+        "toggle_IPTG_induction_mM": 2.0,
+        "toggle_behavior": "Bistable molecular memory with robust hysteresis and quasi-discontinuous bifurcation threshold (bimodal cell population near threshold)"
+      }
+    },
+    "SYS_02": {
+      "anchor_id": "ANCHOR_5",
+      "citations": [
+        "Mordvintsev, A., Randazzo, E., Niklasson, E., & Levin, M. (2020). Growing Neural Cellular Automata. Distill, 5(2), e23.",
+        "Shumailov, I., Shumaylov, Z., Zhao, Y., Papernot, N., Anderson, R., & Gal, Y. (2024). AI models collapse when trained on recursively generated data. Nature, 631, 755-759."
+      ],
+      "cond_ids": [
+        "COND_04",
+        "COND_05"
+      ],
+      "system_name": "Growing Neural Cellular Automata & Recursive LLM Model Collapse",
+      "verified_published_observations": {
+        "LLM_gen0_baseline_perplexity": 34.0,
+        "LLM_gen9_100pct_synthetic_perplexity_approx": 53.0,
+        "LLM_gen9_10pct_real_data_anchor_perplexity_approx": 37.0,
+        "LLM_model": "OPT-125m fine-tuned on WikiText-2",
+        "NCA_behavior": "Grows and regenerates complex 2D target morphologies after large permanent hole damage via shared local update rule",
+        "NCA_channels_per_cell": 16,
+        "NCA_perception": "local 3x3 Sobel + identity filters",
+        "NCA_shared_parameters_approx": 8000
+      }
+    },
+    "SYS_03": {
+      "anchor_id": "ANCHOR_1",
+      "citations": [
+        "Durant, F., Morokuma, J., Fields, C., Williams, K., Adams, D. S., & Levin, M. (2017). Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients. Biophysical Journal, 112(10), 2231-2243.",
+        "Oviedo, N. J., Morokuma, J., Walentek, P., Kema, I. P., Gu, M. B., Ahn, J. M., Hwang, J. S., Gojobori, T., & Levin, M. (2010). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Developmental Biology, 339(1), 188-199."
+      ],
+      "cond_ids": [
+        "COND_06",
+        "COND_07"
+      ],
+      "system_name": "Planarian Bioelectric Gap-Junction Regeneration (Dugesia japonica)",
+      "verified_published_observations": {
+        "drug_concentration_uM": 127.0,
+        "drug_name": "1-octanol (gap-junction blocker)",
+        "exposure_duration_hours": 72.0,
+        "initial_post_treatment_2H_pct": 25.0,
+        "initial_post_treatment_cryptic_1H_pct": 72.0,
+        "initial_post_treatment_other_anomaly_pct": 3.0,
+        "plain_water_recut_persistence": "Both 2H worms and morphologically normal cryptic 1H worms retain persistent altered regenerative propensity across subsequent plain-water amputations without genetic mutation (cryptic 1H continues stochastically yielding 2H; 2H yields 2H)."
+      }
+    },
+    "SYS_04": {
+      "anchor_id": "ANCHOR_2",
+      "citations": [
+        "Alon, U., Surette, M. G., Barkai, N., & Leibler, S. (1999). Robustness in bacterial chemotaxis. Nature, 397(6715), 168-171.",
+        "Yi, T.-M., Huang, Y., Simon, M. I., & Doyle, J. (2000). Robust perfect adaptation in bacterial chemotaxis through integral feedback control. PNAS, 97(9), 4649-4653.",
+        "Lazova, M. D., Ahmed, T., Bellomo, D., Stocker, R., & Shimizu, T. S. (2011). Response rescaling in bacterial chemotaxis. PNAS, 108(33), 13870-13875."
+      ],
+      "cond_ids": [
+        "COND_08",
+        "COND_09"
+      ],
+      "system_name": "E. coli Chemotaxis Integral Feedback & Fold-Change Detection",
+      "verified_published_observations": {
+        "CheR_expression_fold_tested_max": 6.0,
+        "CheR_expression_fold_tested_min": 0.4,
+        "CheR_plasmid_induction_range_fold": 100.0,
+        "FCD_MeAsp_tested_max_mM": 10.3,
+        "FCD_MeAsp_tested_min_mM": 0.005,
+        "FCD_no_FCD_upper_mM": 0.018,
+        "FCD_regime1_mM": [
+          0.018,
+          0.23
+        ],
+        "FCD_regime2_mM": [
+          0.82,
+          10.3
+        ],
+        "adaptation_time_min_high_CheR_approx": 1.0,
+        "adaptation_time_min_low_CheR_mean": 23.0,
+        "adaptation_time_min_low_CheR_sd": 2.0,
+        "steady_state_tumbling_variation_fold": 3.0,
+        "step_stimulus_mM_L_aspartate": 1.0,
+        "wildtype_adaptation_precision_mean": 0.98,
+        "wildtype_adaptation_precision_sd": 0.05
+      }
+    },
+    "SYS_05": {
+      "anchor_id": "ANCHOR_4",
+      "citations": [
+        "Keim, N. C., Paulsen, J. D., & Nagel, S. R. (2013). Multiple transient memories in sheared suspensions: Robustness, structure, and routes to plasticity. Physical Review E, 88(3), 032306.",
+        "Paulsen, J. D., Keim, N. C., & Nagel, S. R. (2014). Multiple Transient Memories in Experiments on Sheared Non-Brownian Suspensions. Physical Review Letters, 113(6), 068301."
+      ],
+      "cond_ids": [
+        "COND_10",
+        "COND_11"
+      ],
+      "system_name": "Cyclically Sheared Non-Brownian Particle Suspensions (Inert Soft Matter)",
+      "verified_published_observations": {
+        "multi_memory_transient_behavior": "Alternating strain amplitudes create multiple transient memories during approach to steady state, which vanish upon prolonged noiseless training at the largest amplitude",
+        "noise_restoration_outcome": "Controlled noise restores plasticity and allows multiple strain-amplitude memories to coexist indefinitely",
+        "noiseless_single_amplitude_outcome": "Self-organizes into reversible steady state storing memory of largest training strain amplitude gamma; a subsequent larger strain overwrites/erases smaller memories",
+        "particle_volume_fraction_range": [
+          0.35,
+          0.4
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "packet_version": "1.0",
+  "gate": 2,
+  "blinding_protocol": "ZERO_LEAK_DERANGEMENT_v1",
+  "instructions_for_div2": [
+    "This packet contains 5 strictly anonymized empirical dynamical systems (SYS_01..SYS_05) in permuted order.",
+    "All source titles, authors, citations, domain terminology, and empirical outcomes have been stripped.",
+    "Emit quantitative, falsifiable blind predictions strictly from Gate 1 surviving laws (LAW-1 Shared-Port Capacity Simplex & Dual-Schedule State Tax |Z|>=2 with conditional Ashby sink I(D;Z|Y_dist); Sharpened LAW-2 Full-Symmetry Interior Exclusion & Channel/Heterogeneity Bit-Tax; Surviving LAW-3 Scale-Free Quantile Behavioral Adjacency & P1-chasm/P3<->P4 bifurcation; plus Algorithmic Channel Sandwich & Dimensional Percolation Bounds).",
+    "Pre-register your full prediction JSON in cartography/oracle/preregistrations.jsonl via oracle_bus.preregister_prediction BEFORE any unblinding or scoring occurs.",
+    "Do NOT speculate about or name candidate real-world papers, authors, or source domain entities; any recalled identity token trips Div V's Recall-Flag audit."
+  ],
+  "prediction_schema_required_per_system": {
+    "sys_id": "SYS_01..SYS_05",
+    "simplex_obeyed_bool": "boolean: whether shared-port observable Y obeys C_mem + C_step_cond <= m under same-schedule perturbations",
+    "expected_regime_on_Cmem_vs_Cstep": "categorical regime + quantitative [min, max] bit intervals for C_mem and C_step_cond on observable port Y",
+    "phase_classification": "predicted Gate 1 phase(s) in {P0_TRIVIAL, P1_FIXED_MEM, P2_PERIODIC, P3_COMPLEX, P4_CHAOTIC} per variant",
+    "1edit_cliff_prediction": "predicted structural-edit behavior (smooth_invariance, sharp_phase_cliff, or preserved_within_phase_chasm_across_parity) with quantitative rationale",
+    "percolation_or_copy_cliff_direction": "predicted directional response under lattice edge attenuation, spatial cutout, recursive lossy re-estimation, or stochastic noise (or not_applicable)",
+    "hidden_sink_Z_requirement": "boolean + minimum state-space/channel bit-tax required on internal state Z (|Z|>=2 / Delta_K > 0 vs memoryless dim_Z=0)",
+    "bell_test_violation_expected": "boolean: whether empirical data is predicted to violate LAW-1, Sharpened LAW-2, or Algorithmic Channel Sandwich bounds"
+  },
+  "systems": [
+    {
+      "sys_id": "SYS_01",
+      "spatial_dim": 0,
+      "symmetry_class": "cyclic_directed_ring_homogeneous_nodes",
+      "graph_topology": {
+        "abstract_type": "coupled_continuous_nonlinear_inhibitory_rings",
+        "variants": {
+          "Variant_A": {
+            "n_nodes": 2,
+            "directed_edges": [[0, 1, -1], [1, 0, -1]],
+            "net_loop_parity": "even_positive_feedback",
+            "edge_nonlinearity": "steep_monotonic_sigmoidal_inhibition_order_ge_2"
+          },
+          "Variant_B": {
+            "n_nodes": 3,
+            "directed_edges": [[0, 1, -1], [1, 2, -1], [2, 0, -1]],
+            "net_loop_parity": "odd_negative_feedback",
+            "edge_nonlinearity": "steep_monotonic_sigmoidal_inhibition_order_ge_2"
+          }
+        },
+        "driving_mode": "autonomous_continuous_ODE_with_transient_external_pulse_or_sustained_step_input"
+      },
+      "observable_port_Y": {
+        "description": "Scalar continuous state of node 0 evaluated as a binary 1-bit readout (m=1.0) or 8-bin discrete readout (m=3.0)",
+        "dim": 1,
+        "capacity_bits_m": 1.0,
+        "fine_bin_capacity_bits_m": 3.0
+      },
+      "internal_sink_Z": {
+        "description": "Remaining N-1 coupled ring node states orthogonal to node 0",
+        "state_space": "continuous_real_vector",
+        "dim_by_variant": {
+          "Variant_A": 1,
+          "Variant_B": 2
+        }
+      },
+      "perturbations_to_predict": [
+        {
+          "cond_id": "COND_01",
+          "protocol": "Classify the asymptotic dynamical phase of Variant_A (even N=2 ring) and Variant_B (odd N=3 ring) under autonomous dynamics.",
+          "target_fields": ["phase_classification"]
+        },
+        {
+          "cond_id": "COND_02",
+          "protocol": "Apply transient input pulse K vs sustained external step disturbance D on node 0 in Variant_A and Variant_B; predict simplex compliance (C_mem + C_step_cond <= m) and regime location on (C_mem, C_step_cond) for observable port Y.",
+          "target_fields": ["simplex_obeyed_bool", "expected_regime_on_Cmem_vs_Cstep", "hidden_sink_Z_requirement"]
+        },
+        {
+          "cond_id": "COND_03",
+          "protocol": "Compare small local parameter edits within a fixed ring parity vs a global topology edit flipping loop parity between Variant_A (even N=2) and Variant_B (odd N=3); predict 1-edit phase-preservation vs inter-phase transition barrier.",
+          "target_fields": ["1edit_cliff_prediction", "bell_test_violation_expected"]
+        }
+      ]
+    },
+    {
+      "sys_id": "SYS_02",
+      "spatial_dim": 2,
+      "symmetry_class": "Part_A:tiled_homogeneous_multichannel_2d_lattice;Part_B:high_K_sequential_lossy_chain",
+      "graph_topology": {
+        "abstract_type": "composite_two_subsystem_computational_benchmark",
+        "Part_A": {
+          "domain": "2D_regular_square_grid",
+          "neighborhood": "local_radius_1_3x3_translation_invariant_stencil",
+          "weight_sharing": "strictly_identical_parametric_local_update_rule_at_every_site",
+          "site_state_partition": "visible_target_channels_Y_plus_orthogonal_hidden_channels_Z",
+          "lesion_mode": "permanent_interior_region_cutout_zeroing_subset_of_sites"
+        },
+        "Part_B": {
+          "domain": "discrete_step_sequential_reestimation_chain_t0_to_tT",
+          "transmission_rule": "each_step_fits_high_complexity_parametric_estimator_from_finite_samples_of_prior_step",
+          "protocols": {
+            "Protocol_0": "zero_fraction_external_ground_truth_reference_samples",
+            "Protocol_1": "small_nonzero_fraction_external_ground_truth_reference_samples_mixed_each_step"
+          }
+        }
+      },
+      "observable_port_Y": {
+        "Part_A": {
+          "description": "Visible site-level target pattern channels on the 2D lattice (m=3.0 bit functional recovery scale)",
+          "dim": "visible_subset_of_site_channels",
+          "capacity_bits_m": 3.0
+        },
+        "Part_B": {
+          "description": "Scalar held-out distributional divergence / log-loss against the original ground-truth distribution at iteration t",
+          "dim": 1,
+          "capacity_bits_m": 3.0
+        }
+      },
+      "internal_sink_Z": {
+        "Part_A": {
+          "description": "Orthogonal hidden per-site channels communicated locally across 3x3 neighborhoods (dim_Z > 0 baseline vs dim_Z = 0 ablation)",
+          "state_space": "continuous_local_hidden_vector_field",
+          "channel_tax_positive_in_baseline": true
+        },
+        "Part_B": {
+          "description": "External ground-truth reference pool injected at each iteration (absent in Protocol_0; present at small fraction in Protocol_1)",
+          "anchor_present_by_protocol": {
+            "Protocol_0": false,
+            "Protocol_1": true
+          }
+        }
+      },
+      "perturbations_to_predict": [
+        {
+          "cond_id": "COND_04",
+          "protocol": "In Part_A under permanent interior spatial cutout and ablation of hidden site channels (dim_Z > 0 vs dim_Z = 0), predict whether strict 2D translation-invariant weight sharing requires orthogonal hidden-channel bit-tax (Delta_K > 0) for simultaneous target-pattern recovery and spatial coordinate memory.",
+          "target_fields": ["simplex_obeyed_bool", "expected_regime_on_Cmem_vs_Cstep", "hidden_sink_Z_requirement", "phase_classification"]
+        },
+        {
+          "cond_id": "COND_05",
+          "protocol": "In Part_B across repeated recursive iterations t_0 -> t_T, predict the direction and qualitative trajectory of held-out distributional divergence under Protocol_0 (unanchored) vs Protocol_1 (partially anchored).",
+          "target_fields": ["percolation_or_copy_cliff_direction", "1edit_cliff_prediction", "bell_test_violation_expected"]
+        }
+      ]
+    },
+    {
+      "sys_id": "SYS_03",
+      "spatial_dim": 2,
+      "symmetry_class": "tiled_homogeneous",
+      "graph_topology": {
+        "abstract_type": "2d_spatially_tiled_excitable_diffusive_lattice",
+        "domain": "2D_bounded_spatial_domain_of_identical_locally_coupled_sites",
+        "edges": "nearest_neighbor_symmetric_diffusive_conductance_links",
+        "coupling_perturbation": "transient_uniform_attenuation_of_inter_site_conductance_fraction_f_then_restoration_to_baseline",
+        "reset_protocol": "repeated_structural_boundary_reinitialization_in_baseline_coupling_state_without_permanent_parameter_edits"
+      },
+      "observable_port_Y": {
+        "description": "Coarse binary global spatial-symmetry state of the reinitialized 2D domain (m=1.0 bit two-state outcome)",
+        "dim": 1,
+        "capacity_bits_m": 1.0
+      },
+      "internal_sink_Z": {
+        "description": "Spatially extended continuous hidden site-level state field distinct from the coarse binary global readout Y, coupled across nearest neighbors",
+        "state_space": "continuous_2d_scalar_field",
+        "orthogonal_to_Y": true
+      },
+      "perturbations_to_predict": [
+        {
+          "cond_id": "COND_06",
+          "protocol": "Subject the 2D lattice to transient nearest-neighbor coupling attenuation, restore baseline coupling, and perform repeated boundary resets; predict whether a memoryless single-variable system (dim_Z = 0) vs a system with continuous hidden state Z can retain altered stochastic macro-outcomes across repeated baseline resets.",
+          "target_fields": ["hidden_sink_Z_requirement", "simplex_obeyed_bool", "expected_regime_on_Cmem_vs_Cstep"]
+        },
+        {
+          "cond_id": "COND_07",
+          "protocol": "Sweep active inter-site coupling fraction across the 2D lattice percolation threshold; predict the qualitative direction and sharpness of long-range macro-coordination loss and classify the resulting dynamical regime.",
+          "target_fields": ["percolation_or_copy_cliff_direction", "phase_classification", "1edit_cliff_prediction", "bell_test_violation_expected"]
+        }
+      ]
+    },
+    {
+      "sys_id": "SYS_04",
+      "spatial_dim": 0,
+      "symmetry_class": "asymmetric_heterogeneous",
+      "graph_topology": {
+        "abstract_type": "2node_continuous_integral_negative_feedback_controller",
+        "n_nodes": 2,
+        "directed_edges": [
+          {"src": "input_D", "dst": "Y", "role": "nonlinear_logarithmic_divisive_input_drive"},
+          {"src": "Y", "dst": "Z", "role": "zero_leak_integral_error_accumulation_rate_k_Z"},
+          {"src": "Z", "dst": "Y", "role": "negative_feedback_offset_compensation"}
+        ],
+        "structural_edit_test": "single_edge_removal_severing_zero_leak_integral_feedback_from_Z_to_Y"
+      },
+      "observable_port_Y": {
+        "description": "Fast scalar steady-state output variable Y evaluated on an 8-bin discrete precision scale (m=3.0 bits)",
+        "dim": 1,
+        "capacity_bits_m": 3.0
+      },
+      "internal_sink_Z": {
+        "description": "Slow scalar zero-leak integrator state Z with tunable kinetic rate gain parameter k_Z",
+        "state_space": "continuous_1d_integrator",
+        "dim": 1
+      },
+      "perturbations_to_predict": [
+        {
+          "cond_id": "COND_08",
+          "protocol": "Apply sustained step disturbance D on input vs transient kick K on Y in the intact zero-leak controller; predict simplex compliance, regime on (C_mem, C_step_cond), and whether conditional Ashby absorption I(D; Z | Y_dist) is strictly positive.",
+          "target_fields": ["simplex_obeyed_bool", "expected_regime_on_Cmem_vs_Cstep", "hidden_sink_Z_requirement", "phase_classification"]
+        },
+        {
+          "cond_id": "COND_09",
+          "protocol": "Compare (a) a 1-edit structural mutation removing the zero-leak integral feedback edge vs (b) sweeping the kinetic gain parameter k_Z over two orders of magnitude while keeping zero-leak topology intact; predict steady-state adaptation precision vs kinetic relaxation time behavior and 1-edit cliff direction.",
+          "target_fields": ["1edit_cliff_prediction", "percolation_or_copy_cliff_direction", "bell_test_violation_expected"]
+        }
+      ]
+    },
+    {
+      "sys_id": "SYS_05",
+      "spatial_dim": 2,
+      "symmetry_class": "tiled_homogeneous_disordered_initial_conditions",
+      "graph_topology": {
+        "abstract_type": "2d_inert_pairwise_repulsive_contact_ensemble_under_cyclic_driving",
+        "domain": "2D_periodic_spatial_box_of_identical_inert_units_with_disordered_initial_positions",
+        "interaction_rule": "purely_local_short_range_symmetric_repulsive_displacement_upon_geometric_overlap_only",
+        "adaptive_parameters": "none_zero_explicit_learning_zero_rewiring",
+        "external_driving": "periodic_cyclic_oscillatory_forcing_of_selectable_amplitude_A_with_optional_additive_position_noise"
+      },
+      "observable_port_Y": {
+        "description": "Macroscopic fraction of units undergoing irreversible net displacement per probe cycle at test amplitude A_probe (m=3.0 bit binned scale)",
+        "dim": 1,
+        "capacity_bits_m": 3.0
+      },
+      "internal_sink_Z": {
+        "description": "High-dimensional microscopic pairwise spatial gap configuration across the 2D disordered ensemble",
+        "state_space": "continuous_high_dimensional_spatial_configuration",
+        "high_dimensional": true
+      },
+      "perturbations_to_predict": [
+        {
+          "cond_id": "COND_10",
+          "protocol": "Drive the noiseless ensemble with transient cyclic amplitude A_1 followed by sustained cyclic driving at a strictly larger amplitude A_2 > A_1; predict whether observable readout Y obeys LAW-1 (C_mem, C_step_cond) exclusion (erasure vs retention of smaller prior amplitude encoding) and classify its asymptotic steady-state phase.",
+          "target_fields": ["simplex_obeyed_bool", "expected_regime_on_Cmem_vs_Cstep", "phase_classification", "hidden_sink_Z_requirement"]
+        },
+        {
+          "cond_id": "COND_11",
+          "protocol": "Compare noiseless repeated cycling at alternating amplitudes (transient approach vs long-time steady state) against cycling with controlled additive stochastic position noise; predict direction of multi-amplitude memory survival vs erasure.",
+          "target_fields": ["percolation_or_copy_cliff_direction", "1edit_cliff_prediction", "bell_test_violation_expected"]
+        }
+      ]
+    }
+  ]
+}

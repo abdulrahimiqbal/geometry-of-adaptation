@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "sizes": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "n_per_cell": 60,
+    "total_random": 960,
+    "total_copy_offspring": 960,
+    "mu_grid": [
+      0.005,
+      0.01,
+      0.02,
+      0.05,
+      0.1
+    ],
+    "elapsed_sec": 33.42
+  },
+  "scaling": {
+    "CONT_NET": {
+      "TILED": {
+        "4": {
+          "n": 60,
+          "mean_K": 17.01,
+          "mean_c_equi": 0.028,
+          "max_c_equi": 0.73,
+          "hit_ge_1bit": 0.0,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0035,
+          "max_lev_equi": 0.1,
+          "mean_c_step": 0.159,
+          "copy_retain_by_mu": {
+            "0.005": null,
+            "0.01": null,
+            "0.02": null,
+            "0.05": null,
+            "0.1": null
+          },
+          "n_copy_parents": 0
+        },
+        "8": {
+          "n": 60,
+          "mean_K": 16.78,
+          "mean_c_equi": 0.028,
+          "max_c_equi": 1.629,
+          "hit_ge_1bit": 0.017,
+          "hit_ge_15bit": 0.017,
+          "mean_lev_equi": 0.0017,
+          "max_lev_equi": 0.1023,
+          "mean_c_step": 0.096,
+          "copy_retain_by_mu": {
+            "0.005": 0.8,
+            "0.01": 0.875,
+            "0.02": 0.97,
+            "0.05": 0.993,
+            "0.1": 0.125
+          },
+          "n_copy_parents": 1
+        },
+        "16": {
+          "n": 60,
+          "mean_K": 19.9,
+          "mean_c_equi": 0.009,
+          "max_c_equi": 0.433,
+          "hit_ge_1bit": 0.0,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0004,
+          "max_lev_equi": 0.0176,
+          "mean_c_step": 0.156,
+          "copy_retain_by_mu": {
+            "0.005": null,
+            "0.01": null,
+            "0.02": null,
+            "0.05": null,
+            "0.1": null
+          },
+          "n_copy_parents": 0
+        },
+        "32": {
+          "n": 60,
+          "mean_K": 18.95,
+          "mean_c_equi": 0.071,
+          "max_c_equi": 1.426,
+          "hit_ge_1bit": 0.033,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0042,
+          "max_lev_equi": 0.0899,
+          "mean_c_step": 0.202,
+          "copy_retain_by_mu": {
+            "0.005": 1.0,
+            "0.01": 0.938,
+            "0.02": 0.829,
+            "0.05": 0.625,
+            "0.1": 0.506
+          },
+          "n_copy_parents": 2
+        }
+      },
+      "HETERO": {
+        "4": {
+          "n": 60,
+          "mean_K": 58.24,
+          "mean_c_equi": 0.0,
+          "max_c_equi": 0.0,
+          "hit_ge_1bit": 0.0,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0,
+          "max_lev_equi": 0.0,
+          "mean_c_step": 0.068,
+          "copy_retain_by_mu": {
+            "0.005": null,
+            "0.01": null,
+            "0.02": null,
+            "0.05": null,
+            "0.1": null
+          },
+          "n_copy_parents": 0
+        },
+        "8": {
+          "n": 60,
+          "mean_K": 114.29,
+          "mean_c_equi": 0.0,
+          "max_c_equi": 0.0,
+          "hit_ge_1bit": 0.0,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0,
+          "max_lev_equi": 0.0,
+          "mean_c_step": 0.075,
+          "copy_retain_by_mu": {
+            "0.005": null,
+            "0.01": null,
+            "0.02": null,
+            "0.05": null,
+            "0.1": null
+          },
+          "n_copy_parents": 0
+        },
+        "16": {
+          "n": 60,
+          "mean_K": 232.81,
+          "mean_c_equi": 0.0,
+          "max_c_equi": 0.0,
+          "hit_ge_1bit": 0.0,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0,
+          "max_lev_equi": 0.0,
+          "mean_c_step": 0.024,
+          "copy_retain_by_mu": {
+            "0.005": null,
+            "0.01": null,
+            "0.02": null,
+            "0.05": null,
+            "0.1": null
+          },
+          "n_copy_parents": 0
+        },
+        "32": {
+          "n": 60,
+          "mean_K": 454.37,
+          "mean_c_equi": 0.0,
+          "max_c_equi": 0.0,
+          "hit_ge_1bit": 0.0,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0,
+          "max_lev_equi": 0.0,
+          "mean_c_step": 0.015,
+          "copy_retain_by_mu": {
+            "0.005": null,
+            "0.01": null,
+            "0.02": null,
+            "0.05": null,
+            "0.1": null
+          },
+          "n_copy_parents": 0
+        }
+      }
+    },
+    "PURE_SORT": {
+      "TILED": {
+        "4": {
+          "n": 60,
+          "mean_K": 5.93,
+          "mean_c_equi": 0.106,
+          "max_c_equi": 0.854,
+          "hit_ge_1bit": 0.0,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0149,
+          "max_lev_equi": 0.1294,
+          "mean_c_step": 0.0,
+          "copy_retain_by_mu": {
+            "0.005": 0.958,
+            "0.01": 1.0,
+            "0.02": 0.917,
+            "0.05": 0.958,
+            "0.1": 0.681
+          },
+          "n_copy_parents": 3
+        },
+        "8": {
+          "n": 60,
+          "mean_K": 7.12,
+          "mean_c_equi": 0.659,
+          "max_c_equi": 2.5,
+          "hit_ge_1bit": 0.133,
+          "hit_ge_15bit": 0.133,
+          "mean_lev_equi": 0.0836,
+          "max_lev_equi": 0.3289,
+          "mean_c_step": 0.0,
+          "copy_retain_by_mu": {
+            "0.005": 1.0,
+            "0.01": 0.985,
+            "0.02": 0.923,
+            "0.05": 0.897,
+            "0.1": 0.812
+          },
+          "n_copy_parents": 6
+        },
+        "16": {
+          "n": 60,
+          "mean_K": 8.15,
+          "mean_c_equi": 0.719,
+          "max_c_equi": 1.056,
+          "hit_ge_1bit": 0.367,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0867,
+          "max_lev_equi": 0.1509,
+          "mean_c_step": 0.0,
+          "copy_retain_by_mu": {
+            "0.005": 0.979,
+            "0.01": 1.0,
+            "0.02": 0.987,
+            "0.05": 0.92,
+            "0.1": 0.865
+          },
+          "n_copy_parents": 6
+        },
+        "32": {
+          "n": 60,
+          "mean_K": 9.33,
+          "mean_c_equi": 0.914,
+          "max_c_equi": 1.22,
+          "hit_ge_1bit": 0.617,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.094,
+          "max_lev_equi": 0.1525,
+          "mean_c_step": 0.0,
+          "copy_retain_by_mu": {
+            "0.005": 1.0,
+            "0.01": 0.997,
+            "0.02": 0.937,
+            "0.05": 0.917,
+            "0.1": 0.899
+          },
+          "n_copy_parents": 6
+        }
+      },
+      "HETERO": {
+        "4": {
+          "n": 60,
+          "mean_K": 17.71,
+          "mean_c_equi": 0.04,
+          "max_c_equi": 0.664,
+          "hit_ge_1bit": 0.0,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0022,
+          "max_lev_equi": 0.0391,
+          "mean_c_step": 0.0,
+          "copy_retain_by_mu": {
+            "0.005": null,
+            "0.01": null,
+            "0.02": null,
+            "0.05": null,
+            "0.1": null
+          },
+          "n_copy_parents": 0
+        },
+        "8": {
+          "n": 60,
+          "mean_K": 35.51,
+          "mean_c_equi": 0.062,
+          "max_c_equi": 0.325,
+          "hit_ge_1bit": 0.0,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0017,
+          "max_lev_equi": 0.0079,
+          "mean_c_step": 0.0,
+          "copy_retain_by_mu": {
+            "0.005": null,
+            "0.01": null,
+            "0.02": null,
+            "0.05": null,
+            "0.1": null
+          },
+          "n_copy_parents": 0
+        },
+        "16": {
+          "n": 60,
+          "mean_K": 68.97,
+          "mean_c_equi": 0.013,
+          "max_c_equi": 0.128,
+          "hit_ge_1bit": 0.0,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0002,
+          "max_lev_equi": 0.0019,
+          "mean_c_step": 0.0,
+          "copy_retain_by_mu": {
+            "0.005": null,
+            "0.01": null,
+            "0.02": null,
+            "0.05": null,
+            "0.1": null
+          },
+          "n_copy_parents": 0
+        },
+        "32": {
+          "n": 60,
+          "mean_K": 135.02,
+          "mean_c_equi": 0.013,
+          "max_c_equi": 0.067,
+          "hit_ge_1bit": 0.0,
+          "hit_ge_15bit": 0.0,
+          "mean_lev_equi": 0.0001,
+          "max_lev_equi": 0.0005,
+          "mean_c_step": 0.0,
+          "copy_retain_by_mu": {
+            "0.005": null,
+            "0.01": null,
+            "0.02": null,
+            "0.05": null,
+            "0.1": null
+          },
+          "n_copy_parents": 0
+        }
+      }
+    }
+  }
+}

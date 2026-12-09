@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; fill: #1E293B; }
+  .title { font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+  .subtitle { font-size: 10.6px; fill: #475569; }
+  .panel-t { font-size: 12px; font-weight: 700; fill: #0F172A; }
+  .sub-t { font-size: 10.5px; font-weight: 700; fill: #1E293B; }
+  .axis-l { font-size: 10px; font-weight: 600; fill: #334155; }
+  .tick { font-size: 9.3px; fill: #475569; }
+  .val { font-size: 9px; font-weight: 600; }
+  .val-sm { font-size: 8.3px; font-weight: 600; }
+  .leg { font-size: 9.4px; fill: #334155; }
+  .callout-h { font-size: 9.4px; font-weight: 700; fill: #0F172A; }
+  .callout-b { font-size: 8.9px; fill: #334155; }
+  .kpi-num { font-size: 17px; font-weight: 700; }
+  .kpi-lbl { font-size: 8.5px; font-weight: 600; fill: #475569; }
+</style>
+<rect x="0.5" y="0.5" width="1199" height="519" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" rx="6"/>
+<text x="26" y="26" class="title">Fig 2. Open-Weight LLM Structured-Subspace Memory Trap &amp; Scale-Up Discovery (124M → 1.54B, 4 Families)</text>
+<text x="26" y="44" class="subtitle">A: Full AUC (±SD) across 4 architectures (Grand N=18 meta-test, 262,144 exact flips). B: Scale-up suppresses P1 erasure while amplifying |P1−RAND| trap 3.83×. C: Shrink-and-Perturb (α=0.5) latch-release threshold (N=23).</text>
+<text x="269.0" y="76.0" text-anchor="middle" class="panel-t">A. Full P2 Learning AUC Across 4 LLM Families (±SD)</text>
+<line x1="50.0" y1="406.0" x2="488.0" y2="406.0" stroke="#E2E8F0"/>
+<text x="44.0" y="409.2" text-anchor="end" class="tick">0.0</text>
+<line x1="50.0" y1="345.8" x2="488.0" y2="345.8" stroke="#E2E8F0"/>
+<text x="44.0" y="349.0" text-anchor="end" class="tick">0.2</text>
+<line x1="50.0" y1="285.6" x2="488.0" y2="285.6" stroke="#E2E8F0"/>
+<text x="44.0" y="288.8" text-anchor="end" class="tick">0.4</text>
+<line x1="50.0" y1="225.4" x2="488.0" y2="225.4" stroke="#E2E8F0"/>
+<text x="44.0" y="228.6" text-anchor="end" class="tick">0.6</text>
+<line x1="50.0" y1="165.2" x2="488.0" y2="165.2" stroke="#E2E8F0"/>
+<text x="44.0" y="168.4" text-anchor="end" class="tick">0.8</text>
+<line x1="50.0" y1="105.0" x2="488.0" y2="105.0" stroke="#E2E8F0"/>
+<text x="44.0" y="108.2" text-anchor="end" class="tick">1.0</text>
+<line x1="50.0" y1="90.0" x2="50.0" y2="406.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="50.0" y1="406.0" x2="488.0" y2="406.0" stroke="#334155" stroke-width="1.2"/>
+<text x="15" y="248.0" text-anchor="middle" transform="rotate(-90 15 248.0)" class="axis-l">D13_STATE Full Learning AUC</text>
+<rect x="67.8" y="237.5" width="14.8" height="168.5" fill="#64748B" rx="1.8"/>
+<line x1="75.2" y1="232.5" x2="75.2" y2="242.6" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="72.5" y1="232.5" x2="78.0" y2="232.5" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="72.5" y1="242.6" x2="78.0" y2="242.6" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="84.8" y="233.9" width="14.8" height="172.1" fill="#2563EB" rx="1.8"/>
+<line x1="92.2" y1="226.5" x2="92.2" y2="241.3" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="89.5" y1="226.5" x2="95.0" y2="226.5" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="89.5" y1="241.3" x2="95.0" y2="241.3" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="101.8" y="236.0" width="14.8" height="170.0" fill="#7C3AED" rx="1.8"/>
+<line x1="109.2" y1="230.4" x2="109.2" y2="241.6" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="106.5" y1="230.4" x2="112.0" y2="230.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="106.5" y1="241.6" x2="112.0" y2="241.6" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="118.8" y="262.0" width="14.8" height="144.0" fill="#DC2626" rx="1.8"/>
+<line x1="126.2" y1="249.4" x2="126.2" y2="274.6" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="123.5" y1="249.4" x2="129.1" y2="249.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="123.5" y1="274.6" x2="129.1" y2="274.6" stroke="#0F172A" stroke-width="1.1"/>
+<text x="126.2" y="401.0" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#FFFFFF;">0.48</text>
+<rect x="135.8" y="238.1" width="14.8" height="167.9" fill="#059669" rx="1.8"/>
+<line x1="143.2" y1="230.3" x2="143.2" y2="245.9" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="140.4" y1="230.3" x2="146.1" y2="230.3" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="140.4" y1="245.9" x2="146.1" y2="245.9" stroke="#0F172A" stroke-width="1.1"/>
+<text x="109.2" y="420.0" text-anchor="middle" class="val" fill="#0F172A">gpt2</text>
+<text x="109.2" y="432.0" text-anchor="middle" class="tick">124M (n=5)</text>
+<rect x="174.3" y="281.5" width="14.8" height="124.5" fill="#64748B" rx="1.8"/>
+<line x1="181.8" y1="245.8" x2="181.8" y2="317.1" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="178.9" y1="245.8" x2="184.6" y2="245.8" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="178.9" y1="317.1" x2="184.6" y2="317.1" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="191.3" y="273.6" width="14.8" height="132.4" fill="#2563EB" rx="1.8"/>
+<line x1="198.8" y1="230.8" x2="198.8" y2="316.3" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="195.9" y1="230.8" x2="201.6" y2="230.8" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="195.9" y1="316.3" x2="201.6" y2="316.3" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="208.3" y="278.3" width="14.8" height="127.7" fill="#7C3AED" rx="1.8"/>
+<line x1="215.8" y1="251.0" x2="215.8" y2="305.5" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="212.9" y1="251.0" x2="218.6" y2="251.0" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="212.9" y1="305.5" x2="218.6" y2="305.5" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="225.3" y="295.5" width="14.8" height="110.5" fill="#DC2626" rx="1.8"/>
+<line x1="232.8" y1="282.8" x2="232.8" y2="308.2" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="229.9" y1="282.8" x2="235.6" y2="282.8" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="229.9" y1="308.2" x2="235.6" y2="308.2" stroke="#0F172A" stroke-width="1.1"/>
+<text x="232.8" y="401.0" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#FFFFFF;">0.37</text>
+<rect x="242.3" y="250.8" width="14.8" height="155.2" fill="#059669" rx="1.8"/>
+<line x1="249.8" y1="244.8" x2="249.8" y2="256.9" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="246.9" y1="244.8" x2="252.6" y2="244.8" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="246.9" y1="256.9" x2="252.6" y2="256.9" stroke="#0F172A" stroke-width="1.1"/>
+<text x="215.8" y="420.0" text-anchor="middle" class="val" fill="#0F172A">pythia-160m</text>
+<text x="215.8" y="432.0" text-anchor="middle" class="tick">162M (n=5)</text>
+<rect x="280.9" y="185.3" width="14.8" height="220.7" fill="#64748B" rx="1.8"/>
+<line x1="288.2" y1="182.3" x2="288.2" y2="188.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="285.4" y1="182.3" x2="291.1" y2="182.3" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="285.4" y1="188.4" x2="291.1" y2="188.4" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="297.9" y="179.9" width="14.8" height="226.1" fill="#2563EB" rx="1.8"/>
+<line x1="305.2" y1="176.7" x2="305.2" y2="183.2" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="302.4" y1="176.7" x2="308.1" y2="176.7" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="302.4" y1="183.2" x2="308.1" y2="183.2" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="314.9" y="179.8" width="14.8" height="226.2" fill="#7C3AED" rx="1.8"/>
+<line x1="322.2" y1="177.2" x2="322.2" y2="182.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="319.4" y1="177.2" x2="325.1" y2="177.2" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="319.4" y1="182.4" x2="325.1" y2="182.4" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="331.9" y="272.0" width="14.8" height="134.0" fill="#DC2626" rx="1.8"/>
+<line x1="339.2" y1="250.7" x2="339.2" y2="293.3" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="336.4" y1="250.7" x2="342.1" y2="250.7" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="336.4" y1="293.3" x2="342.1" y2="293.3" stroke="#0F172A" stroke-width="1.1"/>
+<text x="339.2" y="401.0" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#FFFFFF;">0.45</text>
+<rect x="348.9" y="264.0" width="14.8" height="142.0" fill="#059669" rx="1.8"/>
+<line x1="356.2" y1="251.5" x2="356.2" y2="276.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="353.4" y1="251.5" x2="359.1" y2="251.5" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="353.4" y1="276.4" x2="359.1" y2="276.4" stroke="#0F172A" stroke-width="1.1"/>
+<text x="322.2" y="420.0" text-anchor="middle" class="val" fill="#0F172A">Qwen2.5-0.5B</text>
+<text x="322.2" y="432.0" text-anchor="middle" class="tick">494M (n=5)</text>
+<rect x="387.4" y="186.2" width="14.8" height="219.8" fill="#64748B" rx="1.8"/>
+<line x1="394.8" y1="185.4" x2="394.8" y2="187.0" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="391.9" y1="185.4" x2="397.6" y2="185.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="391.9" y1="187.0" x2="397.6" y2="187.0" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="404.4" y="168.3" width="14.8" height="237.7" fill="#2563EB" rx="1.8"/>
+<line x1="411.8" y1="167.1" x2="411.8" y2="169.6" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="408.9" y1="167.1" x2="414.6" y2="167.1" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="408.9" y1="169.6" x2="414.6" y2="169.6" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="421.4" y="169.8" width="14.8" height="236.2" fill="#7C3AED" rx="1.8"/>
+<line x1="428.8" y1="167.3" x2="428.8" y2="172.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="425.9" y1="167.3" x2="431.6" y2="167.3" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="425.9" y1="172.4" x2="431.6" y2="172.4" stroke="#0F172A" stroke-width="1.1"/>
+<rect x="438.4" y="270.7" width="14.8" height="135.3" fill="#DC2626" rx="1.8"/>
+<line x1="445.8" y1="182.0" x2="445.8" y2="359.4" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="442.9" y1="182.0" x2="448.6" y2="182.0" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="442.9" y1="359.4" x2="448.6" y2="359.4" stroke="#0F172A" stroke-width="1.1"/>
+<text x="445.8" y="401.0" text-anchor="middle" style="font-size:6.8px;font-weight:700;fill:#FFFFFF;">0.45</text>
+<rect x="455.4" y="202.9" width="14.8" height="203.1" fill="#059669" rx="1.8"/>
+<line x1="462.8" y1="178.0" x2="462.8" y2="227.7" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="459.9" y1="178.0" x2="465.6" y2="178.0" stroke="#0F172A" stroke-width="1.1"/>
+<line x1="459.9" y1="227.7" x2="465.6" y2="227.7" stroke="#0F172A" stroke-width="1.1"/>
+<text x="428.8" y="420.0" text-anchor="middle" class="val" fill="#0F172A">Qwen2.5-1.5B</text>
+<text x="428.8" y="432.0" text-anchor="middle" class="tick">1.54B (n=3)</text>
+<rect x="56.0" y="95.0" width="290.0" height="56.0" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.1" rx="4.5"/>
+<text x="64.0" y="109.0" class="callout-h" fill="#991B1B">Grand N=18 Meta-Test (262,144 exact flips)</text>
+<text x="64.0" y="123.0" class="callout-b">P1&lt;BASE st80: 18/18 (p=7.6e-6) · P1&lt;RAND full: p=0.0001</text>
+<text x="64.0" y="137.0" class="callout-b">LOMO 4/4 families p&lt;0.01 (max p=0.0051) · SNP inter p=0.0006</text>
+<rect x="50" y="448.0" width="11" height="9" fill="#64748B" rx="1.5"/>
+<text x="65" y="456.0" class="leg">PRETRAINED_BASE</text>
+<rect x="190" y="448.0" width="11" height="9" fill="#2563EB" rx="1.5"/>
+<text x="205" y="456.0" class="leg">NORM_MATCHED_RAND</text>
+<rect x="344" y="448.0" width="11" height="9" fill="#7C3AED" rx="1.5"/>
+<text x="359" y="456.0" class="leg">PERM_DELTA_P1</text>
+<rect x="106" y="465.0" width="11" height="9" fill="#DC2626" rx="1.5"/>
+<text x="121" y="473.0" class="leg">MEMORIZED_P1 (Trap)</text>
+<rect x="272" y="465.0" width="11" height="9" fill="#059669" rx="1.5"/>
+<text x="287" y="473.0" class="leg">MEMORIZED_P1_SNP (α=0.5)</text>
+<text x="680.0" y="76.0" text-anchor="middle" class="panel-t">B. Dual Scale-Up: Retention vs. Trap</text>
+<rect x="556.0" y="90.0" width="85.9" height="316.0" fill="#F8FAFC"/>
+<rect x="641.9" y="90.0" width="162.1" height="316.0" fill="#FFFBEB" fill-opacity="0.55"/>
+<line x1="641.9" y1="90.0" x2="641.9" y2="406.0" stroke="#CBD5E1" stroke-dasharray="4,3" stroke-width="1.1"/>
+<text x="599.0" y="103.0" text-anchor="middle" style="font-size:8.2px;font-weight:600;fill:#64748B;">Erasure Regime</text>
+<text x="723.0" y="103.0" text-anchor="middle" style="font-size:8.2px;font-weight:600;fill:#B45309;">Non-Erasure + 3.83× Trap</text>
+<line x1="556.0" y1="406.0" x2="804.0" y2="406.0" stroke="#E2E8F0"/>
+<text x="551.0" y="409.2" text-anchor="end" class="tick" fill="#2563EB">0.0</text>
+<text x="809.0" y="409.2" text-anchor="start" class="tick" fill="#DC2626">0.00</text>
+<line x1="556.0" y1="349.6" x2="804.0" y2="349.6" stroke="#E2E8F0"/>
+<text x="551.0" y="352.8" text-anchor="end" class="tick" fill="#2563EB">0.2</text>
+<text x="809.0" y="352.8" text-anchor="start" class="tick" fill="#DC2626">0.08</text>
+<line x1="556.0" y1="293.1" x2="804.0" y2="293.1" stroke="#E2E8F0"/>
+<text x="551.0" y="296.3" text-anchor="end" class="tick" fill="#2563EB">0.4</text>
+<text x="809.0" y="296.3" text-anchor="start" class="tick" fill="#DC2626">0.16</text>
+<line x1="556.0" y1="236.7" x2="804.0" y2="236.7" stroke="#E2E8F0"/>
+<text x="551.0" y="239.9" text-anchor="end" class="tick" fill="#2563EB">0.6</text>
+<text x="809.0" y="239.9" text-anchor="start" class="tick" fill="#DC2626">0.24</text>
+<line x1="556.0" y1="180.3" x2="804.0" y2="180.3" stroke="#E2E8F0"/>
+<text x="551.0" y="183.5" text-anchor="end" class="tick" fill="#2563EB">0.8</text>
+<text x="809.0" y="183.5" text-anchor="start" class="tick" fill="#DC2626">0.32</text>
+<line x1="556.0" y1="123.9" x2="804.0" y2="123.9" stroke="#E2E8F0"/>
+<text x="551.0" y="127.1" text-anchor="end" class="tick" fill="#2563EB">1.0</text>
+<text x="809.0" y="127.1" text-anchor="start" class="tick" fill="#DC2626">0.40</text>
+<line x1="556.0" y1="90.0" x2="556.0" y2="406.0" stroke="#2563EB" stroke-width="1.2"/>
+<line x1="804.0" y1="90.0" x2="804.0" y2="406.0" stroke="#DC2626" stroke-width="1.2"/>
+<line x1="556.0" y1="406.0" x2="804.0" y2="406.0" stroke="#334155" stroke-width="1.2"/>
+<text x="524.0" y="248.0" text-anchor="middle" transform="rotate(-90 524.0 248.0)" class="axis-l" fill="#2563EB">P1 Recall @ P2≥80%</text>
+<text x="841.0" y="248.0" text-anchor="middle" transform="rotate(90 841.0 248.0)" class="axis-l" fill="#DC2626">Trap |P1 − RAND| Full AUC</text>
+<line x1="577.4" y1="406.0" x2="577.4" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="571.4" y="422.0" text-anchor="middle" class="tick">124M</text>
+<line x1="598.6" y1="406.0" x2="598.6" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="605.6" y="422.0" text-anchor="middle" class="tick">162M</text>
+<line x1="687.1" y1="406.0" x2="687.1" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="687.1" y="422.0" text-anchor="middle" class="tick">494M</text>
+<line x1="777.7" y1="406.0" x2="777.7" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="777.7" y="422.0" text-anchor="middle" class="tick">1.54B</text>
+<text x="680.0" y="438.0" text-anchor="middle" class="axis-l">Model Scale (Params, log₁₀)</text>
+<polyline points="577.5,406.0 598.6,405.3 687.1,146.3 777.7,241.8" fill="none" stroke="#2563EB" stroke-width="2.4"/>
+<polyline points="577.5,340.1 598.6,354.6 687.1,190.2 777.7,166.1" fill="none" stroke="#DC2626" stroke-width="2.4"/>
+<circle cx="577.5" cy="406.0" r="4.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="575.5" y="396.0" text-anchor="middle" class="val" fill="#2563EB">0.000</text>
+<circle cx="598.6" cy="405.3" r="4.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="618.6" y="399.3" text-anchor="middle" class="val" fill="#2563EB">0.003</text>
+<circle cx="687.1" cy="146.3" r="4.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="689.1" y="136.3" text-anchor="middle" class="val" fill="#2563EB">0.920</text>
+<circle cx="777.7" cy="241.8" r="4.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="773.7" y="257.8" text-anchor="middle" class="val" fill="#2563EB">0.582</text>
+<rect x="573.8" y="336.4" width="7.4" height="7.4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="575.5" y="330.1" text-anchor="middle" class="val" fill="#DC2626">0.093</text>
+<rect x="594.9" y="350.9" width="7.4" height="7.4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="586.6" y="370.6" text-anchor="middle" class="val" fill="#DC2626">0.073</text>
+<rect x="683.4" y="186.5" width="7.4" height="7.4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="709.1" y="203.2" text-anchor="middle" class="val" fill="#DC2626">0.306</text>
+<rect x="774.0" y="162.4" width="7.4" height="7.4" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="771.7" y="156.1" text-anchor="middle" class="val" fill="#DC2626">0.340</text>
+<rect x="561.0" y="113.0" width="114.0" height="56.0" fill="#FFFFFF" fill-opacity="0.95" stroke="#CBD5E1" rx="4"/>
+<text x="567.0" y="127.0" class="callout-h" fill="#DC2626">Trap ↑ 3.83×</text>
+<text x="567.0" y="139.0" style="font-size:8.3px;fill:#334155;">p = 6.9e-5</text>
+<text x="567.0" y="152.0" style="font-size:8.3px;font-weight:600;fill:#2563EB;">P1@80: .001→.824</text>
+<text x="567.0" y="163.0" style="font-size:8.3px;fill:#334155;">MW p = 0.0003</text>
+<circle cx="564" cy="453.0" r="4.0" fill="#2563EB"/>
+<text x="573" y="456.0" class="leg">P1 recall @ P2≥80% (left)</text>
+<rect x="560" y="466.0" width="8" height="8" fill="#DC2626"/>
+<text x="573" y="473.0" class="leg">Trap |P1−RAND| Full AUC (right)</text>
+<text x="1048.0" y="76.0" text-anchor="middle" class="panel-t">C. SNP Latch-Release (N=23)</text>
+<rect x="918.0" y="90.0" width="54.3" height="316.0" fill="#F1F5F9"/>
+<rect x="972.3" y="90.0" width="205.7" height="316.0" fill="#ECFDF5" fill-opacity="0.7"/>
+<line x1="918.0" y1="378.4" x2="1178.0" y2="378.4" stroke="#E2E8F0" />
+<text x="912.0" y="381.6" text-anchor="end" class="tick">-0.4</text>
+<line x1="918.0" y1="317.0" x2="1178.0" y2="317.0" stroke="#E2E8F0" />
+<text x="912.0" y="320.2" text-anchor="end" class="tick">-0.2</text>
+<line x1="918.0" y1="255.7" x2="1178.0" y2="255.7" stroke="#64748B" stroke-dasharray="3,2"/>
+<text x="912.0" y="258.9" text-anchor="end" class="tick">+0.0</text>
+<line x1="918.0" y1="194.3" x2="1178.0" y2="194.3" stroke="#E2E8F0" />
+<text x="912.0" y="197.5" text-anchor="end" class="tick">+0.2</text>
+<line x1="918.0" y1="133.0" x2="1178.0" y2="133.0" stroke="#E2E8F0" />
+<text x="912.0" y="136.2" text-anchor="end" class="tick">+0.4</text>
+<line x1="972.3" y1="90.0" x2="972.3" y2="406.0" stroke="#059669" stroke-dasharray="4,3" stroke-width="1.3"/>
+<text x="976.3" y="103.0" style="font-size:8.3px;font-weight:700;fill:#065F46;">Latch broken (&lt;0.90)</text>
+<text x="921.0" y="103.0" style="font-size:8.0px;font-weight:600;fill:#64748B;">Locked</text>
+<line x1="918.0" y1="90.0" x2="918.0" y2="406.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="918.0" y1="406.0" x2="1178.0" y2="406.0" stroke="#334155" stroke-width="1.2"/>
+<line x1="933.5" y1="406.0" x2="933.5" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="933.5" y="422.0" text-anchor="middle" class="tick">0.0</text>
+<line x1="1011.1" y1="406.0" x2="1011.1" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="1011.1" y="422.0" text-anchor="middle" class="tick">0.2</text>
+<line x1="1088.7" y1="406.0" x2="1088.7" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="1088.7" y="422.0" text-anchor="middle" class="tick">0.4</text>
+<line x1="1166.4" y1="406.0" x2="1166.4" y2="410.5" stroke="#334155" stroke-width="1.1"/>
+<text x="1166.4" y="422.0" text-anchor="middle" class="tick">0.6</text>
+<text x="1048.0" y="438.0" text-anchor="middle" class="axis-l">P1 Drop by α=0.5 SNP (init)</text>
+<text x="884.0" y="248.0" text-anchor="middle" transform="rotate(-90 884.0 248.0)" class="axis-l">SNP Selective Inter. (Full AUC)</text>
+<line x1="921.0" y1="253.4" x2="969.3" y2="253.4" stroke="#475569" stroke-width="2.6"/>
+<line x1="976.3" y1="184.9" x2="1174.0" y2="184.9" stroke="#059669" stroke-width="2.6"/>
+<text x="1173.0" y="179.9" text-anchor="end" class="val" fill="#065F46">mean +0.231 (n=7)</text>
+<circle cx="959.3" cy="245.5" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="962.3" cy="223.1" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="974.5" cy="213.6" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<circle cx="954.7" cy="221.0" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="953.2" cy="252.7" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="977.5" cy="172.1" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<circle cx="1010.8" cy="134.5" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<circle cx="995.7" cy="184.8" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<circle cx="1089.7" cy="197.6" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<circle cx="1156.4" cy="279.4" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<circle cx="944.1" cy="223.5" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="933.5" cy="259.2" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="944.1" cy="260.4" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="938.1" cy="248.9" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="936.6" cy="250.3" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<polygon points="944.1,241.1 948.3,245.3 944.1,249.5 939.9,245.3" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+<polygon points="933.5,383.8 937.7,388.0 933.5,392.2 929.3,388.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+<polygon points="944.1,301.2 948.3,305.4 944.1,309.6 939.9,305.4" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+<polygon points="938.1,271.0 942.3,275.2 938.1,279.4 933.9,275.2" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+<polygon points="936.6,201.6 940.8,205.8 936.6,210.0 932.4,205.8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3"/>
+<circle cx="957.8" cy="231.4" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="941.1" cy="218.3" r="3.8" fill="#64748B" fill-opacity="0.80" stroke="#1E293B" stroke-width="0.9"/>
+<circle cx="1135.1" cy="112.3" r="4.3" fill="#059669" fill-opacity="0.88" stroke="#064E3B" stroke-width="1.1"/>
+<rect x="1006.0" y="340.0" width="166.0" height="58.0" fill="#FFFFFF" fill-opacity="0.95" stroke="#6EE7B7" stroke-width="1.1" rx="4"/>
+<text x="1013.0" y="354.0" class="callout-h" fill="#065F46">Broken vs. Locked Mean</text>
+<text x="1013.0" y="368.0" class="callout-b">+0.231 (n=7) vs +0.008 (n=16)</text>
+<text x="1013.0" y="381.0" class="callout-b">exact perm p_2s = 0.0023</text>
+<text x="1013.0" y="393.0" class="callout-b">Spearman ρ = +0.545 (p=0.0086)</text>
+<circle cx="922" cy="453.0" r="3.8" fill="#059669" stroke="#064E3B" stroke-width="1"/>
+<text x="931" y="456.0" class="leg">Broken (&lt;0.90, n=7)</text>
+<circle cx="1058" cy="453.0" r="3.6" fill="#64748B" stroke="#1E293B" stroke-width="0.9"/>
+<text x="1067" y="456.0" class="leg">Locked D13</text>
+<polygon points="922,465.0 926,469.0 922,473.0 918,469.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+<text x="931" y="473.0" class="leg">Locked VARBIND (n=5)</text>
+<line x1="1056" y1="469.0" x2="1070" y2="469.0" stroke="#059669" stroke-width="2.4"/>
+<text x="1074" y="473.0" class="leg">Group means</text>
+</svg>

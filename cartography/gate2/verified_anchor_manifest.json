@@ -1,0 +1,190 @@
+{
+  "manifest_version": "1.0",
+  "policy": "STRICT_VERIFIED_ONLY: Contains ONLY published empirical numbers explicitly verified via primary-paper web search in this session. Unverified intermediate points are explicitly omitted; mechanistic twin parameters are separated from raw published facts.",
+  "anchors": [
+    {
+      "anchor_id": "ANCHOR_1",
+      "system_name": "Planarian Bioelectric Gap-Junction Regeneration (Dugesia japonica)",
+      "citations": [
+        "Durant, F., Morokuma, J., Fields, C., Williams, K., Adams, D. S., & Levin, M. (2017). Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients. Biophysical Journal, 112(10), 2231-2243.",
+        "Oviedo, N. J., Morokuma, J., Walentek, P., Kema, I. P., Gu, M. B., Ahn, J. M., Hwang, J. S., Gojobori, T., & Levin, M. (2010). Long-range neural and gap junction protein-mediated cues control polarity during planarian regeneration. Developmental Biology, 339(1), 188-199."
+      ],
+      "structural_topology": {
+        "substrate_class": "2d_spatially_tiled_excitable_network",
+        "spatial_dimension": 2,
+        "local_rule_symmetry": "homogeneous_tiled_identical_cells",
+        "intercellular_coupling": "gap_junction_electrical_conductance",
+        "internal_hidden_channels": "bioelectric_membrane_voltage_memory_distinct_from_morphology",
+        "perturbation_type": "transient_gap_junction_blockade_then_amputation_recuts"
+      },
+      "verified_published_observations": {
+        "drug_concentration_uM": 127.0,
+        "drug_name": "1-octanol (gap-junction blocker)",
+        "exposure_duration_hours": 72.0,
+        "initial_post_treatment_2H_pct": 25.0,
+        "initial_post_treatment_cryptic_1H_pct": 72.0,
+        "initial_post_treatment_other_anomaly_pct": 3.0,
+        "plain_water_recut_persistence": "Both 2H worms and morphologically normal cryptic 1H worms retain persistent altered regenerative propensity across subsequent plain-water amputations without genetic mutation (cryptic 1H continues stochastically yielding 2H; 2H yields 2H)."
+      },
+      "blind_structural_spec": {
+        "topology_type": "2d_homogeneous_tiled_excitable_lattice",
+        "coupling_regime": "diffusive_nearest_neighbor_conductance_with_transient_uncoupling_fraction",
+        "observable_port_Y": "macro_axial_polarity_1bit_binary_outcome",
+        "internal_sink_Z": "spatially_extended_hidden_field_distinct_from_gross_anatomy",
+        "perturbation_protocol": "transient_coupling_reduction_below_percolation_followed_by_boundary_amputation_in_baseline_medium",
+        "question_for_blind_prediction": [
+          "Predict whether a single-variable memoryless observable without hidden internal state Z can retain altered outcomes across repeated neutral-medium resets (LAW-1 state tax).",
+          "Predict qualitative behavior of long-range axial coordination as local coupling fraction crosses 2D percolation cutoff f_c ~ 0.4073 (Sandwich/Percolation Theorem 2).",
+          "Predict whether observable polarity memory (C_mem) and sustained disturbance erasure (C_step) can simultaneously exceed the shared 1-bit observable capacity on Y alone without orthogonal hidden state Z."
+        ]
+      }
+    },
+    {
+      "anchor_id": "ANCHOR_2",
+      "system_name": "E. coli Chemotaxis Integral Feedback & Fold-Change Detection",
+      "citations": [
+        "Alon, U., Surette, M. G., Barkai, N., & Leibler, S. (1999). Robustness in bacterial chemotaxis. Nature, 397(6715), 168-171.",
+        "Yi, T.-M., Huang, Y., Simon, M. I., & Doyle, J. (2000). Robust perfect adaptation in bacterial chemotaxis through integral feedback control. PNAS, 97(9), 4649-4653.",
+        "Lazova, M. D., Ahmed, T., Bellomo, D., Stocker, R., & Shimizu, T. S. (2011). Response rescaling in bacterial chemotaxis. PNAS, 108(33), 13870-13875."
+      ],
+      "structural_topology": {
+        "substrate_class": "continuous_biochemical_integral_feedback_circuit",
+        "spatial_dimension": 0,
+        "local_rule_symmetry": "asymmetric_2node_feedback_controller",
+        "observable_node": "kinase_activity_tumbling_frequency_a",
+        "internal_integrator_sink": "receptor_methylation_level_m",
+        "perturbation_type": "step_attractant_disturbance_and_enzyme_expression_sweeps"
+      },
+      "verified_published_observations": {
+        "wildtype_adaptation_precision_mean": 0.98,
+        "wildtype_adaptation_precision_sd": 0.05,
+        "step_stimulus_mM_L_aspartate": 1.0,
+        "CheR_expression_fold_tested_min": 0.4,
+        "CheR_expression_fold_tested_max": 6.0,
+        "CheR_plasmid_induction_range_fold": 100.0,
+        "adaptation_time_min_low_CheR_mean": 23.0,
+        "adaptation_time_min_low_CheR_sd": 2.0,
+        "adaptation_time_min_high_CheR_approx": 1.0,
+        "steady_state_tumbling_variation_fold": 3.0,
+        "FCD_MeAsp_tested_min_mM": 0.005,
+        "FCD_MeAsp_tested_max_mM": 10.3,
+        "FCD_no_FCD_upper_mM": 0.018,
+        "FCD_regime1_mM": [0.018, 0.23],
+        "FCD_regime2_mM": [0.82, 10.3]
+      },
+      "blind_structural_spec": {
+        "topology_type": "2node_continuous_integral_negative_feedback_loop",
+        "coupling_regime": "output_Y_fast_activity_coupled_to_zero_leak_integrator_Z_with_divisive_log_sensing",
+        "observable_port_Y": "steady_state_activity_readout_Y_scalar_3bit_binned",
+        "internal_sink_Z": "slow_zero_leak_integrator_state_Z",
+        "perturbation_protocol": "sustained_step_disturbance_D_on_input_vs_transient_kick_K_on_Y_plus_1edit_integrator_knockout",
+        "question_for_blind_prediction": [
+          "Predict (C_step_cond, C_mem) location on the shared 3-bit simplex for the intact zero-leak integral controller: high C_step_cond (~2.5-3.0b) with Ashby sink absorption I(D; Z | Y_dist) > 0, forcing C_mem(Y) -> 0.0b (LAW-1).",
+          "Predict what happens to C_step_cond under a 1-edit structural mutation removing the zero-leak integrator edge (sharp cliff drop, LAW-3 / Sandwich).",
+          "Predict whether steady-state adaptation precision stays invariant (~1.0) while kinetic relaxation time varies >20x across integrator-gain scaling."
+        ]
+      }
+    },
+    {
+      "anchor_id": "ANCHOR_3",
+      "system_name": "Synthetic Genetic Toggle Switch vs. Repressilator (E. coli)",
+      "citations": [
+        "Gardner, T. S., Cantor, C. R., & Collins, J. J. (2000). Construction of a genetic toggle switch in Escherichia coli. Nature, 403, 339-342.",
+        "Elowitz, M. B., & Leibler, S. (2000). A synthetic oscillatory network of transcriptional regulators. Nature, 403, 335-338."
+      ],
+      "structural_topology": {
+        "substrate_class": "synthetic_transcriptional_inhibitory_rings",
+        "spatial_dimension": 0,
+        "variant_A": "2_node_even_mutually_inhibitory_ring_toggle_pTAK117_pIKE",
+        "variant_B": "3_node_odd_cyclic_inhibitory_ring_repressilator_LacI_TetR_cI",
+        "perturbation_type": "transient_inducer_pulse_switching_and_ring_parity_edit"
+      },
+      "verified_published_observations": {
+        "toggle_IPTG_induction_mM": 2.0,
+        "toggle_behavior": "Bistable molecular memory with robust hysteresis and quasi-discontinuous bifurcation threshold (bimodal cell population near threshold)",
+        "repressilator_period_min_mean": 160.0,
+        "repressilator_period_min_sd": 40.0,
+        "repressilator_oscillating_cell_fraction_min_pct": 40.0,
+        "repressilator_behavior": "Sustained periodic single-cell GFP oscillations slower than host cell division cycle"
+      },
+      "blind_structural_spec": {
+        "topology_type": "minimal_inhibitory_feedback_rings_even_N2_vs_odd_N3",
+        "coupling_regime": "nonlinear_Hill_repression_cooperativity_n_ge_2",
+        "observable_port_Y": "node_0_expression_level_Y",
+        "internal_sink_Z": "remaining_ring_nodes",
+        "perturbation_protocol": "transient_pulse_K_vs_sustained_step_D_and_parity_flip_between_even_2ring_and_odd_3ring",
+        "question_for_blind_prediction": [
+          "Classify the dynamical phase of the even 2-ring (P1_FIXED_MEM) vs the odd 3-ring (P2_PERIODIC).",
+          "Predict (C_mem, C_step_cond) on Y for the even 2-ring under LAW-1: high binary memory C_mem (~1.0b) with low active disturbance erasure C_step_cond (strictly inside simplex C_mem + C_step_cond <= m).",
+          "Predict under LAW-3 why 1-edit local perturbations strongly preserve phase within P1 or P2, whereas transitioning from P1_FIXED_MEM to P2_PERIODIC requires a global parity / topology-changing edit (matching the P1 <-> P2 Frozen-Active chasm)."
+        ]
+      }
+    },
+    {
+      "anchor_id": "ANCHOR_4",
+      "system_name": "Cyclically Sheared Non-Brownian Particle Suspensions (Inert Soft Matter)",
+      "citations": [
+        "Keim, N. C., Paulsen, J. D., & Nagel, S. R. (2013). Multiple transient memories in sheared suspensions: Robustness, structure, and routes to plasticity. Physical Review E, 88(3), 032306.",
+        "Paulsen, J. D., Keim, N. C., & Nagel, S. R. (2014). Multiple Transient Memories in Experiments on Sheared Non-Brownian Suspensions. Physical Review Letters, 113(6), 068301."
+      ],
+      "structural_topology": {
+        "substrate_class": "inert_non_equilibrium_disordered_particle_suspension",
+        "spatial_dimension": 2,
+        "local_rule_symmetry": "homogeneous_pairwise_colliding_particles_with_disordered_initial_positions",
+        "observable_port": "cycle_reversibility_fraction_or_active_particle_fraction_f_gamma",
+        "perturbation_type": "cyclic_oscillatory_shear_strain_amplitude_sequences_with_optional_noise"
+      },
+      "verified_published_observations": {
+        "particle_volume_fraction_range": [0.35, 0.40],
+        "noiseless_single_amplitude_outcome": "Self-organizes into reversible steady state storing memory of largest training strain amplitude gamma; a subsequent larger strain overwrites/erases smaller memories",
+        "multi_memory_transient_behavior": "Alternating strain amplitudes create multiple transient memories during approach to steady state, which vanish upon prolonged noiseless training at the largest amplitude",
+        "noise_restoration_outcome": "Controlled noise restores plasticity and allows multiple strain-amplitude memories to coexist indefinitely"
+      },
+      "blind_structural_spec": {
+        "topology_type": "inert_homogeneous_pairwise_collision_ensemble_under_cyclic_driving",
+        "coupling_regime": "local_hard_sphere_repulsion_kicks_on_overlap_only_zero_genes_zero_learning",
+        "observable_port_Y": "macro_irreversible_activity_readout_at_probe_amplitude",
+        "internal_sink_Z": "microscopic_interparticle_gap_configuration_space",
+        "perturbation_protocol": "transient_amplitude_encoding_K_vs_sustained_large_amplitude_overdrive_D_with_and_without_noise",
+        "question_for_blind_prediction": [
+          "Predict under LAW-1 whether an inert non-biological particle ensemble obeys the exact same C_mem vs C_step_cond simplex exclusion on its macro readout Y (large sustained overdrive D erases smaller transient memory K, storing D in microscopic gaps Z).",
+          "Predict how microscopic configurational state space Z acts as the requisite Ashby sink enabling transient multi-memory storage before full convergence."
+        ]
+      }
+    },
+    {
+      "anchor_id": "ANCHOR_5",
+      "system_name": "Growing Neural Cellular Automata & Recursive LLM Model Collapse",
+      "citations": [
+        "Mordvintsev, A., Randazzo, E., Niklasson, E., & Levin, M. (2020). Growing Neural Cellular Automata. Distill, 5(2), e23.",
+        "Shumailov, I., Shumaylov, Z., Zhao, Y., Papernot, N., Anderson, R., & Gal, Y. (2024). AI models collapse when trained on recursively generated data. Nature, 631, 755-759."
+      ],
+      "structural_topology": {
+        "substrate_class": "weight_shared_2d_neural_ca_and_autoregressive_llm_recursive_copying",
+        "spatial_dimension": 2,
+        "local_rule_symmetry": "strict_2d_translation_invariant_weight_sharing_for_NCA_vs_high_K_unanchored_copying_for_LLM"
+      },
+      "verified_published_observations": {
+        "NCA_channels_per_cell": 16,
+        "NCA_shared_parameters_approx": 8000,
+        "NCA_perception": "local 3x3 Sobel + identity filters",
+        "NCA_behavior": "Grows and regenerates complex 2D target morphologies after large permanent hole damage via shared local update rule",
+        "LLM_model": "OPT-125m fine-tuned on WikiText-2",
+        "LLM_gen0_baseline_perplexity": 34.0,
+        "LLM_gen9_100pct_synthetic_perplexity_approx": 53.0,
+        "LLM_gen9_10pct_real_data_anchor_perplexity_approx": 37.0
+      },
+      "blind_structural_spec": {
+        "topology_type": "partA_2d_weight_shared_multichannel_neural_lattice_AND_partB_high_K_recursive_lossy_copy_chain",
+        "coupling_regime": "partA_radius1_shared_weights_with_16_orthogonal_channels_AND_partB_9_recursive_copy_generations_0pct_vs_10pct_anchor",
+        "observable_port_Y": "partA_visible_morphogenetic_channels_vs_hidden_channels_AND_partB_test_distribution_perplexity",
+        "internal_sink_Z": "partA_12_hidden_intercellular_channels_AND_partB_real_data_anchor_pool",
+        "perturbation_protocol": "partA_permanent_hole_lesion_plus_channel_ablation_AND_partB_recursive_self_copying_G0_to_G9",
+        "question_for_blind_prediction": [
+          "Under Sharpened LAW-2 + LAW-1, predict why weight-shared 2D lattices require orthogonal hidden channels (dim Z > 0) to simultaneously stabilize visible target morphology (C_step/C_equi) and encode spatial coordinates/memory without breaking translation invariance.",
+          "Under Algorithmic Channel Sandwich (Theorem 1 Eigen Ceiling), predict the direction and relative magnitude of Gen 0 -> Gen 9 recursive copy degradation at 0% anchor vs 10% real-data anchor (finite copy-error accumulation without anchor vs bounded error with anchor)."
+        ]
+      }
+    }
+  ]
+}

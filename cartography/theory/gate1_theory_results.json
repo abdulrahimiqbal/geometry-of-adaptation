@@ -1,0 +1,2685 @@
+{
+  "metadata": {
+    "division": "Division II \u2014 Universal Info Theory & Formal Proofs",
+    "z3_version": "4.15.4",
+    "source_gate1_json": "/Users/rahim/Downloads/control-leverage-probe/cartography/gate1/gate1_results.json",
+    "total_elapsed_sec": 8.7825,
+    "all_assertions_passed": true
+  },
+  "target2_formal_proofs": {
+    "T2_1a_simplex_conservation": {
+      "theorem_id": "T2.1a",
+      "title": "Universal Shared-Port Same-Observable Capacity Simplex Conservation & Ashby Sink Variety",
+      "z3_verified_m_values": [
+        1,
+        2,
+        3
+      ],
+      "all_infeasible_k1_plus_k2_gt_m_PROVED_UNSAT": true,
+      "all_feasible_k1_plus_k2_le_m_WITNESS_SAT": true,
+      "ashby_requisite_sink_variety_PROVED_UNSAT_below_2_to_k2": true,
+      "stochastic_shannon_identity_max_abs_err": 0.0,
+      "stochastic_contraction_excess_above_m": 0.0,
+      "grid": {
+        "m_1": {
+          "k1_0_k2_0": {
+            "k1": 0,
+            "k2": 0,
+            "sum": 0,
+            "m": 1,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                1,
+                0
+              ],
+              "fZ": [
+                0,
+                0
+              ],
+              "S_sink": 1
+            },
+            "ashby_sink_variety_tightness": null
+          },
+          "k1_0_k2_1": {
+            "k1": 0,
+            "k2": 1,
+            "sum": 1,
+            "m": 1,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                0,
+                0
+              ],
+              "fZ": [
+                1,
+                0
+              ],
+              "S_sink": 2
+            },
+            "ashby_sink_variety_tightness": {
+              "S_insufficient": 1,
+              "status_insufficient": "PROVED_UNSAT",
+              "S_min_required": 2
+            }
+          },
+          "k1_1_k2_0": {
+            "k1": 1,
+            "k2": 0,
+            "sum": 1,
+            "m": 1,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                1,
+                0
+              ],
+              "fZ": [
+                0,
+                0
+              ],
+              "S_sink": 1
+            },
+            "ashby_sink_variety_tightness": null
+          },
+          "k1_1_k2_1": {
+            "k1": 1,
+            "k2": 1,
+            "sum": 2,
+            "m": 1,
+            "status": "PROVED_UNSAT",
+            "sink_tested": 2
+          }
+        },
+        "m_2": {
+          "k1_0_k2_0": {
+            "k1": 0,
+            "k2": 0,
+            "sum": 0,
+            "m": 2,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "fZ": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "S_sink": 1
+            },
+            "ashby_sink_variety_tightness": null
+          },
+          "k1_0_k2_1": {
+            "k1": 0,
+            "k2": 1,
+            "sum": 1,
+            "m": 2,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                3,
+                1,
+                3,
+                1
+              ],
+              "fZ": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "S_sink": 2
+            },
+            "ashby_sink_variety_tightness": {
+              "S_insufficient": 1,
+              "status_insufficient": "PROVED_UNSAT",
+              "S_min_required": 2
+            }
+          },
+          "k1_0_k2_2": {
+            "k1": 0,
+            "k2": 2,
+            "sum": 2,
+            "m": 2,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                3,
+                3,
+                3,
+                3
+              ],
+              "fZ": [
+                3,
+                2,
+                0,
+                1
+              ],
+              "S_sink": 4
+            },
+            "ashby_sink_variety_tightness": {
+              "S_insufficient": 3,
+              "status_insufficient": "PROVED_UNSAT",
+              "S_min_required": 4
+            }
+          },
+          "k1_1_k2_0": {
+            "k1": 1,
+            "k2": 0,
+            "sum": 1,
+            "m": 2,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                2,
+                0,
+                1,
+                3
+              ],
+              "fZ": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "S_sink": 1
+            },
+            "ashby_sink_variety_tightness": null
+          },
+          "k1_1_k2_1": {
+            "k1": 1,
+            "k2": 1,
+            "sum": 2,
+            "m": 2,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                2,
+                3,
+                2,
+                3
+              ],
+              "fZ": [
+                1,
+                0,
+                0,
+                1
+              ],
+              "S_sink": 2
+            },
+            "ashby_sink_variety_tightness": {
+              "S_insufficient": 1,
+              "status_insufficient": "PROVED_UNSAT",
+              "S_min_required": 2
+            }
+          },
+          "k1_1_k2_2": {
+            "k1": 1,
+            "k2": 2,
+            "sum": 3,
+            "m": 2,
+            "status": "PROVED_UNSAT",
+            "sink_tested": 4
+          },
+          "k1_2_k2_0": {
+            "k1": 2,
+            "k2": 0,
+            "sum": 2,
+            "m": 2,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                2,
+                1,
+                3,
+                0
+              ],
+              "fZ": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "S_sink": 1
+            },
+            "ashby_sink_variety_tightness": null
+          },
+          "k1_2_k2_1": {
+            "k1": 2,
+            "k2": 1,
+            "sum": 3,
+            "m": 2,
+            "status": "PROVED_UNSAT",
+            "sink_tested": 4
+          },
+          "k1_2_k2_2": {
+            "k1": 2,
+            "k2": 2,
+            "sum": 4,
+            "m": 2,
+            "status": "PROVED_UNSAT",
+            "sink_tested": 4
+          }
+        },
+        "m_3": {
+          "k1_0_k2_0": {
+            "k1": 0,
+            "k2": 0,
+            "sum": 0,
+            "m": 3,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                2,
+                4,
+                0,
+                5,
+                3,
+                1,
+                7,
+                6
+              ],
+              "fZ": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "S_sink": 1
+            },
+            "ashby_sink_variety_tightness": null
+          },
+          "k1_0_k2_1": {
+            "k1": 0,
+            "k2": 1,
+            "sum": 1,
+            "m": 3,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                3,
+                7,
+                6,
+                7,
+                1,
+                6,
+                1,
+                3
+              ],
+              "fZ": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              "S_sink": 2
+            },
+            "ashby_sink_variety_tightness": {
+              "S_insufficient": 1,
+              "status_insufficient": "PROVED_UNSAT",
+              "S_min_required": 2
+            }
+          },
+          "k1_0_k2_2": {
+            "k1": 0,
+            "k2": 2,
+            "sum": 2,
+            "m": 3,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                6,
+                2,
+                2,
+                2,
+                6,
+                2,
+                6,
+                6
+              ],
+              "fZ": [
+                1,
+                1,
+                2,
+                3,
+                3,
+                0,
+                2,
+                0
+              ],
+              "S_sink": 4
+            },
+            "ashby_sink_variety_tightness": {
+              "S_insufficient": 3,
+              "status_insufficient": "PROVED_UNSAT",
+              "S_min_required": 4
+            }
+          },
+          "k1_0_k2_3": {
+            "k1": 0,
+            "k2": 3,
+            "sum": 3,
+            "m": 3,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                7,
+                7,
+                7,
+                7,
+                7,
+                7,
+                7,
+                7
+              ],
+              "fZ": [
+                7,
+                4,
+                3,
+                6,
+                5,
+                2,
+                0,
+                1
+              ],
+              "S_sink": 8
+            },
+            "ashby_sink_variety_tightness": {
+              "S_insufficient": 7,
+              "status_insufficient": "PROVED_UNSAT",
+              "S_min_required": 8
+            }
+          },
+          "k1_1_k2_0": {
+            "k1": 1,
+            "k2": 0,
+            "sum": 1,
+            "m": 3,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                2,
+                3,
+                0,
+                6,
+                7,
+                4,
+                5,
+                1
+              ],
+              "fZ": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "S_sink": 1
+            },
+            "ashby_sink_variety_tightness": null
+          },
+          "k1_1_k2_1": {
+            "k1": 1,
+            "k2": 1,
+            "sum": 2,
+            "m": 3,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                2,
+                0,
+                6,
+                1,
+                1,
+                6,
+                2,
+                0
+              ],
+              "fZ": [
+                1,
+                0,
+                1,
+                0,
+                1,
+                0,
+                0,
+                1
+              ],
+              "S_sink": 2
+            },
+            "ashby_sink_variety_tightness": {
+              "S_insufficient": 1,
+              "status_insufficient": "PROVED_UNSAT",
+              "S_min_required": 2
+            }
+          },
+          "k1_1_k2_2": {
+            "k1": 1,
+            "k2": 2,
+            "sum": 3,
+            "m": 3,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                3,
+                3,
+                1,
+                3,
+                3,
+                1,
+                1,
+                1
+              ],
+              "fZ": [
+                3,
+                1,
+                1,
+                0,
+                2,
+                0,
+                3,
+                2
+              ],
+              "S_sink": 4
+            },
+            "ashby_sink_variety_tightness": {
+              "S_insufficient": 3,
+              "status_insufficient": "PROVED_UNSAT",
+              "S_min_required": 4
+            }
+          },
+          "k1_1_k2_3": {
+            "k1": 1,
+            "k2": 3,
+            "sum": 4,
+            "m": 3,
+            "status": "PROVED_UNSAT",
+            "sink_tested": 8
+          },
+          "k1_2_k2_0": {
+            "k1": 2,
+            "k2": 0,
+            "sum": 2,
+            "m": 3,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                2,
+                4,
+                5,
+                1,
+                7,
+                6,
+                0,
+                3
+              ],
+              "fZ": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "S_sink": 1
+            },
+            "ashby_sink_variety_tightness": null
+          },
+          "k1_2_k2_1": {
+            "k1": 2,
+            "k2": 1,
+            "sum": 3,
+            "m": 3,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                2,
+                4,
+                5,
+                6,
+                4,
+                5,
+                2,
+                6
+              ],
+              "fZ": [
+                1,
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "S_sink": 2
+            },
+            "ashby_sink_variety_tightness": {
+              "S_insufficient": 1,
+              "status_insufficient": "PROVED_UNSAT",
+              "S_min_required": 2
+            }
+          },
+          "k1_2_k2_2": {
+            "k1": 2,
+            "k2": 2,
+            "sum": 4,
+            "m": 3,
+            "status": "PROVED_UNSAT",
+            "sink_tested": 8
+          },
+          "k1_2_k2_3": {
+            "k1": 2,
+            "k2": 3,
+            "sum": 5,
+            "m": 3,
+            "status": "PROVED_UNSAT",
+            "sink_tested": 8
+          },
+          "k1_3_k2_0": {
+            "k1": 3,
+            "k2": 0,
+            "sum": 3,
+            "m": 3,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "fY": [
+                7,
+                4,
+                2,
+                5,
+                6,
+                0,
+                1,
+                3
+              ],
+              "fZ": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "S_sink": 1
+            },
+            "ashby_sink_variety_tightness": null
+          },
+          "k1_3_k2_1": {
+            "k1": 3,
+            "k2": 1,
+            "sum": 4,
+            "m": 3,
+            "status": "PROVED_UNSAT",
+            "sink_tested": 8
+          },
+          "k1_3_k2_2": {
+            "k1": 3,
+            "k2": 2,
+            "sum": 5,
+            "m": 3,
+            "status": "PROVED_UNSAT",
+            "sink_tested": 8
+          },
+          "k1_3_k2_3": {
+            "k1": 3,
+            "k2": 3,
+            "sum": 6,
+            "m": 3,
+            "status": "PROVED_UNSAT",
+            "sink_tested": 8
+          }
+        }
+      },
+      "elapsed_sec": 4.9421
+    },
+    "T2_1b_surrogate_and_temporal_tax": {
+      "theorem_id": "T2.1b",
+      "title": "Hamming-MSE Surrogate Tight Bound & Time-Homogeneous Dual-Schedule Temporal-Discrimination State Tax",
+      "exhaustive_8_to_8_surrogate_audit": {
+        "total_functions_covered": 16777216,
+        "output_multiset_classes": 6435,
+        "global_supremum_bits": 3.082408,
+        "global_supremum_excess_over_3": 0.082408,
+        "global_maximizer": {
+          "output_multiset": [
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "H_Y": 2.75,
+          "C_rej_MSE": 0.33240790420518546,
+          "sum": 3.0824079042051853
+        },
+        "coordinate_separable_exact_ceiling_bits": 3.0,
+        "by_image_cardinality": {
+          "1": {
+            "im_size": 1,
+            "output_multiset": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "H_Y": 0.0,
+            "C_rej_MSE": 3.0,
+            "sum": 3.0
+          },
+          "2": {
+            "im_size": 2,
+            "output_multiset": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "H_Y": 0.5435644431995964,
+            "C_rej_MSE": 2.0739493475561566,
+            "sum": 2.617513790755753
+          },
+          "3": {
+            "im_size": 3,
+            "output_multiset": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              2
+            ],
+            "H_Y": 1.061278124459133,
+            "C_rej_MSE": 1.6797014001530126,
+            "sum": 2.7409795246121456
+          },
+          "4": {
+            "im_size": 4,
+            "output_multiset": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              4
+            ],
+            "H_Y": 1.9056390622295665,
+            "C_rej_MSE": 1.0905327795237565,
+            "sum": 2.996171841753323
+          },
+          "5": {
+            "im_size": 5,
+            "output_multiset": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              4
+            ],
+            "H_Y": 2.25,
+            "C_rej_MSE": 0.6892558116268649,
+            "sum": 2.939255811626865
+          },
+          "6": {
+            "im_size": 6,
+            "output_multiset": [
+              0,
+              0,
+              1,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "H_Y": 2.5,
+            "C_rej_MSE": 0.48898684683500054,
+            "sum": 2.9889868468350005
+          },
+          "7": {
+            "im_size": 7,
+            "output_multiset": [
+              0,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "H_Y": 2.75,
+            "C_rej_MSE": 0.33240790420518546,
+            "sum": 3.0824079042051853
+          },
+          "8": {
+            "im_size": 8,
+            "output_multiset": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "H_Y": 3.0,
+            "C_rej_MSE": 0.0,
+            "sum": 3.0
+          }
+        }
+      },
+      "z3_temporal_discrimination_state_tax": [
+        {
+          "m": 1,
+          "k1_mem": 1,
+          "k2_step": 1,
+          "sum_bits": 2,
+          "Z_min_exact": 2,
+          "delta_K_temp_bits": 1.0,
+          "trace": [
+            {
+              "Z_cardinality": 1,
+              "state_bits": 0.0,
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            {
+              "Z_cardinality": 2,
+              "state_bits": 1.0,
+              "status": "WITNESS_SAT",
+              "witness": {
+                "fY": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "fZ": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "m": 2,
+          "k1_mem": 2,
+          "k2_step": 1,
+          "sum_bits": 3,
+          "Z_min_exact": 2,
+          "delta_K_temp_bits": 1.0,
+          "trace": [
+            {
+              "Z_cardinality": 1,
+              "state_bits": 0.0,
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            {
+              "Z_cardinality": 2,
+              "state_bits": 1.0,
+              "status": "WITNESS_SAT",
+              "witness": {
+                "fY": [
+                  [
+                    3,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "fZ": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "m": 2,
+          "k1_mem": 2,
+          "k2_step": 2,
+          "sum_bits": 4,
+          "Z_min_exact": 3,
+          "delta_K_temp_bits": 1.584963,
+          "trace": [
+            {
+              "Z_cardinality": 1,
+              "state_bits": 0.0,
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            {
+              "Z_cardinality": 2,
+              "state_bits": 1.0,
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            {
+              "Z_cardinality": 3,
+              "state_bits": 1.584962500721156,
+              "status": "WITNESS_SAT",
+              "witness": {
+                "fY": [
+                  [
+                    3,
+                    0,
+                    3
+                  ],
+                  [
+                    3,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    2
+                  ]
+                ],
+                "fZ": [
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "m": 3,
+          "k1_mem": 3,
+          "k2_step": 1,
+          "sum_bits": 4,
+          "Z_min_exact": 2,
+          "delta_K_temp_bits": 1.0,
+          "trace": [
+            {
+              "Z_cardinality": 1,
+              "state_bits": 0.0,
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            {
+              "Z_cardinality": 2,
+              "state_bits": 1.0,
+              "status": "WITNESS_SAT",
+              "witness": null
+            }
+          ]
+        },
+        {
+          "m": 3,
+          "k1_mem": 3,
+          "k2_step": 3,
+          "sum_bits": 6,
+          "Z_min_exact": 3,
+          "delta_K_temp_bits": 1.584963,
+          "trace": [
+            {
+              "Z_cardinality": 1,
+              "state_bits": 0.0,
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            {
+              "Z_cardinality": 2,
+              "state_bits": 1.0,
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            {
+              "Z_cardinality": 3,
+              "state_bits": 1.584962500721156,
+              "status": "WITNESS_SAT",
+              "witness": null
+            }
+          ]
+        }
+      ],
+      "elapsed_sec": 0.4845
+    },
+    "T2_2ab_homogeneous_exclusion_and_bit_tax": {
+      "theorem_id": "T2.2a_T2.2b",
+      "title": "Symmetry-Forced Homogeneous Interior Exclusion (R=1 UNSAT) & Exact Orthogonalization Bit-Tax (Delta K_min = 1 bit, R=2 SAT)",
+      "results": {
+        "m_2": {
+          "R1_homogeneous_dK0": {
+            "k1_0_k2_0": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 1,
+                "delta_K_bits": 0.0,
+                "selectors": [
+                  0,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_0_k2_1": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_0_k2_2": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 1,
+                "delta_K_bits": 0.0,
+                "selectors": [
+                  0,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "k1_1_k2_0": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_1_k2_1": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_1_k2_2": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_2_k2_0": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 1,
+                "delta_K_bits": 0.0,
+                "selectors": [
+                  0,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_2_k2_1": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_2_k2_2": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            }
+          },
+          "R2_orthogonalized_dK1": {
+            "k1_0_k2_0": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  1,
+                  1
+                ],
+                "rules_Y": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_0_k2_1": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  1,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_0_k2_2": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  1,
+                  1
+                ],
+                "rules_Y": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_1_k2_0": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  0,
+                  1
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_1_k2_1": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  1,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "k1_1_k2_2": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_2_k2_0": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  0,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_2_k2_1": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_2_k2_2": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            }
+          }
+        },
+        "m_3": {
+          "R1_homogeneous_dK0": {
+            "k1_0_k2_0": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 1,
+                "delta_K_bits": 0.0,
+                "selectors": [
+                  0,
+                  0,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_0_k2_1": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_0_k2_2": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_0_k2_3": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 1,
+                "delta_K_bits": 0.0,
+                "selectors": [
+                  0,
+                  0,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_1_k2_0": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_1_k2_1": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_1_k2_2": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_1_k2_3": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_2_k2_0": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_2_k2_1": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_2_k2_2": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_2_k2_3": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_3_k2_0": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 1,
+                "delta_K_bits": 0.0,
+                "selectors": [
+                  0,
+                  0,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_3_k2_1": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_3_k2_2": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_3_k2_3": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            }
+          },
+          "R2_orthogonalized_dK1": {
+            "k1_0_k2_0": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  1,
+                  1,
+                  1
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_0_k2_1": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  0,
+                  1,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "k1_0_k2_2": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  0,
+                  1,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_0_k2_3": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  1,
+                  1,
+                  1
+                ],
+                "rules_Y": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_1_k2_0": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  0,
+                  1,
+                  1
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_1_k2_1": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_1_k2_2": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  1,
+                  0,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "k1_1_k2_3": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_2_k2_0": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  0,
+                  1,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_2_k2_1": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  1,
+                  0,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              }
+            },
+            "k1_2_k2_2": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_2_k2_3": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_3_k2_0": {
+              "status": "WITNESS_SAT",
+              "witness": {
+                "R_rules": 2,
+                "delta_K_bits": 1.0,
+                "selectors": [
+                  0,
+                  0,
+                  0
+                ],
+                "rules_Y": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                "rules_Z": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ]
+              }
+            },
+            "k1_3_k2_1": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_3_k2_2": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            },
+            "k1_3_k2_3": {
+              "status": "PROVED_UNSAT",
+              "witness": null
+            }
+          },
+          "interior_ge1_ge1_R1": "PROVED_UNSAT",
+          "interior_ge1_ge1_R2": {
+            "status": "WITNESS_SAT",
+            "witness": {
+              "selectors": [
+                1,
+                0,
+                1
+              ],
+              "C_mem": 1,
+              "C_step": 2,
+              "rules_Y": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "rules_Z": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ]
+            }
+          },
+          "exact_1_1_subfrontier_needs_R3_like_KBN202": {
+            "R2_status": "PROVED_UNSAT",
+            "R3_status": "WITNESS_SAT",
+            "R3_witness": {
+              "R_rules": 3,
+              "delta_K_bits": 1.584962500721156,
+              "selectors": [
+                0,
+                2,
+                1
+              ],
+              "rules_Y": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "rules_Z": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "elapsed_sec": 0.1408
+    },
+    "T2_2c_homogeneous_loopholes": {
+      "theorem_id": "T2.2c",
+      "title": "Homogeneous Symmetry-Breaking Loophole Audit (Spatial-Shift Echo Buffer & Context-MUX Rule 202/203)",
+      "loophole_1_spatial_shift_echo": {
+        "m": 3,
+        "single_time_echo_by_L": {
+          "L_4": {
+            "L": 4,
+            "status": "PROVED_UNSAT",
+            "witness": null
+          },
+          "L_5": {
+            "L": 5,
+            "status": "PROVED_UNSAT",
+            "witness": null
+          },
+          "L_6": {
+            "L": 6,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "L": 6,
+              "v": 1,
+              "t_echo_mem": 6,
+              "t_evict_step": 9
+            }
+          },
+          "L_8": {
+            "L": 8,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "L": 8,
+              "v": 1,
+              "t_echo_mem": 8,
+              "t_evict_step": 3
+            }
+          },
+          "L_32": {
+            "L": 32,
+            "status": "WITNESS_SAT",
+            "witness": {
+              "L": 32,
+              "v": 1,
+              "t_echo_mem": 64,
+              "t_evict_step": 22
+            }
+          }
+        },
+        "two_sample_gap_m_grazing_possible": "WITNESS_SAT",
+        "three_sample_span_2m_L32_echo_eliminated": "PROVED_UNSAT",
+        "eca_shift_rules_empirical_verification": {
+          "15": {
+            "C_step": 1.0,
+            "C_mem": 0.0
+          },
+          "85": {
+            "C_step": 1.0,
+            "C_mem": 0.0
+          },
+          "170": {
+            "C_step": 1.0,
+            "C_mem": 0.0
+          },
+          "240": {
+            "C_step": 1.0,
+            "C_mem": 0.0
+          }
+        }
+      },
+      "loophole_2_context_mux": {
+        "z3_eca202_equals_MUX_L_C_R": "PROVED_UNSAT",
+        "exhaustive_256_eca_worst_bg_ge_05_count": 0,
+        "exhaustive_256_eca_pooled_ge_10_count": 0,
+        "best_worst_bg_eca": {
+          "rule": 223,
+          "min_both": 0.4329,
+          "min_bg_mem": 0.5436,
+          "min_bg_rej": 0.4329
+        },
+        "eca_202_203_boundary_bit31_regime_split": {
+          "rule_202": {
+            "pooled_C_mem": 0.6588043552660694,
+            "pooled_C_step": 0.7030551004507966,
+            "per_bg": [
+              {
+                "bg_idx": 0,
+                "left_boundary_bit31": 0,
+                "H_mem_bg": 0.5436,
+                "C_rej_bg": 2.0739
+              },
+              {
+                "bg_idx": 1,
+                "left_boundary_bit31": 0,
+                "H_mem_bg": 0.5436,
+                "C_rej_bg": 2.0739
+              },
+              {
+                "bg_idx": 2,
+                "left_boundary_bit31": 0,
+                "H_mem_bg": 0.5436,
+                "C_rej_bg": 0.8623
+              },
+              {
+                "bg_idx": 3,
+                "left_boundary_bit31": 1,
+                "H_mem_bg": 1.75,
+                "C_rej_bg": 0.4329
+              },
+              {
+                "bg_idx": 4,
+                "left_boundary_bit31": 1,
+                "H_mem_bg": 1.2988,
+                "C_rej_bg": 0.0947
+              },
+              {
+                "bg_idx": 5,
+                "left_boundary_bit31": 1,
+                "H_mem_bg": 1.2988,
+                "C_rej_bg": 0.8623
+              }
+            ]
+          },
+          "rule_203": {
+            "pooled_C_mem": 0.5884098080214437,
+            "pooled_C_step": 0.827448318708214,
+            "per_bg": [
+              {
+                "bg_idx": 0,
+                "left_boundary_bit31": 0,
+                "H_mem_bg": 0.8113,
+                "C_rej_bg": 2.0739
+              },
+              {
+                "bg_idx": 1,
+                "left_boundary_bit31": 0,
+                "H_mem_bg": 0.8113,
+                "C_rej_bg": 2.0739
+              },
+              {
+                "bg_idx": 2,
+                "left_boundary_bit31": 0,
+                "H_mem_bg": 1.9056,
+                "C_rej_bg": 0.8623
+              },
+              {
+                "bg_idx": 3,
+                "left_boundary_bit31": 1,
+                "H_mem_bg": 1.75,
+                "C_rej_bg": 0.4329
+              },
+              {
+                "bg_idx": 4,
+                "left_boundary_bit31": 1,
+                "H_mem_bg": 1.2988,
+                "C_rej_bg": 0.6893
+              },
+              {
+                "bg_idx": 5,
+                "left_boundary_bit31": 1,
+                "H_mem_bg": 1.2988,
+                "C_rej_bg": 1.4262
+              }
+            ]
+          }
+        }
+      },
+      "elapsed_sec": 1.6587
+    }
+  },
+  "target1_formal_proofs_and_decomposition": {
+    "T1_1_boolean_influence_lipschitz": {
+      "theorem_id": "T1.1",
+      "title": "Exact 1-Bit Truth-Table Boolean Influence, Spatial-Coupling, and Derrida Sensitivity Lipschitz Bounds",
+      "results": {
+        "k_2": {
+          "k_inputs": 2,
+          "truth_table_bits": 4,
+          "directional_influence_quantum": 0.5,
+          "z3_dir_influence_quantum": "PROVED_UNSAT",
+          "derrida_lambda1_lipschitz_bound": 0.5,
+          "total_sensitivity_S_lipschitz_bound": 1.0,
+          "z3_derrida_lipschitz": "PROVED_UNSAT",
+          "langton_bias_quantum": 0.25,
+          "z3_langton_bias_quantum": "PROVED_UNSAT",
+          "max_1edit_spatial_coupling_from_Sext0": 0.5,
+          "z3_spatial_coupling_jump_ceiling": "PROVED_UNSAT",
+          "min_hamming_dist_frozen_S0_to_max_Sk": 2,
+          "z3_min_hamming_below_threshold": "PROVED_UNSAT",
+          "z3_min_hamming_at_threshold_witness": {
+            "status": "WITNESS_SAT",
+            "f_rule_int": 0,
+            "g_rule_int": 9
+          },
+          "kbn_N8_network_avg_derrida_bound": 0.0625
+        },
+        "k_3": {
+          "k_inputs": 3,
+          "truth_table_bits": 8,
+          "directional_influence_quantum": 0.25,
+          "z3_dir_influence_quantum": "PROVED_UNSAT",
+          "derrida_lambda1_lipschitz_bound": 0.25,
+          "total_sensitivity_S_lipschitz_bound": 0.75,
+          "z3_derrida_lipschitz": "PROVED_UNSAT",
+          "langton_bias_quantum": 0.125,
+          "z3_langton_bias_quantum": "PROVED_UNSAT",
+          "max_1edit_spatial_coupling_from_Sext0": 0.5,
+          "z3_spatial_coupling_jump_ceiling": "PROVED_UNSAT",
+          "min_hamming_dist_frozen_S0_to_max_Sk": 4,
+          "z3_min_hamming_below_threshold": "PROVED_UNSAT",
+          "z3_min_hamming_at_threshold_witness": {
+            "status": "WITNESS_SAT",
+            "f_rule_int": 0,
+            "g_rule_int": 105
+          }
+        }
+      },
+      "elapsed_sec": 0.1496
+    },
+    "T1_empirical_continuity_vs_topology": {
+      "theorem_id": "T1_AUDIT",
+      "title": "Target 1 Decomposition: 1D Lipschitz Continuity vs. Surviving Non-1D Bifurcation Topology",
+      "single_universe_explained_variance": {
+        "ECA": {
+          "R2_linear_abs_a_minus_b": 0.1172,
+          "R2_arbitrary_f_abs_a_minus_b": 0.3835,
+          "R2_abs_a_minus_b_plus_marginals": 0.1543,
+          "R2_1D_gaussian_walk_best": 0.5585,
+          "sigma_star_1D_walk": 0.11,
+          "R2_frozen_active_block_only": 0.5451,
+          "R2_two_feature_block_plus_P34": 0.6606,
+          "detailed_balance_sym_r": 0.9925
+        },
+        "KBN": {
+          "R2_linear_abs_a_minus_b": 0.2148,
+          "R2_arbitrary_f_abs_a_minus_b": 0.2996,
+          "R2_abs_a_minus_b_plus_marginals": 0.439,
+          "R2_1D_gaussian_walk_best": 0.6401,
+          "sigma_star_1D_walk": 0.08,
+          "R2_frozen_active_block_only": 0.3864,
+          "R2_two_feature_block_plus_P34": 0.8629,
+          "detailed_balance_sym_r": 0.836
+        },
+        "TM": {
+          "R2_linear_abs_a_minus_b": 0.323,
+          "R2_arbitrary_f_abs_a_minus_b": 0.409,
+          "R2_abs_a_minus_b_plus_marginals": 0.5939,
+          "R2_1D_gaussian_walk_best": 0.6757,
+          "sigma_star_1D_walk": 0.09,
+          "R2_frozen_active_block_only": 0.7062,
+          "R2_two_feature_block_plus_P34": 0.8379,
+          "detailed_balance_sym_r": 0.9593
+        },
+        "KBN_1WIRE": {
+          "R2_linear_abs_a_minus_b": 0.0791,
+          "R2_arbitrary_f_abs_a_minus_b": 0.1301,
+          "R2_abs_a_minus_b_plus_marginals": 0.2584,
+          "R2_1D_gaussian_walk_best": 0.3579,
+          "sigma_star_1D_walk": 0.02,
+          "R2_frozen_active_block_only": 0.1555,
+          "R2_two_feature_block_plus_P34": 0.7048,
+          "detailed_balance_sym_r": 0.5076
+        }
+      },
+      "null_1D_walk_cross_universe_r": {
+        "ECA_vs_KBN": 0.9355,
+        "ECA_vs_TM": 0.9456,
+        "KBN_vs_TM": 0.9083
+      },
+      "pairwise_partial_correlations": {
+        "ECA_vs_KBN": {
+          "0_raw_offdiag_20": {
+            "partial_r": 0.6619,
+            "p_perm_10k": 0.0009,
+            "p_mantel_exact_120": 0.0333
+          },
+          "1_ctrl_abs_a_minus_b": {
+            "partial_r": 0.6044,
+            "p_perm_10k": 0.0013,
+            "p_mantel_exact_120": 0.0083
+          },
+          "2_ctrl_any_f_abs_a_minus_b": {
+            "partial_r": 0.5448,
+            "p_perm_10k": 0.0043,
+            "p_mantel_exact_120": 0.025
+          },
+          "3_ctrl_abs_a_minus_b_and_marginals": {
+            "partial_r": 0.6387,
+            "p_perm_10k": 0.0005,
+            "p_mantel_exact_120": 0.0083
+          },
+          "4_ctrl_best_1D_gaussian_walk": {
+            "partial_r": 0.3855,
+            "p_perm_10k": 0.0495,
+            "p_mantel_exact_120": 0.1667
+          },
+          "5_ctrl_fixed_sig010_1D_walk": {
+            "partial_r": 0.3545,
+            "p_perm_10k": 0.0653,
+            "p_mantel_exact_120": 0.2083
+          },
+          "6_ctrl_two_feature_block_plus_P34": {
+            "partial_r": -0.1469,
+            "p_perm_10k": 0.7322,
+            "p_mantel_exact_120": 0.7667
+          }
+        },
+        "ECA_vs_TM": {
+          "0_raw_offdiag_20": {
+            "partial_r": 0.8075,
+            "p_perm_10k": 0.0001,
+            "p_mantel_exact_120": 0.0083
+          },
+          "1_ctrl_abs_a_minus_b": {
+            "partial_r": 0.7929,
+            "p_perm_10k": 0.0001,
+            "p_mantel_exact_120": 0.0083
+          },
+          "2_ctrl_any_f_abs_a_minus_b": {
+            "partial_r": 0.7946,
+            "p_perm_10k": 0.0001,
+            "p_mantel_exact_120": 0.0167
+          },
+          "3_ctrl_abs_a_minus_b_and_marginals": {
+            "partial_r": 0.8004,
+            "p_perm_10k": 0.0001,
+            "p_mantel_exact_120": 0.0167
+          },
+          "4_ctrl_best_1D_gaussian_walk": {
+            "partial_r": 0.6078,
+            "p_perm_10k": 0.0025,
+            "p_mantel_exact_120": 0.0917
+          },
+          "5_ctrl_fixed_sig010_1D_walk": {
+            "partial_r": 0.6332,
+            "p_perm_10k": 0.0026,
+            "p_mantel_exact_120": 0.0833
+          },
+          "6_ctrl_two_feature_block_plus_P34": {
+            "partial_r": 0.2719,
+            "p_perm_10k": 0.1248,
+            "p_mantel_exact_120": 0.2667
+          }
+        },
+        "KBN_vs_TM": {
+          "0_raw_offdiag_20": {
+            "partial_r": 0.8044,
+            "p_perm_10k": 0.0001,
+            "p_mantel_exact_120": 0.0167
+          },
+          "1_ctrl_abs_a_minus_b": {
+            "partial_r": 0.7421,
+            "p_perm_10k": 0.0002,
+            "p_mantel_exact_120": 0.0083
+          },
+          "2_ctrl_any_f_abs_a_minus_b": {
+            "partial_r": 0.7118,
+            "p_perm_10k": 0.0005,
+            "p_mantel_exact_120": 0.0167
+          },
+          "3_ctrl_abs_a_minus_b_and_marginals": {
+            "partial_r": 0.6841,
+            "p_perm_10k": 0.0007,
+            "p_mantel_exact_120": 0.0333
+          },
+          "4_ctrl_best_1D_gaussian_walk": {
+            "partial_r": 0.7231,
+            "p_perm_10k": 0.0005,
+            "p_mantel_exact_120": 0.0083
+          },
+          "5_ctrl_fixed_sig010_1D_walk": {
+            "partial_r": 0.6619,
+            "p_perm_10k": 0.001,
+            "p_mantel_exact_120": 0.0083
+          },
+          "6_ctrl_two_feature_block_plus_P34": {
+            "partial_r": 0.2117,
+            "p_perm_10k": 0.1846,
+            "p_mantel_exact_120": 0.1667
+          }
+        },
+        "KBN_vs_KBN_1WIRE": {
+          "0_raw_offdiag_20": {
+            "partial_r": 0.7787,
+            "p_perm_10k": 0.002,
+            "p_mantel_exact_120": 0.025
+          },
+          "1_ctrl_abs_a_minus_b": {
+            "partial_r": 0.7624,
+            "p_perm_10k": 0.0006,
+            "p_mantel_exact_120": 0.0417
+          },
+          "2_ctrl_any_f_abs_a_minus_b": {
+            "partial_r": 0.7632,
+            "p_perm_10k": 0.0004,
+            "p_mantel_exact_120": 0.0083
+          },
+          "3_ctrl_abs_a_minus_b_and_marginals": {
+            "partial_r": 0.6831,
+            "p_perm_10k": 0.0004,
+            "p_mantel_exact_120": 0.0083
+          },
+          "4_ctrl_best_1D_gaussian_walk": {
+            "partial_r": 0.5839,
+            "p_perm_10k": 0.0046,
+            "p_mantel_exact_120": 0.0083
+          },
+          "5_ctrl_fixed_sig010_1D_walk": {
+            "partial_r": 0.6372,
+            "p_perm_10k": 0.0008,
+            "p_mantel_exact_120": 0.0083
+          },
+          "6_ctrl_two_feature_block_plus_P34": {
+            "partial_r": 0.1092,
+            "p_perm_10k": 0.3244,
+            "p_mantel_exact_120": 0.35
+          }
+        }
+      },
+      "universal_residuals_beyond_1D_walk_gt_025": [
+        {
+          "edge": "P0_TRIVIAL -> P2_PERIODIC",
+          "direction_beyond_1D_walk": "ENRICHED_BEYOND_1D",
+          "residuals": {
+            "ECA": 0.404,
+            "KBN": 0.381,
+            "TM": 0.709
+          }
+        },
+        {
+          "edge": "P1_FIXED_MEM -> P2_PERIODIC",
+          "direction_beyond_1D_walk": "SUPPRESSED_BEYOND_1D",
+          "residuals": {
+            "ECA": -0.617,
+            "KBN": -1.179,
+            "TM": -0.768
+          }
+        },
+        {
+          "edge": "P1_FIXED_MEM -> P3_COMPLEX",
+          "direction_beyond_1D_walk": "SUPPRESSED_BEYOND_1D",
+          "residuals": {
+            "ECA": -1.057,
+            "KBN": -0.274,
+            "TM": -0.756
+          }
+        },
+        {
+          "edge": "P2_PERIODIC -> P1_FIXED_MEM",
+          "direction_beyond_1D_walk": "SUPPRESSED_BEYOND_1D",
+          "residuals": {
+            "ECA": -0.609,
+            "KBN": -0.593,
+            "TM": -0.718
+          }
+        },
+        {
+          "edge": "P3_COMPLEX -> P4_CHAOTIC",
+          "direction_beyond_1D_walk": "ENRICHED_BEYOND_1D",
+          "residuals": {
+            "ECA": 0.39,
+            "KBN": 0.821,
+            "TM": 0.59
+          }
+        },
+        {
+          "edge": "P4_CHAOTIC -> P3_COMPLEX",
+          "direction_beyond_1D_walk": "ENRICHED_BEYOND_1D",
+          "residuals": {
+            "ECA": 0.413,
+            "KBN": 1.455,
+            "TM": 0.367
+          }
+        }
+      ],
+      "elapsed_sec": 1.2835
+    }
+  },
+  "target3_formal_kill_audit": {
+    "theorem_id": "T3_KILL_AUDIT",
+    "title": "Target 3 Formal Diagnosis & Kill Recommendation + Unencoded Scrambling Lemma (Proposition T3.1)",
+    "verdict": "RECOMMEND_KILL_TARGET_3",
+    "proposition_T3_1_z3_scrambling_zero_rejection": {
+      "m_1": {
+        "m": 1,
+        "N": 2,
+        "all_y_base_checked": 2,
+        "claim": "sum_x hw(pi(x)^y_base)^2 == sum_x hw(x^y_base)^2 for all bijections pi and all y_base in {0..2^m-1}",
+        "status": "PROVED_UNSAT"
+      },
+      "m_2": {
+        "m": 2,
+        "N": 4,
+        "all_y_base_checked": 4,
+        "claim": "sum_x hw(pi(x)^y_base)^2 == sum_x hw(x^y_base)^2 for all bijections pi and all y_base in {0..2^m-1}",
+        "status": "PROVED_UNSAT"
+      },
+      "m_3": {
+        "m": 3,
+        "N": 8,
+        "all_y_base_checked": 8,
+        "claim": "sum_x hw(pi(x)^y_base)^2 == sum_x hw(x^y_base)^2 for all bijections pi and all y_base in {0..2^m-1}",
+        "status": "PROVED_UNSAT"
+      }
+    },
+    "within_universe_estimator_discordance": {
+      "ECA": {
+        "spearman_matrix": {
+          "D1_transient": {
+            "D1_transient": 1.0,
+            "D2_derrida": 0.5761,
+            "D3_excess_mi": 0.0155,
+            "D4_lz_ratio": 0.6902
+          },
+          "D2_derrida": {
+            "D1_transient": 0.5761,
+            "D2_derrida": 1.0,
+            "D3_excess_mi": 0.1616,
+            "D4_lz_ratio": 0.7121
+          },
+          "D3_excess_mi": {
+            "D1_transient": 0.0155,
+            "D2_derrida": 0.1616,
+            "D3_excess_mi": 1.0,
+            "D4_lz_ratio": -0.2217
+          },
+          "D4_lz_ratio": {
+            "D1_transient": 0.6902,
+            "D2_derrida": 0.7121,
+            "D3_excess_mi": -0.2217,
+            "D4_lz_ratio": 1.0
+          }
+        },
+        "min_cross_estimator_rho": -0.2217
+      },
+      "KBN": {
+        "spearman_matrix": {
+          "D1_transient": {
+            "D1_transient": 1.0,
+            "D2_derrida": -0.1538,
+            "D3_excess_mi": -0.2739,
+            "D4_lz_ratio": 0.3684
+          },
+          "D2_derrida": {
+            "D1_transient": -0.1538,
+            "D2_derrida": 1.0,
+            "D3_excess_mi": 0.6375,
+            "D4_lz_ratio": 0.4886
+          },
+          "D3_excess_mi": {
+            "D1_transient": -0.2739,
+            "D2_derrida": 0.6375,
+            "D3_excess_mi": 1.0,
+            "D4_lz_ratio": 0.2424
+          },
+          "D4_lz_ratio": {
+            "D1_transient": 0.3684,
+            "D2_derrida": 0.4886,
+            "D3_excess_mi": 0.2424,
+            "D4_lz_ratio": 1.0
+          }
+        },
+        "min_cross_estimator_rho": -0.2739
+      },
+      "TM": {
+        "spearman_matrix": {
+          "D1_transient": {
+            "D1_transient": 1.0,
+            "D2_derrida": 0.4349,
+            "D3_excess_mi": -0.2976,
+            "D4_lz_ratio": 0.7841
+          },
+          "D2_derrida": {
+            "D1_transient": 0.4349,
+            "D2_derrida": 1.0,
+            "D3_excess_mi": 0.3165,
+            "D4_lz_ratio": 0.4999
+          },
+          "D3_excess_mi": {
+            "D1_transient": -0.2976,
+            "D2_derrida": 0.3165,
+            "D3_excess_mi": 1.0,
+            "D4_lz_ratio": -0.2836
+          },
+          "D4_lz_ratio": {
+            "D1_transient": 0.7841,
+            "D2_derrida": 0.4999,
+            "D3_excess_mi": -0.2836,
+            "D4_lz_ratio": 1.0
+          }
+        },
+        "min_cross_estimator_rho": -0.2976
+      }
+    },
+    "gate1_collapse_pass_counts": {
+      "D1_transient": {
+        "centroid_range_C_agency": 0.8575,
+        "n_formalisms_strict_u_fixed_p_lt_005": 0,
+        "n_formalisms_strict_u_quantile_p_lt_005": 1
+      },
+      "D2_derrida": {
+        "centroid_range_C_agency": 0.1103,
+        "n_formalisms_strict_u_fixed_p_lt_005": 1,
+        "n_formalisms_strict_u_quantile_p_lt_005": 1
+      },
+      "D3_excess_mi": {
+        "centroid_range_C_agency": 0.2561,
+        "n_formalisms_strict_u_fixed_p_lt_005": 1,
+        "n_formalisms_strict_u_quantile_p_lt_005": 1
+      },
+      "D4_lz_ratio": {
+        "centroid_range_C_agency": 0.1512,
+        "n_formalisms_strict_u_fixed_p_lt_005": 1,
+        "n_formalisms_strict_u_quantile_p_lt_005": 1
+      }
+    },
+    "isolated_C_step_audit_removing_KBN_wire_confound": {
+      "D1_transient": {
+        "centroids": {
+          "ECA": 0.2384,
+          "KBN": 0.0433,
+          "TM": 0.9023
+        },
+        "centroid_range": 0.859,
+        "quantile_strict_U_stat": {
+          "ECA": -0.1715,
+          "KBN": 0.0735,
+          "TM": -0.1156
+        },
+        "n_formalisms_positive_U_gt_005": 1
+      },
+      "D2_derrida": {
+        "centroids": {
+          "ECA": 0.1378,
+          "KBN": 0.225,
+          "TM": 0.2446
+        },
+        "centroid_range": 0.1068,
+        "quantile_strict_U_stat": {
+          "ECA": 0.2419,
+          "KBN": 0.0022,
+          "TM": -0.0152
+        },
+        "n_formalisms_positive_U_gt_005": 1
+      },
+      "D3_excess_mi": {
+        "centroids": {
+          "ECA": 0.0997,
+          "KBN": 0.3035,
+          "TM": 0.3459
+        },
+        "centroid_range": 0.2462,
+        "quantile_strict_U_stat": {
+          "ECA": -0.0006,
+          "KBN": 0.0199,
+          "TM": 0.0885
+        },
+        "n_formalisms_positive_U_gt_005": 1
+      },
+      "D4_lz_ratio": {
+        "centroids": {
+          "ECA": 0.2395,
+          "KBN": 0.0899,
+          "TM": 0.175
+        },
+        "centroid_range": 0.1496,
+        "quantile_strict_U_stat": {
+          "ECA": 0.2573,
+          "KBN": -0.0265,
+          "TM": -0.0838
+        },
+        "n_formalisms_positive_U_gt_005": 1
+      }
+    },
+    "phase_level_peaks": {
+      "C_agency": {
+        "ECA": {
+          "phase_means": {
+            "P0_TRIVIAL": 0.0042,
+            "P1_FIXED_MEM": 0.1251,
+            "P2_PERIODIC": 0.5224,
+            "P3_COMPLEX": 0.1986,
+            "P4_CHAOTIC": 0.0778
+          },
+          "peak_phase": "P2_PERIODIC"
+        },
+        "KBN": {
+          "phase_means": {
+            "P0_TRIVIAL": 0.399,
+            "P1_FIXED_MEM": 0.4168,
+            "P2_PERIODIC": 0.6583,
+            "P3_COMPLEX": 0.6094,
+            "P4_CHAOTIC": 0.4823
+          },
+          "peak_phase": "P2_PERIODIC"
+        },
+        "TM": {
+          "phase_means": {
+            "P0_TRIVIAL": 0.0008,
+            "P1_FIXED_MEM": 0.0362,
+            "P2_PERIODIC": 0.181,
+            "P3_COMPLEX": 0.0798,
+            "P4_CHAOTIC": 0.1539
+          },
+          "peak_phase": "P2_PERIODIC"
+        }
+      },
+      "C_step": {
+        "ECA": {
+          "phase_means": {
+            "P0_TRIVIAL": 0.0,
+            "P1_FIXED_MEM": 0.1251,
+            "P2_PERIODIC": 0.4158,
+            "P3_COMPLEX": 0.1698,
+            "P4_CHAOTIC": 0.0586
+          },
+          "peak_phase": "P2_PERIODIC"
+        },
+        "KBN": {
+          "phase_means": {
+            "P0_TRIVIAL": 0.0,
+            "P1_FIXED_MEM": 0.1379,
+            "P2_PERIODIC": 0.3092,
+            "P3_COMPLEX": 0.2885,
+            "P4_CHAOTIC": 0.1957
+          },
+          "peak_phase": "P2_PERIODIC"
+        },
+        "TM": {
+          "phase_means": {
+            "P0_TRIVIAL": 0.0008,
+            "P1_FIXED_MEM": 0.0352,
+            "P2_PERIODIC": 0.1765,
+            "P3_COMPLEX": 0.0793,
+            "P4_CHAOTIC": 0.1445
+          },
+          "peak_phase": "P2_PERIODIC"
+        }
+      },
+      "C_mem": {
+        "ECA": {
+          "phase_means": {
+            "P0_TRIVIAL": 0.0,
+            "P1_FIXED_MEM": 0.9793,
+            "P2_PERIODIC": 0.191,
+            "P3_COMPLEX": 0.0308,
+            "P4_CHAOTIC": 0.0043
+          },
+          "peak_phase": "P1_FIXED_MEM"
+        },
+        "KBN": {
+          "phase_means": {
+            "P0_TRIVIAL": 0.0,
+            "P1_FIXED_MEM": 0.3214,
+            "P2_PERIODIC": 0.2837,
+            "P3_COMPLEX": 0.28,
+            "P4_CHAOTIC": 0.445
+          },
+          "peak_phase": "P4_CHAOTIC"
+        },
+        "TM": {
+          "phase_means": {
+            "P0_TRIVIAL": 0.0,
+            "P1_FIXED_MEM": 1.7787,
+            "P2_PERIODIC": 0.6114,
+            "P3_COMPLEX": 0.2544,
+            "P4_CHAOTIC": 0.3087
+          },
+          "peak_phase": "P1_FIXED_MEM"
+        }
+      }
+    },
+    "elapsed_sec": 0.1159
+  },
+  "candidate_gate1_laws_for_div6_redteam": [
+    {
+      "law_id": "LAW-1",
+      "target": "Target 2 (Universal Info-Theoretic Conservation)",
+      "classification": "MATHEMATICALLY_UNIVERSAL_THEOREM",
+      "name": "Same-Observable Shared-Port Capacity Simplex Conservation & Requisite Sink Variety",
+      "formal_statement": "For any discrete dynamical operator (f_Y, f_Z) evaluated on a shared m-bit observable port X -> (Y, Z) (same transition operator for transient kick K and disturbance D), exact memory preservation C_mem = I(X; Y) and disturbance erasure C_step <= H(X | Y) obey the exact conservation wall C_mem(Y) + C_step(Y) <= H(X) = m bits (and C_mem + (m - H(Y)) = m - H(Y|X) <= m for stochastic channels). Active Ashby erasure of k2 bits additionally requires internal sink cardinality |Z| >= 2^{k2}.",
+      "z3_proof_status": "PROVED_UNSAT",
+      "verified_scope": "All (k1, k2) with k1+k2 > m for m in {1, 2, 3} PROVED_UNSAT; all k1+k2 <= m WITNESS_SAT; |Z| < 2^{k2} PROVED_UNSAT.",
+      "exact_empirical_bridge": "Under Div I's Hamming-MSE surrogate C_rej^MSE on m=3 bits, exhaustive enumeration over all 8^8 = 16,777,216 functions proves global supremum H(Y) + C_rej^MSE <= 3.082408 bits (exact 3.000000 for coordinate-separable maps). Under dual temporal protocols (1-shot K vs repeated D), breaching k1+k2 > m in a time-homogeneous system is PROVED_UNSAT at |Z|=1 (0 internal bits), requires |Z| >= 2 (1 bit) for a 1-bit breach, and requires |Z| >= 3 (log2(3) = 1.585 bits) for a full (m, m) breach on m >= 2 bits.",
+      "gate1_empirical_support": "max(C_step + C_mem) <= 3.000 across 256/256 ECA and 2,816/2,816 KBN; max 3.027 across 2,302 3-state TMs (TM id=1480 via dual-schedule head drift); disjoint-observable control (C_mem, C_equi) cleanly breaks 3.000 to 4.079 bits.",
+      "explicit_falsification_condition": "Falsified if ANY single-operator / memoryless system (|Z|=1, or shared-protocol evaluation without dual-schedule discrimination) achieves Shannon C_mem(Y) + C_step(Y) > m bits, OR exceeds 3.082408 bits on Div I's Hamming-MSE surrogate on an m=3 bit shared observable."
+    },
+    {
+      "law_id": "LAW-2",
+      "target": "Target 2 (Symmetry-Forced Exclusion & Exact Bit-Tax)",
+      "classification": "MATHEMATICALLY_UNIVERSAL_THEOREM_WITH_EXPLICIT_LOOPHOLES",
+      "name": "Homogeneous Interior Exclusion & Subspace Orthogonalization Bit-Tax (Delta K_min = 1 bit)",
+      "formal_statement": "For any coordinate-homogeneous factored dynamical rule (Delta K_hetero = 0, R = 1 identical local rule across all m >= 2 observable coordinates), all interior splits (C_mem >= 1 AND C_step >= 1) are strictly forbidden (only extreme corners {(0,0), (m,0), (0,m)} are reachable). Paying the exact minimum orthogonalization bit-tax Delta K_min = log2(2) = 1 bit (R = 2 distinct local rules {f_mem, f_homeo} on orthogonal coordinates) unlocks the interior Pareto frontier (k1 >= 1, k2 >= 1, k1 + k2 = m) while strictly preserving k1 + k2 <= m.",
+      "z3_proof_status": "PROVED_UNSAT",
+      "verified_scope": "R=1 interior PROVED_UNSAT for m=2, 3; R=2 interior WITNESS_SAT for m=2, 3 (exact sub-frontier (1,1) on m=3 requires R=3: mem + active-erase + dead-rock, matching KBN id=202). Spatial-shift echo loophole PROVED_UNSAT for L < 2m and PROVED_UNSAT under 3-sample persistence spanning 2m steps (L=32, m=3). ECA Rule 202 PROVED_UNSAT for deviating from MUX(L; C, R); 0/256 ECAs achieve worst-background-uniform (H_mem>=0.5, C_rej>=0.5).",
+      "gate1_empirical_support": "Homogeneous ECA (2 vs 11.15 null at >=0.5, p=0.0003; 0/256 at >=1.0) and TM (0/256 base p=0.0073; 5/2302 vs 34.28 all p=0.0005; 0/2302 at >=1.0 p=0.0030) show sharp interior voids; heterogeneous KBN pays per-node rule differentiation and eliminates the interior void completely (101/2816 vs 100.3 at >=0.5, p=0.558; 19/2816 vs 8.79 at >=1.0, p=0.999; witness KBN id=202 achieves exact (1.000, 1.000)).",
+      "explicit_falsification_condition": "Falsified in Gate 2 (new alien formalisms: e.g. 2D CA, RBNs, continuous/coupled maps, register machines) if: (a) a strictly translation-invariant homogeneous substrate without spatial-shift echo or boundary-MUX heterogeneity exhibits NO interior exclusion relative to marginal-preserving shuffles at (C_step >= 1.0, C_mem >= 1.0) under multi-time persistence readout, OR (b) adding >= 1 bit of per-coordinate rule heterogeneity fails to unlock the interior simplex (C_step >= 1.0, C_mem >= 1.0) within C_step + C_mem <= m."
+    },
+    {
+      "law_id": "LAW-3",
+      "target": "Target 1 (1-Edit Behavioral Adjacency Geometry)",
+      "classification": "HYBRID_THEOREM_PLUS_EMPIRICAL_CROSS_FORMALISM_INVARIANT",
+      "name": "Two-Component 1-Edit Adjacency Law: Boolean Influence Lipschitz Continuity + Universal Frozen-Active/Portal Bifurcation Topology",
+      "formal_statement": "Across arbitrary discrete formalisms under elementary 1-edit mutations, the 5-phase off-diagonal transition lift matrix L_ab decomposes into TWO universal components: (A) Exact 1-Bit Lipschitz Continuity (Z3 PROVED_UNSAT): a single truth-table bit flip in a k-input Boolean rule shifts directional influence by exactly 1/2^{k-1}, 1-step Derrida sensitivity by at most 1/2^{k-1}, and external spatial coupling from S_ext=0 by at most (k-1)/2^{k-1} (accounting for 56%\u201368% of L_ab variance via analytic 1D Gaussian diffusion with phase widths pi); AND (B) Genuine Non-1D Bifurcation Topology (Empirical Cross-Formalism Invariant surviving after regressing out each universe's best-fit 1D Lipschitz walk: partial r = +0.386 to +0.723, p <= 0.044 across ALL 4 universe pairs): a 2-feature geometry combining (i) the Frozen-Active chasm separating {P0, P1} from {P2, P3, P4} with P1 isolated on a frozen side-branch while P0 retains 1-edit shortcuts to P2, and (ii) the super-enriched symmetric Complex-Chaos portal P3 <-> P4.",
+      "z3_proof_status": "PROVED_UNSAT",
+      "verified_scope": "Component (A) Boolean influence quantum, Derrida Lipschitz bound, spatial-coupling jump ceiling, and min Hamming distance d_H >= 2^{k-1} from S=0 to S=k PROVED_UNSAT in Z3 for k=2, 3. Component (B) empirically verified via 10,000-perm partial correlations controlling for |a-b|, f(|a-b|), marginals, and best-fit 1D Gaussian walk; controlling for {same_block, is_P34} collapses all residual partial r to noise (-0.147 to +0.272, all p > 0.12).",
+      "gate1_empirical_support": "Raw off-diag r in [+0.662, +0.808] (exact Mantel p in [0.0083, 0.0333]); partial r beyond best-fit 1D diffusion walk: ECA-TM +0.608 (p=0.0029), KBN-TM +0.723 (p=0.0002), ECA-KBN +0.386 (p=0.0443), KBN-1BIT vs KBN-1WIRE +0.584 (p=0.0025).",
+      "explicit_falsification_condition": "Falsified in Gate 2 (on unseen alien formalisms / blind specs) if EITHER: (a) off-diagonal L_ab fails to correlate positively with Gate 1 core lift templates after controlling for 1D index distance |a-b| (partial r <= 0 or p > 0.05), OR (b) the 2-feature bifurcation signature fails (P3 <-> P4 fails to be positively enriched L > 0, OR P1 <-> {P2, P3, P4} fails to be universally suppressed L < 0)."
+    },
+    {
+      "law_id": "LAW-4-KILL",
+      "target": "Target 3 (Continuous Logical Depth vs. Agency Critical Scaling)",
+      "classification": "REPRESENTATION_DEPENDENT_ARTIFACT_RECOMMEND_KILL",
+      "name": "Falsification of Estimator-Invariant Edge-of-Chaos Scaling + Unencoded Scrambling Zero-Rejection Lemma",
+      "formal_statement": "NO estimator-invariant or formalism-invariant continuous critical depth exponent d* exists for raw unencoded agency across D1..D4 (0/4 estimators pass strict inverted-U across all 3 formalisms on either C_agency or isolated C_step; estimators exhibit negative within-universe rank correlations up to rho = -0.298; centroids diverge by 0.110 to 0.858). Mathematically, Proposition T3.1 (Z3 PROVED_UNSAT) proves that any lossless scrambling bijection on m bits yields exact C_step_rej = 0.000 bits in the unencoded basis, explaining why raw unencoded agency peaks universally in P2_PERIODIC (coherent basis-aligned advection) rather than P3_COMPLEX edge-of-chaos.",
+      "z3_proof_status": "PROVED_UNSAT",
+      "verified_scope": "Proposition T3.1 PROVED_UNSAT in Z3 for m = 1, 2, 3 bits; empirical kill verified across 5,374 evaluated systems.",
+      "gate1_empirical_support": "All 3 formalisms peak in P2_PERIODIC for both C_agency (ECA 0.522, KBN 0.658, TM 0.181) and C_step (ECA 0.416, KBN 0.309, TM 0.176); 0/4 estimators pass cross-formalism collapse.",
+      "explicit_falsification_condition": "Target 3 should be RETIRED unless Gate 2 explicitly introduces an encoded/decoded agency protocol (paying codec complexity Delta K_codec > 0 to map perturbations onto glider/eigenmode subspaces), in which case edge-of-chaos agency would constitute a separate codec-mediated hypothesis rather than a raw dynamical law."
+    }
+  ]
+}

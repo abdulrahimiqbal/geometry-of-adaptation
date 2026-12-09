@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pre-Registered Turnkey Wet-Lab Protocol: Testing the Local-Latch Memory Trap vs. Global Master-Regulator Bypass in Living *Escherichia coli* — Rahim Iqbal</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0; background: #f8fafc; color: #0f172a;
+    font-family: Georgia, "Times New Roman", Cambria, serif;
+    line-height: 1.62; font-size: 15.5px;
+  }
+  .toolbar {
+    position: sticky; top: 0; z-index: 20; background: #ffffff; border-bottom: 1px solid #cbd5e1;
+    padding: 10px 20px; display: flex; justify-content: space-between; align-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; font-size: 13px;
+  }
+  .toolbar button {
+    background: #1d4ed8; color: #fff; border: none; padding: 7px 14px; border-radius: 7px;
+    font-weight: 600; cursor: pointer;
+  }
+  .paper {
+    max-width: 880px; margin: 28px auto 48px; background: #ffffff;
+    border: 1px solid #e2e8f0; border-radius: 10px; padding: 48px 56px;
+    box-shadow: 0 2px 12px rgba(15,23,42,0.05);
+  }
+  .paper-title { font-size: 26px; line-height: 1.25; font-weight: 700; margin: 0 0 12px; color: #0f172a; }
+  .author-block {
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+    font-size: 13.5px; color: #475569; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 2px solid #0f172a;
+  }
+  h2 { font-size: 19px; margin: 28px 0 10px; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px; color: #0f172a; }
+  h3 { font-size: 16px; margin: 20px 0 8px; color: #1e293b; }
+  h4 { font-size: 14.5px; margin: 16px 0 6px; color: #334155; }
+  p { margin: 0 0 12px; text-align: justify; }
+  ul, ol { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em;
+    background: #f1f5f9; padding: 1px 4px; border-radius: 3px; color: #0f172a;
+  }
+  a { color: #1d4ed8; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  hr { border: none; border-top: 1px solid #e2e8f0; margin: 22px 0; }
+  .math { font-family: "Times New Roman", Georgia, serif; font-style: italic; }
+  .math-block {
+    text-align: center; margin: 14px 0; padding: 10px 14px; background: #f8fafc;
+    border: 1px solid #e2e8f0; border-radius: 6px; font-size: 15.5px;
+  }
+  .pub-fig {
+    margin: 22px 0; padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px;
+    background: #ffffff; page-break-inside: avoid; break-inside: avoid;
+  }
+  .pub-fig figcaption {
+    margin-top: 8px; font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+    font-size: 12px; color: #475569; line-height: 1.45;
+  }
+  .table-wrap { overflow-x: auto; margin: 16px 0; }
+  table {
+    width: 100%; border-collapse: collapse;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; font-size: 12px;
+  }
+  th, td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f1f5f9; font-weight: 700; color: #0f172a; }
+  @media print {
+    @page { size: letter portrait; margin: 0.6in; }
+    body { background: #fff; font-size: 11pt; }
+    .toolbar { display: none !important; }
+    .paper { margin: 0; padding: 0; border: none; box-shadow: none; max-width: none; }
+    h2, h3 { page-break-after: avoid; break-after: avoid; }
+    table, .pub-fig { page-break-inside: avoid; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <span><strong>OSF Wet-Lab Pre-Registration</strong> · Rahim Iqbal (Dec 2026)</span>
+    <button onclick="window.print()">Print / Save PDF</button>
+  </div>
+  <article class="paper">
+    <h1 class="paper-title">Pre-Registered Turnkey Wet-Lab Protocol: Testing the Local-Latch Memory Trap vs. Global Master-Regulator Bypass in Living *Escherichia coli*</h1>
+    <div class="author-block">
+      <strong>Rahim Iqbal</strong> (Independent Researcher) · December 2026<br/>
+      Repository &amp; 93/93 SHA-256 Ledger: <a href="https://github.com/abdulrahimiqbal/geometry-of-adaptation">github.com/abdulrahimiqbal/geometry-of-adaptation</a>
+      · Live Slides: <a href="https://abdulrahimiqbal.github.io/geometry-of-adaptation/">abdulrahimiqbal.github.io/geometry-of-adaptation</a>
+    </div>
+    <p><strong>Linked Theoretical Basis:</strong> <code>Theorem G4.1</code> (Local-Latch Persistence Lower Bound <span class="math">d<sub>edit</sub> &ge; &lceil; m<sub>latch</sub>/c<sub>port</sub>&rceil;</span> vs. Global Master-Regulator Bypass <span class="math">d<sub>edit</sub> = 1</span>) from Project Cartography (<a href="https://github.com/abdulrahimiqbal/geometry-of-adaptation/blob/main/cartography/reports/manuscript_geometry_of_adaptation.md">manuscript_geometry_of_adaptation.md</a>). <strong>Status:</strong> Ready for external synthetic-biology lab / bio-foundry pre-registration &amp; execution.</p>
+<hr/>
+<h2>1. Core Falsifiable Experimental Question</h2>
+<p>Does <strong>distributed multi-locus static memory (<code>P1</code>)</strong> genuinely slow down the laboratory directed evolution of an active dynamic circuit (<code>P2</code>: sustained oscillation or step-rejecting homeostasis) in living <em>Escherichia coli</em> compared to:</p>
+<ol>
+<li>A <strong>neutral, unlatched starter circuit (<code>P0</code>)</strong>, and</li>
+<li>A <strong>global master-regulator memory circuit (<code>TM</code>-analog)</strong> storing the exact same number of static memory bits via a single shared master repressor where one mutation resets all downstream ports simultaneously?</li>
+</ol>
+<p>And does a <strong>transient chemical &quot;melt-to-<code>P0</code>&quot; pulse</strong> (analogous to Shrink-and-Perturb / <code>P1_RESET</code>) selectively accelerate evolution out of the distributed local-latch strain?</p>
+<hr/>
+<h2>2. Four Engineered <em>E. coli</em> Starter Strains (Matched Plasmid Copy Number &amp; Metabolic Burden)</h2>
+<p>All four circuits are constructed on identical low-copy pSC101/p15A backbones in <em>E. coli</em> MG1655 <span class="math">&Delta; lacI &Delta; araC</span> carrying an identical 3-reporter observable port <code>Y = (GFP, mCherry, BFP)</code> (<code>m = 3</code> binary expression bits):</p>
+<div class="table-wrap"><table><thead><tr><th>Strain</th><th>Theoretical Class</th><th>Genetic Architecture</th><th>Initial Behavior</th><th>Predicted Local-Edit Barrier</th></tr></thead><tbody>
+<tr><td><strong>Strain A (<code>P0_NEUTRAL</code>)</strong></td><td><code>P0_TRIVIAL</code></td><td>Weak constitutive/repressed basal expression of <code>(GFP, mCherry, BFP)</code> + uncoupled inducible repressor cassettes (matched DNA length &amp; protein load via catalytically dead/non-binding dLacI/dTetR mutants)</td><td>Low uniform fluorescence (<code>0, 0, 0</code>), zero hysteresis (<code>C_mem = 0.0b</code>)</td><td><span class="math">d<sub>min</sub> = O(1)</span></td></tr>
+<tr><td><strong>Strain B (<code>P1_LOCAL_LATCH</code>)</strong></td><td>Distributed <code>P1</code> Lock-In (<span class="math">m<sub>latch</sub> = 3, c<sub>port</sub> = 1</span>)</td><td><strong>Three orthogonal Gardner-style mutually repressive positive-feedback toggle switches</strong> (<code>LacI ⊣⊢ TetR</code> driving <code>GFP</code>; <code>cI ⊣⊢ PhlF</code> driving <code>mCherry</code>; <code>Srpr ⊣⊢ BetI</code> driving <code>BFP</code>), pre-set into latched ON/OFF states with verified hysteresis across 20 generations without inducer</td><td><code>3.0</code> bits stable heritable static memory (<code>C_mem ≈ 3.0b</code>), no single-locus point mutation wipes all 3 latches</td><td><span class="math">d<sub>min</sub> &ge; 3</span> local edits (<strong>TRAPPED</strong>)</td></tr>
+<tr><td><strong>Strain C (<code>TM_MASTER_BYPASS</code>)</strong></td><td>Global-Controller Bypass (<span class="math">m<sub>latch</sub> = 3, c<sub>port</sub> = 3</span>)</td><td>Single bistable master toggle (<code>LacI ⊣⊢ TetR</code>) co-regulating <strong>all three</strong> observable promoters <code>(GFP, mCherry, BFP)</code> via a shared operator + 2 downstream non-autoregulatory amplifier relays (matched total coding length &amp; fluorescence output to Strain B)</td><td>Equivalent locked macro-output hysteresis (<code>C_mem &gt;= 1.0b</code> coupled across all 3 ports), <strong>single mutation in master repressor resets all 3 ports simultaneously</strong></td><td><span class="math">d<sub>min</sub> = 1</span> (<strong>BYPASSES TRAP</strong>)</td></tr>
+<tr><td><strong>Strain B+ (<code>P1_LOCAL_LATCH_MELT</code>)</strong></td><td>Causal Pullback Intervention (<code>SNP</code> / <code>P1_RESET</code> analog)</td><td>Exact same <strong>Strain B</strong> plasmid &amp; initial latched state, exposed to a <strong>transient 6-hour chemical melt pulse</strong> (<code>2 mM IPTG + 100 ng/mL aTc + thermal/small-molecule latch release</code> washed out at transfer 1) pulling all 3 latches transiently toward neutral <code>P0</code> before/during mutagenesis</td><td>Same initial DNA as Strain B; transiently collapsed phenotypic hysteresis at evolutionary onset</td><td><strong>SELECTIVE RESCUE</strong> over Strain B</td></tr>
+</tbody></table></div>
+<hr/>
+<h2>3. Directed Evolution &amp; Selection Protocol (<code>24</code> Independent Replicate Lineages per Arm)</h2>
+<ol>
+<li><strong>Mutagenesis (Local 1-Edit Regime):</strong> Mild error-prone PCR / OrthoRep / MP6 mutagenesis plasmid calibrated to <code>~1–2</code> point mutations per circuit per evolutionary cycle (strictly matched mutation rate across all 4 strains, verified by deep amplicon sequencing at Cycle 0 and Cycle 5).</li>
+<li><strong>Active Dynamic Selection Target (<code>P2</code> — Two Parallel Tracks):</strong></li>
+</ol>
+<ul>
+<li><strong>Track 1 (Dynamic Switching / Oscillatory <code>P2</code> via Alternating FACS Sorting):</strong> Sort top <code>5%</code> of cells showing <strong>high-amplitude state reversal</strong> across alternating 4-hour environmental windows (HIGH window <span class="math">&rarr;</span> LOW window <span class="math">&rarr;</span> HIGH window on <code>Y</code> without external inducer pulsing, selecting for autonomous Elowitz-style limit-cycle dynamics or fast relaxation responsiveness!).</li>
+<li><strong>Track 2 (Active Disturbance Rejection <code>C_step</code> via Step-Adaptation FACS):</strong> Expose populations to a sustained chemical/transcriptional perturbation <code>D</code> (varying sub-saturating inducer or metabolic load) while sorting for cells maintaining <strong>narrow homeostatic <code>GFP</code> band</strong> around baseline AND non-zero internal sensor response (eliminating dead-rock GFP knockouts via a secondary reporter viability/activity gate!).</li>
+</ul>
+<ol>
+<li><strong>Blind Scoring &amp; Sampling:</strong> Perform <code>15</code> serial sort-grow cycles (<code>~150</code> generations) across <strong><code>N = 24</code> biological replicate populations per arm</strong> (<code>96</code> populations total), measuring single-cell flow cytometry (<code>10,000</code> cells/replicate) every cycle and sequencing evolved plasmids at crossing and endpoint.</li>
+</ol>
+<hr/>
+<h2>4. Pre-Registered Quantitative Predictions &amp; Strict Kill Triggers</h2>
+<ol>
+<li><strong>Primary Endpoint — Local-Latch Trap (<code>Strain A [P0]</code> vs. <code>Strain B [P1_LOCAL_LATCH]</code>):</strong></li>
+</ol>
+<ul>
+<li><strong>Prediction:</strong> <code>Strain A (P0)</code> reaches target <code>P2</code> dynamic fitness in significantly <strong>fewer cycles</strong> (median cycles-to-threshold lower by <span class="math">&ge; 25\%</span>) and/or higher cycle-15 hit rate (<code>Mann-Whitney / log-rank p &lt; 0.01</code>, two-sided) than <code>Strain B (P1_LOCAL_LATCH)</code>.</li>
+<li><strong>Kill Trigger:</strong> If <code>Strain B</code> evolves <code>P2</code> as fast as or faster than <code>Strain A</code> (<span class="math">p &ge; 0.05</span> or reversed sign), the distributed biological Local-Latch Memory Trap is <strong>FALSIFIED</strong>.</li>
+</ul>
+<ol>
+<li><strong>Mechanistic Specificity Endpoint — Global-Controller Bypass (<code>Strain C [TM_MASTER_BYPASS]</code> vs. <code>Strain B</code>):</strong></li>
+</ol>
+<ul>
+<li><strong>Prediction:</strong> <code>Strain C</code> escapes significantly faster than <code>Strain B</code> (<span class="math">p &lt; 0.01</span>) despite matched initial fluorescence burden, via single-locus mutations concentrated in the master <code>LacI/TetR</code> repressor (amplicon sequencing confirms <code>&gt;= 60%</code> of early mutations hit the master hub).</li>
+<li><strong>Kill Trigger:</strong> If <code>Strain C</code> is equally trapped as <code>Strain B</code>, the local-vs.-global locality mechanism (<code>Theorem G4.1B</code>) is <strong>FALSIFIED</strong>.</li>
+</ul>
+<ol>
+<li><strong>Causal Rescue Endpoint (<code>Strain B+ [MELT]</code> vs. <code>Strain B</code>):</strong></li>
+</ol>
+<ul>
+<li><strong>Prediction:</strong> Transient chemical latch-melting (<code>Strain B+</code>) significantly increases adaptation speed / hit rate over unmelted <code>Strain B</code> (<span class="math">p &lt; 0.05</span>), and exerts <strong>no significant speed boost</strong> on an identically pulsed <code>Strain A (P0+)</code> control (positive selective interaction!).</li>
+</ul>
+<ol>
+<li><strong>Trajectory Detour Endpoint (Non-Circular Memory Erasure):</strong></li>
+</ol>
+<ul>
+<li><strong>Prediction:</strong> Across all <code>Strain B</code> lineages that successfully evolve <code>P2</code>, **<code>&gt;= 75%</code> lose <span class="math">&ge; 50\%</span> of initial bistable hysteresis (<code>C_mem</code>) <em>strictly prior</em> to reaching the <code>P2</code> dynamic fitness threshold** (quantified by parallel hysteresis assays on frozen cycle glycerol stocks!).</li>
+</ul>
+<hr/>
+<h2>5. Power Analysis &amp; Controls</h2>
+<ul>
+<li>At <code>N = 24</code> replicate populations per arm, a 25–35 percentage-point hit-rate separation (matching Gate 3/4 discrete &amp; neural effect sizes) achieves <code>&gt; 85%</code> statistical power at <span class="math">&alpha; = 0.01</span> (two-sided Fisher/log-rank).</li>
+<li><strong>Mandatory Negative Controls:</strong> (i) Unmutagenized <code>Strain A/B/C</code> controls (<code>0%</code> spontaneous conversion check), (ii) Dead-rock promoterless reporter strain (<code>0.000</code> bits cytometry baseline), and (iii) matched <code>Strain A + Melt Pulse</code> control to rule out direct chemical toxicity/growth-rate confounds from IPTG/aTc.</li>
+</ul>
+  </article>
+</body>
+</html>

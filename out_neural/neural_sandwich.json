@@ -1,0 +1,286 @@
+{
+  "elapsed_sec": 4.28,
+  "rows": [
+    {
+      "arch": "NCA_TILED",
+      "target": "M_pol",
+      "target_label": "Head-Tail",
+      "k_target": 8.0,
+      "k_eff_bits": 56.0,
+      "acc_intact": 0.7969,
+      "acc_graft_hole": 0.8911,
+      "acc_scale_10x10": 0.4978,
+      "copy_5gen": [
+        {
+          "mu": 0.0005,
+          "eta_dimless": 0.14,
+          "mean_retain": 0.9481,
+          "intact_85": 0.9167
+        },
+        {
+          "mu": 0.001,
+          "eta_dimless": 0.28,
+          "mean_retain": 0.7528,
+          "intact_85": 0.75
+        },
+        {
+          "mu": 0.002,
+          "eta_dimless": 0.56,
+          "mean_retain": 0.8427,
+          "intact_85": 0.7917
+        },
+        {
+          "mu": 0.005,
+          "eta_dimless": 1.4,
+          "mean_retain": 0.6058,
+          "intact_85": 0.5833
+        },
+        {
+          "mu": 0.01,
+          "eta_dimless": 2.8,
+          "mean_retain": 0.4426,
+          "intact_85": 0.2917
+        },
+        {
+          "mu": 0.02,
+          "eta_dimless": 5.6,
+          "mean_retain": 0.2356,
+          "intact_85": 0.2083
+        },
+        {
+          "mu": 0.05,
+          "eta_dimless": 14.0,
+          "mean_retain": 0.0193,
+          "intact_85": 0.0
+        }
+      ]
+    },
+    {
+      "arch": "MLP_UNSHARED",
+      "target": "M_pol",
+      "target_label": "Head-Tail",
+      "k_target": 8.0,
+      "k_eff_bits": 2016.0,
+      "acc_intact": 0.9612,
+      "acc_graft_hole": 0.0,
+      "acc_scale_10x10": 0.0,
+      "copy_5gen": [
+        {
+          "mu": 0.0005,
+          "eta_dimless": 5.04,
+          "mean_retain": 0.923,
+          "intact_85": 0.7083
+        },
+        {
+          "mu": 0.001,
+          "eta_dimless": 10.08,
+          "mean_retain": 0.8787,
+          "intact_85": 0.6667
+        },
+        {
+          "mu": 0.002,
+          "eta_dimless": 20.16,
+          "mean_retain": 0.7898,
+          "intact_85": 0.4583
+        },
+        {
+          "mu": 0.005,
+          "eta_dimless": 50.4,
+          "mean_retain": 0.495,
+          "intact_85": 0.0417
+        },
+        {
+          "mu": 0.01,
+          "eta_dimless": 100.8,
+          "mean_retain": 0.154,
+          "intact_85": 0.0
+        },
+        {
+          "mu": 0.02,
+          "eta_dimless": 201.6,
+          "mean_retain": 0.0037,
+          "intact_85": 0.0
+        },
+        {
+          "mu": 0.05,
+          "eta_dimless": 504.0,
+          "mean_retain": 0.0,
+          "intact_85": 0.0
+        }
+      ]
+    },
+    {
+      "arch": "NCA_TILED",
+      "target": "M_ring",
+      "target_label": "Core-Shell",
+      "k_target": 12.0,
+      "k_eff_bits": 56.0,
+      "acc_intact": 0.9958,
+      "acc_graft_hole": 0.9924,
+      "acc_scale_10x10": 0.9963,
+      "copy_5gen": [
+        {
+          "mu": 0.0005,
+          "eta_dimless": 0.14,
+          "mean_retain": 0.9881,
+          "intact_85": 0.9583
+        },
+        {
+          "mu": 0.001,
+          "eta_dimless": 0.28,
+          "mean_retain": 0.9963,
+          "intact_85": 1.0
+        },
+        {
+          "mu": 0.002,
+          "eta_dimless": 0.56,
+          "mean_retain": 0.9428,
+          "intact_85": 0.875
+        },
+        {
+          "mu": 0.005,
+          "eta_dimless": 1.4,
+          "mean_retain": 0.7121,
+          "intact_85": 0.7083
+        },
+        {
+          "mu": 0.01,
+          "eta_dimless": 2.8,
+          "mean_retain": 0.6902,
+          "intact_85": 0.6667
+        },
+        {
+          "mu": 0.02,
+          "eta_dimless": 5.6,
+          "mean_retain": 0.3813,
+          "intact_85": 0.2917
+        },
+        {
+          "mu": 0.05,
+          "eta_dimless": 14.0,
+          "mean_retain": 0.2068,
+          "intact_85": 0.1667
+        }
+      ]
+    },
+    {
+      "arch": "MLP_UNSHARED",
+      "target": "M_ring",
+      "target_label": "Core-Shell",
+      "k_target": 12.0,
+      "k_eff_bits": 2016.0,
+      "acc_intact": 0.9956,
+      "acc_graft_hole": 0.994,
+      "acc_scale_10x10": 0.0,
+      "copy_5gen": [
+        {
+          "mu": 0.0005,
+          "eta_dimless": 5.04,
+          "mean_retain": 0.9762,
+          "intact_85": 0.9583
+        },
+        {
+          "mu": 0.001,
+          "eta_dimless": 10.08,
+          "mean_retain": 0.9462,
+          "intact_85": 0.9167
+        },
+        {
+          "mu": 0.002,
+          "eta_dimless": 20.16,
+          "mean_retain": 0.8847,
+          "intact_85": 0.6667
+        },
+        {
+          "mu": 0.005,
+          "eta_dimless": 50.4,
+          "mean_retain": 0.7222,
+          "intact_85": 0.25
+        },
+        {
+          "mu": 0.01,
+          "eta_dimless": 100.8,
+          "mean_retain": 0.5072,
+          "intact_85": 0.0
+        },
+        {
+          "mu": 0.02,
+          "eta_dimless": 201.6,
+          "mean_retain": 0.1835,
+          "intact_85": 0.0
+        },
+        {
+          "mu": 0.05,
+          "eta_dimless": 504.0,
+          "mean_retain": 0.0133,
+          "intact_85": 0.0
+        }
+      ]
+    },
+    {
+      "arch": "NCA_TILED",
+      "target": "M_rand",
+      "target_label": "Random Mosaic",
+      "k_target": 36.0,
+      "k_eff_bits": 56.0,
+      "acc_intact": 0.3166,
+      "acc_graft_hole": 0.0,
+      "acc_scale_10x10": 0.0,
+      "copy_5gen": []
+    },
+    {
+      "arch": "MLP_UNSHARED",
+      "target": "M_rand",
+      "target_label": "Random Mosaic",
+      "k_target": 36.0,
+      "k_eff_bits": 2016.0,
+      "acc_intact": 0.9977,
+      "acc_graft_hole": 0.9827,
+      "acc_scale_10x10": 0.0,
+      "copy_5gen": [
+        {
+          "mu": 0.0005,
+          "eta_dimless": 5.04,
+          "mean_retain": 0.9755,
+          "intact_85": 0.9167
+        },
+        {
+          "mu": 0.001,
+          "eta_dimless": 10.08,
+          "mean_retain": 0.9518,
+          "intact_85": 0.875
+        },
+        {
+          "mu": 0.002,
+          "eta_dimless": 20.16,
+          "mean_retain": 0.8697,
+          "intact_85": 0.625
+        },
+        {
+          "mu": 0.005,
+          "eta_dimless": 50.4,
+          "mean_retain": 0.7925,
+          "intact_85": 0.2917
+        },
+        {
+          "mu": 0.01,
+          "eta_dimless": 100.8,
+          "mean_retain": 0.6083,
+          "intact_85": 0.1667
+        },
+        {
+          "mu": 0.02,
+          "eta_dimless": 201.6,
+          "mean_retain": 0.3009,
+          "intact_85": 0.0
+        },
+        {
+          "mu": 0.05,
+          "eta_dimless": 504.0,
+          "mean_retain": 0.0132,
+          "intact_85": 0.0
+        }
+      ]
+    }
+  ]
+}
