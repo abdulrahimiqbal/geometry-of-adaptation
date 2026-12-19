@@ -5,6 +5,7 @@
 *Author: **Rahim Iqbal** (Independent Researcher)*  
 *Project Cartography — Gates 1–5 Complete Reproducible Release (`v1.0.0`)*
 
+[![Reproducibility CI](https://github.com/abdulrahimiqbal/geometry-of-adaptation/actions/workflows/verify.yml/badge.svg)](https://github.com/abdulrahimiqbal/geometry-of-adaptation/actions/workflows/verify.yml)
 [![Interactive Slide Deck](https://img.shields.io/badge/Interactive_Deck-View_Live_Slides-1d4ed8?style=flat-square)](https://abdulrahimiqbal.github.io/geometry-of-adaptation/)
 [![Cryptographic Ledger](https://img.shields.io/badge/SHA--256_Ledger-93%2F93_Verified-047857?style=flat-square)](#1-command-cryptographic-verification)
 [![Pre-Registrations](https://img.shields.io/badge/Pre--Registered-7%2F7_Commit_Verified-047857?style=flat-square)](cartography/oracle/preregistrations.jsonl)
